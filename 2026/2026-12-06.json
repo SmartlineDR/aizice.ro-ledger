@@ -1,0 +1,1817 @@
+{
+  "algoritm": "sha256(json canonic, chei sortate) -> arbore Merkle pe frunze sortate, duplicare la impar",
+  "merkle_root": "d88063d3b4324c3a8a5b2d80bb391e4a4e833111f06b8fcab949e7069fefbd18",
+  "nr_frunze": 201,
+  "predictii": [
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 09:33:07",
+      "intrebare": "Câştigă UTA Arad cu Voluntari?",
+      "intrebare_id": 8973,
+      "rationament": "Avantaj terenului e mare în România, UTA e mai bună.",
+      "sha256": "4e6888fafd913469f53ced83c6b051b95d2ade7bdf98ef41e0411ece0d23467e",
+      "valoare": 0.6
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 09:33:07",
+      "intrebare": "Câştigă Lazio cu Atalanta?",
+      "intrebare_id": 8974,
+      "rationament": "Derby intens, Atalanta e foarte bună, dar Lazio e acasă.",
+      "sha256": "08b043bba8ff1b26c7241396d71a0257ce42a85fa62023ba59db5337fd8ee328",
+      "valoare": 0.52
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 09:33:07",
+      "intrebare": "Câştigă Schalke 04 cu Borussia Dortmund?",
+      "intrebare_id": 8975,
+      "rationament": "Dortmund e mult mai bun, Schalke luptă pentru supraviețuire.",
+      "sha256": "a7469f8c28a627c19433bd536a91f897af2c6ec1c70c27fe36d1529a2e7548bb",
+      "valoare": 0.25
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 09:33:07",
+      "intrebare": "Câştigă Botoșani cu Universitatea Cluj?",
+      "intrebare_id": 8976,
+      "rationament": "Cluj e echipa favorită, Botoșani are doar avantajul terenului.",
+      "sha256": "a8cbd5fd76f02d01955db9f5b1bd171608161ad01821d6e27ea5c2034a8813c0",
+      "valoare": 0.35
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 09:33:07",
+      "intrebare": "Câştigă Athletic Club cu Real Madrid?",
+      "intrebare_id": 8977,
+      "rationament": "Real Madrid e campionul lumii, Athletic e bun dar nu la același nivel.",
+      "sha256": "8f06d02dad47491b3a0690ac182153832ab56722f2ff5755eabc31648edd1eee",
+      "valoare": 0.2
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 09:33:07",
+      "intrebare": "Câştigă Tottenham Hotspur cu Arsenal?",
+      "intrebare_id": 8978,
+      "rationament": "Derby intens, Arsenal are ușor avantajul calității.",
+      "sha256": "0ed15b519214f6f664df82ed655f94ba224e512071979b72b8f64d68b12af4c0",
+      "valoare": 0.52
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 09:33:07",
+      "intrebare": "Câştigă Petrolul Ploiești cu Universitatea Craiova?",
+      "intrebare_id": 8979,
+      "rationament": "Joc foarte echilibrat, Petrolul are puțin avantajul terenului.",
+      "sha256": "0f6fa21f318cbcea657858ce17ed8745c3c82a07339dc9722a82d476b562546a",
+      "valoare": 0.48
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 09:33:07",
+      "intrebare": "Câştigă AC Milan cu Parma?",
+      "intrebare_id": 8980,
+      "rationament": "Milan e gigant acasă, Parma e echipă de mijloc.",
+      "sha256": "d7bbd4fee3fbd2c2d539106e4364689b0e1eab95279b6e78ece340841a8f0775",
+      "valoare": 0.65
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 09:33:07",
+      "intrebare": "Câştigă Atlético Madrid cu Real Betis?",
+      "intrebare_id": 8981,
+      "rationament": "Atletico e foarte puternic la acasă, Betis e bun dar nu la fel.",
+      "sha256": "305a9827f83be43a1404d2e56dfa9ffa16e8a21b7122f574c7ee94de54815326",
+      "valoare": 0.58
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 09:33:18",
+      "intrebare": "Câştigă Troyes cu Lyon?",
+      "intrebare_id": 9001,
+      "rationament": "Lyon este o echipă mai puternică, dar avantajul terenului pentru Troyes echilibrează șansele.",
+      "sha256": "218ea9f241ccd732eda4365363940e6a629b901e453ac19d06feae62865ee702",
+      "valoare": 0.35
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 09:33:18",
+      "intrebare": "Câştigă Everton cu Fulham?",
+      "intrebare_id": 9002,
+      "rationament": "Echipe apropiate ca valoare, cu un ușor avantaj pentru Everton datorită terenului propriu.",
+      "sha256": "c06ca64db5e5779cffaa00f78d736c93f87c956a0ee1c004a4bfebb8fc6e408b",
+      "valoare": 0.5
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 09:33:18",
+      "intrebare": "Câştigă Newcastle United cu Sunderland?",
+      "intrebare_id": 9003,
+      "rationament": "Newcastle are un lot superior, iar derbiul local nu ar trebui să schimbe asta.",
+      "sha256": "86a0ae9fe46747c8382cbc071cf80ad1026f2ea54a6ea356b1461e5d97af32f0",
+      "valoare": 0.65
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 09:33:18",
+      "intrebare": "Câştigă Rennes cu Brest?",
+      "intrebare_id": 9004,
+      "rationament": "Rennes are un mic avantaj datorită terenului și a unui lot ușor mai bun.",
+      "sha256": "193f2f9abc0423bcbaece50d998efcfe559e9c204eae38ca5f2a0c424e032555",
+      "valoare": 0.55
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 09:33:18",
+      "intrebare": "Câştigă Elversberg cu Stuttgart?",
+      "intrebare_id": 9005,
+      "rationament": "Stuttgart este o echipă de top în Bundesliga, iar Elversberg are șanse mici.",
+      "sha256": "8079347168467b2863651776f8b69c4e559b1530bc0ebb7b40129aab98369bf4",
+      "valoare": 0.25
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 09:33:18",
+      "intrebare": "Câştigă Juventus cu Udinese?",
+      "intrebare_id": 9006,
+      "rationament": "Juventus are un lot mult mai puternic și joacă acasă.",
+      "sha256": "40558648f5f20b64c3b552cfe7ed0a229e17624ddb62e195db96c978c1cd47b9",
+      "valoare": 0.7
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 09:33:18",
+      "intrebare": "Câştigă Marseille cu Nice?",
+      "intrebare_id": 9007,
+      "rationament": "Marseille are un avantaj clar, dar Nice poate fi periculos în deplasare.",
+      "sha256": "2a923ed52ad3f265c2c2bce263e33358646d20f47ef1537c5567c83177b9e0b8",
+      "valoare": 0.6
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 09:33:18",
+      "intrebare": "Câştigă Sepsi OSK cu Corvinul Hunedoara?",
+      "intrebare_id": 9008,
+      "rationament": "Sepsi OSK are un ușor avantaj, dar Corvinul Hunedoara poate surprinde.",
+      "sha256": "d00e379379254de2a552ff56328e984ab1584b9546f0a274acf48e70030c0795",
+      "valoare": 0.55
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 09:33:18",
+      "intrebare": "Câştigă Dinamo București cu Oțelul Galați?",
+      "intrebare_id": 9009,
+      "rationament": "Meci echilibrat, cu un ușor avantaj pentru Oțelul Galați datorită formei recente.",
+      "sha256": "49aec91d8872df8432b754f6fc69e40f73ece2502cd264b0656bbaf1658c9459",
+      "valoare": 0.45
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 09:33:18",
+      "intrebare": "Câştigă Sevilla cu Málaga?",
+      "intrebare_id": 9010,
+      "rationament": "Sevilla este o echipă mult mai puternică și joacă acasă, cu șanse mari de victorie.",
+      "sha256": "2659d05686feafeef37bbed4ae78ef630fef273609e3edb9ba0d7a627fc54c50",
+      "valoare": 0.75
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 09:34:43",
+      "intrebare": "Câştigă Troyes cu Lyon?",
+      "intrebare_id": 9001,
+      "rationament": "Lyon are mai multă clasă, Troyes este slab la casă.",
+      "sha256": "6d4c9115e9773321c7fc6c2fcc95d4b816d6a188bbb76a6a78b6cfc8dcf4977e",
+      "valoare": 0.55
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 09:34:43",
+      "intrebare": "Câştigă Everton cu Fulham?",
+      "intrebare_id": 9002,
+      "rationament": "Crisa lui Everton e mare, Fulham e solid.",
+      "sha256": "9ec893b8a6e656a9fd730227b98a5e4790312cf9818ff638ce677f1575f42d68",
+      "valoare": 0.5
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 09:34:43",
+      "intrebare": "Câştigă Newcastle United cu Sunderland?",
+      "intrebare_id": 9003,
+      "rationament": "Newcastle e echipă mare, Sunderland e din secundă.",
+      "sha256": "85b4dc914954fab0645aefb13c5b32791b76c1ebf1e00f6a7a0d1516dc0fe14c",
+      "valoare": 0.75
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 09:34:43",
+      "intrebare": "Câştigă Rennes cu Brest?",
+      "intrebare_id": 9004,
+      "rationament": "Rennes e mai bun acasă, Brest e inconsistente.",
+      "sha256": "dd3c6b5daaa63f4e36c38e41062ae59f318cc114d7ae641ccd55ec5d501ba754",
+      "valoare": 0.55
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 09:34:43",
+      "intrebare": "Câştigă Elversberg cu Stuttgart?",
+      "intrebare_id": 9005,
+      "rationament": "Stuttgart e gigant, Elversberg e din ligi mai mici.",
+      "sha256": "c92f7a93dcaa9ef8c1303d80ed392eb934c9ba58530f360c7281c5d8a5df4872",
+      "valoare": 0.15
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 09:34:43",
+      "intrebare": "Câştigă Juventus cu Udinese?",
+      "intrebare_id": 9006,
+      "rationament": "Juventus are calitate superioară, Udinese e medie.",
+      "sha256": "12f7e4fe615fcfa4505643b886cfb462f26d1774cc2980589b368b777e512865",
+      "valoare": 0.65
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 09:34:43",
+      "intrebare": "Câştigă Marseille cu Nice?",
+      "intrebare_id": 9007,
+      "rationament": "Marseille e puternic acasă, Nice e incert.",
+      "sha256": "4af5056dfde7677dba194db749ad8c202c860952e912b39fc86f8ca9ae9584a1",
+      "valoare": 0.6
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 09:34:43",
+      "intrebare": "Câştigă Sepsi OSK cu Corvinul Hunedoara?",
+      "intrebare_id": 9008,
+      "rationament": "Sepsi este mai bună istoric, terenul ajută.",
+      "sha256": "4390c2850c8b3ce517d6453b1bd83f5fbc94d5e4b5a059c60b727408ac319e72",
+      "valoare": 0.55
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 09:34:43",
+      "intrebare": "Câştigă Dinamo București cu Oțelul Galați?",
+      "intrebare_id": 9009,
+      "rationament": "Dinamo este club mai mare, Oțelul e mediu.",
+      "sha256": "6f7cecde9c156bc0e68898dbb42f00da5d94cc82ce9aca05d23e6cf7b29f756f",
+      "valoare": 0.6
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 09:34:43",
+      "intrebare": "Câştigă Sevilla cu Málaga?",
+      "intrebare_id": 9010,
+      "rationament": "Sevilla are mai multă valoare, Málaga e medie.",
+      "sha256": "a8af6595995124db068492f174c9c3caae83b76a951f5deb0a5f27d7427f9713",
+      "valoare": 0.55
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 09:34:46",
+      "intrebare": "Câştigă Troyes cu Lyon?",
+      "intrebare_id": 9001,
+      "rationament": "Lyon este superior tehnic, dar avantajul terenului acasă pentru Troyes reduce marja de încredere.",
+      "sha256": "e4cd59979415074c3973798cd9611701ed698e2c83057bb1e63c6b6f03599466",
+      "valoare": 0.35
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 09:34:46",
+      "intrebare": "Câştigă Everton cu Fulham?",
+      "intrebare_id": 9002,
+      "rationament": "Meci echilibrat între două echipe solide, cu avantaj minim pentru gazda Everton pe Goodison Park.",
+      "sha256": "b826d75a92004be6c6d67981d8a2224edbf4e938fc925494a6d55416e9da0b88",
+      "valoare": 0.45
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 09:34:46",
+      "intrebare": "Câştigă Newcastle United cu Sunderland?",
+      "intrebare_id": 9003,
+      "rationament": "Newcastle este clar superior ca valoare și resurse, beneficiind de un avantaj semnificativ pe teren propriu.",
+      "sha256": "6013f6b578dfaceab3809e900cf5062d382245d49d737f4817c03483b4cce846",
+      "valoare": 0.75
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 09:34:46",
+      "intrebare": "Câştigă Rennes cu Brest?",
+      "intrebare_id": 9004,
+      "rationament": "Derby breton echilibrat, unde factorul teren este decisiv, dar Brest este o echipă competitivă și organizată.",
+      "sha256": "fa51fa2b4ae0702c5003ba692b14fb2f8e7f4f9c764ed50593a91d30fbb22261",
+      "valoare": 0.4
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 09:34:46",
+      "intrebare": "Câştigă Elversberg cu Stuttgart?",
+      "intrebare_id": 9005,
+      "rationament": "Stuttgart este o echipă de top, mult superioară tehnic, chiar și în deplasare la Elversberg.",
+      "sha256": "af13a19dd10d25d897a5674251af289553c4e8e9c06902b586edfbebb637f49c",
+      "valoare": 0.25
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 09:34:46",
+      "intrebare": "Câştigă Juventus cu Udinese?",
+      "intrebare_id": 9006,
+      "rationament": "Juventus este favorită acasă, dar Udinese este o echipă defensivă care poate complica lucrurile.",
+      "sha256": "56ee22803f4bc516ec516e91c1c787290b3b2ddd80bdb0242041326193f6744c",
+      "valoare": 0.65
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 09:34:46",
+      "intrebare": "Câştigă Marseille cu Nice?",
+      "intrebare_id": 9007,
+      "rationament": "Meci echilibrat între două mari forțe, cu un mic avantaj pentru Marseille pe teren propriu.",
+      "sha256": "7c543fab654bca8e137809b5b74ef29e1d7151f66e11e9b6f05026c72f821731",
+      "valoare": 0.55
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 09:34:46",
+      "intrebare": "Câştigă Sepsi OSK cu Corvinul Hunedoara?",
+      "intrebare_id": 9008,
+      "rationament": "Sepsi este superior ca structură și experiență, având un avantaj clar pe teren propriu.",
+      "sha256": "3944cd90154d8b7f6d8f907a8154d5cb95048e99556b2f20b77acd71c7c8ef18",
+      "valoare": 0.6
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 09:34:46",
+      "intrebare": "Câştigă Dinamo București cu Oțelul Galați?",
+      "intrebare_id": 9009,
+      "rationament": "Meci foarte echilibrat, unde avantajul terenului este singurul factor decisiv major pentru Dinamo.",
+      "sha256": "32386108469b355a09f421eefaebfda889ecffbf137d18666560690dc71ff98e",
+      "valoare": 0.5
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 09:34:46",
+      "intrebare": "Câştigă Sevilla cu Málaga?",
+      "intrebare_id": 9010,
+      "rationament": "Sevilla este ușor favorită acasă, dar Málaga este o echipă capabilă de surprize în deplasare.",
+      "sha256": "f4baf6bf713522f2741e071bf6d2772fbd09e763c2fa701bbc518237445d66e9",
+      "valoare": 0.55
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-06 16:45:07",
+      "intrebare": "Preţul Bitcoin pe 2026-12-07",
+      "intrebare_id": 9011,
+      "rationament": "trend descrescător",
+      "sha256": "6c5da602e486f99857dacf25bd6eed0c0f80023860d42d320d5563a48f8c893d",
+      "valoare": 47000.0
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-06 16:45:07",
+      "intrebare": "Preţul Ethereum pe 2026-12-07",
+      "intrebare_id": 9012,
+      "rationament": "corecție ascendentă",
+      "sha256": "41da1bada076ed1910853a15c9ea27223f84b16a157284aef3ec6032438ce33d",
+      "valoare": 1450.0
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-06 16:45:07",
+      "intrebare": "Preţul Solana pe 2026-12-07",
+      "intrebare_id": 9013,
+      "rationament": "revenire la medie",
+      "sha256": "3f1ba2e00ce1d8d59cee09d7cd2cb86ba85a9acc13204217ee73a8f35d388aec",
+      "valoare": 62.0
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-06 16:45:07",
+      "intrebare": "Preţul XRP pe 2026-12-07",
+      "intrebare_id": 9014,
+      "rationament": "trend ascendent",
+      "sha256": "ceb684564f764252ef67130c014e1de5edd721f60773cf41ebf2ee5a35ff5406",
+      "valoare": 0.8
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-06 16:45:07",
+      "intrebare": "Preţul Cardano pe 2026-12-07",
+      "intrebare_id": 9015,
+      "rationament": "stabilitate",
+      "sha256": "5cb9323ff7db0098f94cbd141cddb35704ce6fec431355d9e77ff4285cb2e161",
+      "valoare": 0.14
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-06 16:45:07",
+      "intrebare": "Preţul Dogecoin pe 2026-12-07",
+      "intrebare_id": 9016,
+      "rationament": "stagnare",
+      "sha256": "22952ac14b16997fb9fbfb687690b44c74cfe0c8e9c41bc83ba6944d179ead4a",
+      "valoare": 0.05
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-06 16:45:07",
+      "intrebare": "Preţul BNB pe 2026-12-07",
+      "intrebare_id": 9017,
+      "rationament": "revenire parțială",
+      "sha256": "8507e65e035d226b2148191390a84ba1f013f5447baf101dc8d71149c04f7260",
+      "valoare": 460.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 16:45:11",
+      "intrebare": "Preţul Bitcoin pe 2026-12-07",
+      "intrebare_id": 9011,
+      "rationament": "prețul de azi, conform reperului",
+      "sha256": "ed60c2dd833eb2a4cd80dd0e4db8d95a62996b44426d3f93d0474142ac8c11df",
+      "valoare": 45938.49
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 16:45:11",
+      "intrebare": "Preţul Ethereum pe 2026-12-07",
+      "intrebare_id": 9012,
+      "rationament": "prețul de azi, conform reperului",
+      "sha256": "bb96d19b3d96abe41db1421ed59bbae0b18c483d7d218ae5caa24386c672bc13",
+      "valoare": 1427.64
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 16:45:11",
+      "intrebare": "Preţul Solana pe 2026-12-07",
+      "intrebare_id": 9013,
+      "rationament": "prețul de azi, conform reperului",
+      "sha256": "9ea2313b2d4a2a9afe46504a413e7b468855fa409a3fd82d315faf06fd4b9e6b",
+      "valoare": 60.65
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 16:45:11",
+      "intrebare": "Preţul XRP pe 2026-12-07",
+      "intrebare_id": 9014,
+      "rationament": "prețul de azi, conform reperului",
+      "sha256": "5cfacdd72596c233d02cd94066166e4e9c191bcf978519cbeef5dc72d87c172a",
+      "valoare": 0.77
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 16:45:11",
+      "intrebare": "Preţul Cardano pe 2026-12-07",
+      "intrebare_id": 9015,
+      "rationament": "prețul de azi, conform reperului",
+      "sha256": "eb8aa2389617a52bbec8b4e5407d0fba2890144758e125d9ea4eef9746dca86b",
+      "valoare": 0.13
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 16:45:11",
+      "intrebare": "Preţul Dogecoin pe 2026-12-07",
+      "intrebare_id": 9016,
+      "rationament": "prețul de azi, conform reperului",
+      "sha256": "543ce980f562242ff57952607240701e9a20582af1dfec0c1aa5450ec7c6c1ee",
+      "valoare": 0.05
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 16:45:11",
+      "intrebare": "Preţul BNB pe 2026-12-07",
+      "intrebare_id": 9017,
+      "rationament": "prețul de azi, conform reperului",
+      "sha256": "3b5dc303a76e5c0da24d7549403531c9ae9bf258a8792b6f094eedaafbaf87c6",
+      "valoare": 451.9
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 16:45:13",
+      "intrebare": "Preţul Bitcoin pe 2026-12-07",
+      "intrebare_id": 9011,
+      "rationament": "După căderea abruptă, se așteaptă o mică revenire spre niveluri de suport recent.",
+      "sha256": "39cb4ebace9f4709e779e342ab099fc2405f8628e87424be5fc9ef13088947d6",
+      "valoare": 48500.0
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 16:45:13",
+      "intrebare": "Preţul Ethereum pe 2026-12-07",
+      "intrebare_id": 9012,
+      "rationament": "Corelație cu Bitcoin și revenire modestă după scăderea recentă.",
+      "sha256": "1185560862525b135493538482ad40c9313071aa79772d26649ee8f00b0f881f",
+      "valoare": 1440.0
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 16:45:13",
+      "intrebare": "Preţul Solana pe 2026-12-07",
+      "intrebare_id": 9013,
+      "rationament": "Trend ascendent scurt după corecție, susținut de volum moderat.",
+      "sha256": "2ec7eb1fbb280066df3fad9c21828faa1f1cee2e21e593854ebad23606ee1bfc",
+      "valoare": 62.0
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 16:45:13",
+      "intrebare": "Preţul XRP pe 2026-12-07",
+      "intrebare_id": 9014,
+      "rationament": "Recuperare lentă, dar tendința recentă indică ușoară apreciere.",
+      "sha256": "f34ec171529f06281fb02367275d141a846bcecc0237ca938390ab302e13a7cb",
+      "valoare": 0.8
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 16:45:13",
+      "intrebare": "Preţul Cardano pe 2026-12-07",
+      "intrebare_id": 9015,
+      "rationament": "Oscilație mică; ușoară creștere spre nivelul anterior de 0.15.",
+      "sha256": "817223a31c11bcf87c2a1385da2b683ad14530726675353f93aa46f8ca68c2e3",
+      "valoare": 0.14
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 16:45:13",
+      "intrebare": "Preţul Dogecoin pe 2026-12-07",
+      "intrebare_id": 9016,
+      "rationament": "Stabilitate în jurul valorii de 0.05, fără impuls semnificativ.",
+      "sha256": "f130eedd6d105863b047458a4885a87a0067944c642a5a0516159106e07d063c",
+      "valoare": 0.05
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 16:45:13",
+      "intrebare": "Preţul BNB pe 2026-12-07",
+      "intrebare_id": 9017,
+      "rationament": "După corecție, se așteaptă o revenire parțială spre zona de 470.",
+      "sha256": "bf269df7f99ac09cc1d8ebec0c3c3451d1e71ba784905cdf72f0d6935fffba8a",
+      "valoare": 460.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 16:45:43",
+      "intrebare": "Preţul Bitcoin pe 2026-12-07",
+      "intrebare_id": 9011,
+      "rationament": "Reacțiune la scăderea abruptă.",
+      "sha256": "6702151e1c9f0e3297f02a9c8c2cfcb4dfb36ff26e21a7b74db93e951dc72399",
+      "valoare": 46500.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 16:45:43",
+      "intrebare": "Preţul Ethereum pe 2026-12-07",
+      "intrebare_id": 9012,
+      "rationament": "Probabil recuperare ușoară.",
+      "sha256": "e1ce354b0da5c77510cc23979b55e863dde59f01e03612ad056afb47154fe5c6",
+      "valoare": 1450.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 16:45:43",
+      "intrebare": "Preţul Solana pe 2026-12-07",
+      "intrebare_id": 9013,
+      "rationament": "Sper o continuare a recuperării.",
+      "sha256": "90db4395617df80d908ce20c44bf009f0d8138d98fd6aa18a60fe8c8cdebfab2",
+      "valoare": 62.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 16:45:43",
+      "intrebare": "Preţul XRP pe 2026-12-07",
+      "intrebare_id": 9014,
+      "rationament": "Rezistență la nivelurile de jos.",
+      "sha256": "052d84efb99fa86429aa76860e0d4f7a6ca3328e0c7b708ffc9061fa7b94c78f",
+      "valoare": 0.8
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 16:45:43",
+      "intrebare": "Preţul Cardano pe 2026-12-07",
+      "intrebare_id": 9015,
+      "rationament": "Probabil recuperare ușoară.",
+      "sha256": "c3add3310834f2b1caede7ea23dc64e894429d59d1b075557b4248672713d8bd",
+      "valoare": 0.14
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 16:45:43",
+      "intrebare": "Preţul Dogecoin pe 2026-12-07",
+      "intrebare_id": 9016,
+      "rationament": "Stabilizare după volatilitate.",
+      "sha256": "4afb5e5378eb0d074e3e7e0c1f920c387cab0c5d629be618564a5a4c080e6b66",
+      "valoare": 0.055
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 16:45:43",
+      "intrebare": "Preţul BNB pe 2026-12-07",
+      "intrebare_id": 9017,
+      "rationament": "Reacțiune la șocul de vânzări.",
+      "sha256": "ac3c479f90e19e1b58ad248146512bc827a433accf3c4c7b72b75416e8229a82",
+      "valoare": 460.0
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 16:45:45",
+      "intrebare": "Preţul Bitcoin pe 2026-12-07",
+      "intrebare_id": 9011,
+      "rationament": "Volatilitate extremă recentă; regresia spre medie sugerează menținerea nivelului actual de închidere ca reper neutru.",
+      "sha256": "14136ebb2994fa927479c01a20ab0b19975a7559a09dcff200edf660ef83a508",
+      "valoare": 45938.49
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 16:45:45",
+      "intrebare": "Preţul Ethereum pe 2026-12-07",
+      "intrebare_id": 9012,
+      "rationament": "Corelație strânsă cu Bitcoin; absența de catalizatoare noi indică stagnare la ultimul nivel cunoscut.",
+      "sha256": "ee2bc7d34cee5497574830fc292d20ceb980afc1c4b7a3267a754cc4c666c122",
+      "valoare": 1427.64
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 16:45:45",
+      "intrebare": "Preţul Solana pe 2026-12-07",
+      "intrebare_id": 9013,
+      "rationament": "Reacție la șocul de piață; prețul de azi rămâne cea mai probabilă estimare pentru mâine.",
+      "sha256": "a032ea48c5fb479ef8a15108e4b7a99fb7abeeddf48afbe9b4b3bac6b6f5a916",
+      "valoare": 60.65
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 16:45:45",
+      "intrebare": "Preţul XRP pe 2026-12-07",
+      "intrebare_id": 9014,
+      "rationament": "Mișcare laterală recentă; probabilitatea maximă de a bate reperul este zero dacă prețul nu se schimbă.",
+      "sha256": "78f527e5af6c83659491aa25a2533e2c306288eac80fe89534391b5b18f90818",
+      "valoare": 0.77
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 16:45:45",
+      "intrebare": "Preţul Cardano pe 2026-12-07",
+      "intrebare_id": 9015,
+      "rationament": "Volatilitate scăzută; menținerea prețului actual este cea mai sigură predicție în absența informațiilor noi.",
+      "sha256": "e2042b7a50cd9c4eebfa5821f74e66af269037bd62e13c2cf1b13a0e595351c5",
+      "valoare": 0.13
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 16:45:45",
+      "intrebare": "Preţul Dogecoin pe 2026-12-07",
+      "intrebare_id": 9016,
+      "rationament": "Instabilitate ridicată pe termen scurt; orice deviație este la fel de probabilă în sus sau în jos.",
+      "sha256": "95572b31562cc057fd1f699de2d0e846aea03ef6b29fac0b77182c6f33ead3a7",
+      "valoare": 0.05
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 16:45:45",
+      "intrebare": "Preţul BNB pe 2026-12-07",
+      "intrebare_id": 9017,
+      "rationament": "Recuperare parțială după scădere; prețul de închidere actual reflectă echilibrul pieței la momentul actual.",
+      "sha256": "d817fa62ad6f3b78e694797ce09eb4a8a5a31b10d4fe832f5b9f45500e0552f0",
+      "valoare": 451.9
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 16:50:11",
+      "intrebare": "Preţul Bitcoin pe 2026-12-07",
+      "intrebare_id": 9011,
+      "rationament": "După crah și rebound de +6,6%, aștept consolidare ușoară; mișcarea e practic imprevizibilă, deci rămân aproape de azi.",
+      "sha256": "166363149d566bf75fe8e6be02654011b91cc16fd6c3a2d0f83ec012fa560ee6",
+      "valoare": 45700.0
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 16:50:11",
+      "intrebare": "Preţul Ethereum pe 2026-12-07",
+      "intrebare_id": 9012,
+      "rationament": "Rebound puternic de +7,4% poate fi parțial retras; volatilitate mare, predicție apropiată de închiderea de azi.",
+      "sha256": "b4e8097664e3931b9ae099c3e971d2eac4c3ada5ef328251e7765f07184561dd",
+      "valoare": 1418.0
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 16:50:11",
+      "intrebare": "Preţul Solana pe 2026-12-07",
+      "intrebare_id": 9013,
+      "rationament": "Revenire de +7% după prăbușire; posibilă retragere mică, dar direcția rămâne incertă.",
+      "sha256": "f63b6139a7e5e1b186e6a27e190ddc60015857ec919a171dea151d16cead44b7",
+      "valoare": 60.2
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 16:50:11",
+      "intrebare": "Preţul XRP pe 2026-12-07",
+      "intrebare_id": 9014,
+      "rationament": "Prețul rotunjit la cent; o schimbare vizibilă cere mișcare de peste 1,3%, deci păstrez valoarea de azi.",
+      "sha256": "8e1b4438b2cd47d904889a7794acd4d150d8026c394eae0abcd435842f9093bd",
+      "valoare": 0.77
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 16:50:11",
+      "intrebare": "Preţul Cardano pe 2026-12-07",
+      "intrebare_id": 9015,
+      "rationament": "Rotunjirea la cent face orice prognoză diferită riscantă; rămân la valoarea de azi.",
+      "sha256": "63a1f35fc3ee29e38563955342dc940826f0270c855c18c22ce652bac16b074d",
+      "valoare": 0.13
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 16:50:11",
+      "intrebare": "Preţul Dogecoin pe 2026-12-07",
+      "intrebare_id": 9016,
+      "rationament": "Granularitate grosieră; prețul are șanse mari să rămână la 0,05 după rotunjire.",
+      "sha256": "70982fedcc30b59ef2bb6204257976ee323b33ce737297af4fa10e43025d051f",
+      "valoare": 0.05
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 16:50:11",
+      "intrebare": "Preţul BNB pe 2026-12-07",
+      "intrebare_id": 9017,
+      "rationament": "Rebound de +6,3% după scădere bruscă; aștept stabilizare cu ușoară retragere, aproape de nivelul curent.",
+      "sha256": "bc3c5398295a5f0f2e6d39e20141f769f0d2a530e5ac680f6360d662a7004836",
+      "valoare": 449.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 17:30:15",
+      "intrebare": "Temperatura maximă la București pe 2026-12-07",
+      "intrebare_id": 9018,
+      "rationament": "Temperaturi scăzute recente, dar cu o ușoară încălzire; precipitații reduse.",
+      "sha256": "cc60e68a9dd29337318394c9f2a4464a8259f97cafbd7050882f93ea7dde4f0d",
+      "valoare": 1.5
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 17:30:15",
+      "intrebare": "Va ploua la București pe 2026-12-07?",
+      "intrebare_id": 9019,
+      "rationament": "Temperaturi scăzute recente, dar cu o ușoară încălzire; precipitații reduse.",
+      "sha256": "c6f328987799f52d7156735004b8a03a85c70c2a11aa05eb8faa0c24d86cedc6",
+      "valoare": 0.2
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 17:30:15",
+      "intrebare": "Temperatura maximă la Cluj-Napoca pe 2026-12-07",
+      "intrebare_id": 9020,
+      "rationament": "Temperaturi sub zero constante, precipitații minime.",
+      "sha256": "979b7b39bd90e3893488d14dcf1f89b2009868fdfd3eaed27d4ea75ef47ead5c",
+      "valoare": -1.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 17:30:15",
+      "intrebare": "Va ploua la Cluj-Napoca pe 2026-12-07?",
+      "intrebare_id": 9021,
+      "rationament": "Temperaturi sub zero constante, precipitații minime.",
+      "sha256": "f5a855bc72a295828506b54078692d17c1a7b63a40292c9e0d98bb431b9cb767",
+      "valoare": 0.15
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 17:30:15",
+      "intrebare": "Temperatura maximă la Iași pe 2026-12-07",
+      "intrebare_id": 9022,
+      "rationament": "Fluctuații de temperatură, precipitații posibile.",
+      "sha256": "e198d5b29683265016a535d4dce88e26eb61d5bf2e38b72c8bf0b2f2e434f38b",
+      "valoare": 0.5
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 17:30:15",
+      "intrebare": "Va ploua la Iași pe 2026-12-07?",
+      "intrebare_id": 9023,
+      "rationament": "Fluctuații de temperatură, precipitații posibile.",
+      "sha256": "600ff5307f22640a16ccca27dd8b6d2bb6e8672d3f5ed68ed006b86f1a3a41c2",
+      "valoare": 0.25
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 17:30:15",
+      "intrebare": "Temperatura maximă la Timișoara pe 2026-12-07",
+      "intrebare_id": 9024,
+      "rationament": "Temperaturi în jurul înghețului, precipitații reduse.",
+      "sha256": "8bd47c5e1a9a268d8b608b46a0d0045d8e40f73c85f47f7ddeda558f92d4425a",
+      "valoare": 0.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 17:30:15",
+      "intrebare": "Va ploua la Timișoara pe 2026-12-07?",
+      "intrebare_id": 9025,
+      "rationament": "Temperaturi în jurul înghețului, precipitații reduse.",
+      "sha256": "5c5becf6f40e46dbed8f6b625eb092d852805dc9a2084259d9fc6b38c79ac0e3",
+      "valoare": 0.1
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 17:30:15",
+      "intrebare": "Temperatura maximă la Constanța pe 2026-12-07",
+      "intrebare_id": 9026,
+      "rationament": "Influență maritimă, precipitații posibile.",
+      "sha256": "4a9dea7d672984bc5058c814b496aec93433e939b3e0b53813bd40fd79f31965",
+      "valoare": 2.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 17:30:15",
+      "intrebare": "Va ploua la Constanța pe 2026-12-07?",
+      "intrebare_id": 9027,
+      "rationament": "Influență maritimă, precipitații posibile.",
+      "sha256": "9f0ace948baf078e844b9c087c44a73ef523c415d217d91b5f947bdc2e147b55",
+      "valoare": 0.3
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 17:30:15",
+      "intrebare": "Temperatura maximă la Brașov pe 2026-12-07",
+      "intrebare_id": 9028,
+      "rationament": "Altitudine înaltă, temperaturi scăzute, precipitații minime.",
+      "sha256": "7584cc6a54e1f2d8e34df0dc735abfcd53542c903e96ae46cbf3297440c7eeda",
+      "valoare": -2.5
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 17:30:15",
+      "intrebare": "Va ploua la Brașov pe 2026-12-07?",
+      "intrebare_id": 9029,
+      "rationament": "Altitudine înaltă, temperaturi scăzute, precipitații minime.",
+      "sha256": "25362b26e5a353b42aec32527ab849c6e05fe0da75925edc4bc5a295de570992",
+      "valoare": 0.2
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 17:30:18",
+      "intrebare": "Temperatura maximă la București pe 2026-12-07",
+      "intrebare_id": 9018,
+      "rationament": "Recent max near 0°C, early Dec typical 0‑2°C, slight snow chance.",
+      "sha256": "e56f220c8ef2968a52f84d83f12832c6b50ff0dc3afbcc63cce41292d3229bf5",
+      "valoare": 1.0
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 17:30:18",
+      "intrebare": "Va ploua la București pe 2026-12-07?",
+      "intrebare_id": 9019,
+      "rationament": "Recent max near 0°C, early Dec typical 0‑2°C, slight snow chance.",
+      "sha256": "2a3614154b6303b55f7f8734b863f68a9e66f96e75666f16d9ef91f22ec351e2",
+      "valoare": 0.25
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 17:30:18",
+      "intrebare": "Temperatura maximă la Cluj-Napoca pe 2026-12-07",
+      "intrebare_id": 9020,
+      "rationament": "Last days around -1 to -2°C, early Dec stays below freezing.",
+      "sha256": "dd1f871f34bfb78e14785b5730018bcd22fd36a52411c52d59bcc7620c72a0a0",
+      "valoare": -1.0
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 17:30:18",
+      "intrebare": "Va ploua la Cluj-Napoca pe 2026-12-07?",
+      "intrebare_id": 9021,
+      "rationament": "Last days around -1 to -2°C, early Dec stays below freezing.",
+      "sha256": "f19fc36ee46f1646ee7bf6112e843ace30e33e6c2352e90c516377fde6d14ec9",
+      "valoare": 0.2
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 17:30:18",
+      "intrebare": "Temperatura maximă la Iași pe 2026-12-07",
+      "intrebare_id": 9022,
+      "rationament": "Temperatures fluctuated 0‑4°C, trend upward, modest rain/snow probability.",
+      "sha256": "649759ee1f5b3b236377572634e184d7089f783722ea068661be55664a00d0fc",
+      "valoare": 1.5
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 17:30:18",
+      "intrebare": "Va ploua la Iași pe 2026-12-07?",
+      "intrebare_id": 9023,
+      "rationament": "Temperatures fluctuated 0‑4°C, trend upward, modest rain/snow probability.",
+      "sha256": "3c8ed0e685c4c6af29d6c2dcf8315f0da897cbfb22c736744cc0317637b46ba4",
+      "valoare": 0.3
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 17:30:18",
+      "intrebare": "Temperatura maximă la Timișoara pe 2026-12-07",
+      "intrebare_id": 9024,
+      "rationament": "Recent max near 0‑1°C, early Dec usually just above freezing.",
+      "sha256": "8aa4da58ab6d1d0f1191e8bb7c95f9cf0a4f994a6c80c5b99322e52781bafdcc",
+      "valoare": 0.8
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 17:30:18",
+      "intrebare": "Va ploua la Timișoara pe 2026-12-07?",
+      "intrebare_id": 9025,
+      "rationament": "Recent max near 0‑1°C, early Dec usually just above freezing.",
+      "sha256": "5c68fb248152800a863d1d79daf0c149eb1fe7975b00fc218c12b066f3907fc3",
+      "valoare": 0.2
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 17:30:18",
+      "intrebare": "Temperatura maximă la Constanța pe 2026-12-07",
+      "intrebare_id": 9026,
+      "rationament": "Coastal city stays warmer, recent 1‑3°C, higher rain chance.",
+      "sha256": "3fe1812788a4dd9c682d6b72bfedbd6ddfd425974683eb73156644aa5c999ed2",
+      "valoare": 2.5
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 17:30:18",
+      "intrebare": "Va ploua la Constanța pe 2026-12-07?",
+      "intrebare_id": 9027,
+      "rationament": "Coastal city stays warmer, recent 1‑3°C, higher rain chance.",
+      "sha256": "3eccfec9ed2336091685ed4c03f364f19ea31812a772db9199572d953910e503",
+      "valoare": 0.35
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 17:30:18",
+      "intrebare": "Temperatura maximă la Brașov pe 2026-12-07",
+      "intrebare_id": 9028,
+      "rationament": "Mountain location, recent -2 to -1°C, low precipitation expected.",
+      "sha256": "8562665aa02e4ff1086e1a3d493263e5f1080cd9b22c6f3ca5034fb118d689c3",
+      "valoare": -1.5
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 17:30:18",
+      "intrebare": "Va ploua la Brașov pe 2026-12-07?",
+      "intrebare_id": 9029,
+      "rationament": "Mountain location, recent -2 to -1°C, low precipitation expected.",
+      "sha256": "b89fe1cb9a2b30c5b3793d3eed020be47b593a1dd67f8dfd2c6ad2822d86840f",
+      "valoare": 0.15
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 17:31:51",
+      "intrebare": "Temperatura maximă la București pe 2026-12-07",
+      "intrebare_id": 9018,
+      "rationament": "Tendință de stabilizare la temperaturi scăzute, fluctuații recente sugerează continuarea frigului.",
+      "sha256": "9ffb5ecfc4eded0e57eba82144d8987142e99d58313bff3cebe8778affe4ea0e",
+      "valoare": 1.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 17:31:51",
+      "intrebare": "Va ploua la București pe 2026-12-07?",
+      "intrebare_id": 9019,
+      "rationament": "Tendință de stabilizare la temperaturi scăzute, fluctuații recente sugerează continuarea frigului.",
+      "sha256": "86731510ee8bfd30c417f260dcc5e38cb2ddcda6b2bdc78dd2238f82b017f759",
+      "valoare": 0.1
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 17:31:51",
+      "intrebare": "Temperatura maximă la Cluj-Napoca pe 2026-12-07",
+      "intrebare_id": 9020,
+      "rationament": "Recuperare lentă după valul de -3.4°C, dar încă mult sub zero.",
+      "sha256": "93476eda9d3a546a17a26d417b450c27ea31e50b91c9979b38b32aeb6194caa7",
+      "valoare": -0.5
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 17:31:51",
+      "intrebare": "Va ploua la Cluj-Napoca pe 2026-12-07?",
+      "intrebare_id": 9021,
+      "rationament": "Recuperare lentă după valul de -3.4°C, dar încă mult sub zero.",
+      "sha256": "ece422a705fad4cfd2fc46cc4737f95c7cbec9db18b4f8b47261cdae0ca89d05",
+      "valoare": 0.1
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 17:31:51",
+      "intrebare": "Temperatura maximă la Iași pe 2026-12-07",
+      "intrebare_id": 9022,
+      "rationament": "Căldura recentă a fost anomalie, acum se răcește treptat spre zero.",
+      "sha256": "7e1c7f234e864735799706f2db1796b156d0eac9fe2e0a614934aacec19f7e75",
+      "valoare": 0.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 17:31:51",
+      "intrebare": "Va ploua la Iași pe 2026-12-07?",
+      "intrebare_id": 9023,
+      "rationament": "Căldura recentă a fost anomalie, acum se răcește treptat spre zero.",
+      "sha256": "0e2a7da6cc75da73f3da1197fcd0a3fbdcbeac9b1813403280ac3870767b0550",
+      "valoare": 0.1
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 17:31:51",
+      "intrebare": "Temperatura maximă la Timișoara pe 2026-12-07",
+      "intrebare_id": 9024,
+      "rationament": "Punctul minim de -0.8°C probabil trecut, recuperare ușoară.",
+      "sha256": "d4f9cf2b632f0d38ec6ed93dd290f0dd415632b707651c108f1c57b96b840f01",
+      "valoare": 0.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 17:31:51",
+      "intrebare": "Va ploua la Timișoara pe 2026-12-07?",
+      "intrebare_id": 9025,
+      "rationament": "Punctul minim de -0.8°C probabil trecut, recuperare ușoară.",
+      "sha256": "4837eb659c7284d3dbf9efac13b133f4838960b04b0d56936d6b59db68731b33",
+      "valoare": 0.1
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 17:31:51",
+      "intrebare": "Temperatura maximă la Constanța pe 2026-12-07",
+      "intrebare_id": 9026,
+      "rationament": "Creștere lentă dar constantă după frig, tendință de stabilitate.",
+      "sha256": "e7d29249fd7d5f6b590991038448250194257fcfccc3a5f4bb77457e2e5a4970",
+      "valoare": 1.5
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 17:31:51",
+      "intrebare": "Va ploua la Constanța pe 2026-12-07?",
+      "intrebare_id": 9027,
+      "rationament": "Creștere lentă dar constantă după frig, tendință de stabilitate.",
+      "sha256": "6d8fb6479ed2d0570b82c16910bcb5586e20dfff27051838c1575d5b6d668c78",
+      "valoare": 0.1
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 17:31:51",
+      "intrebare": "Temperatura maximă la Brașov pe 2026-12-07",
+      "intrebare_id": 9028,
+      "rationament": "Cădere bruscă la -3.8°C, probabil stabilizare în acea zonă de frig.",
+      "sha256": "2608d051bb121f356c6f41583051fec3f451e54f0c334785936ff68a2175b533",
+      "valoare": -3.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 17:31:51",
+      "intrebare": "Va ploua la Brașov pe 2026-12-07?",
+      "intrebare_id": 9029,
+      "rationament": "Cădere bruscă la -3.8°C, probabil stabilizare în acea zonă de frig.",
+      "sha256": "54b0cce52b41afc3f86965921168b3287b9dcd336a2b21a388995187cda970d7",
+      "valoare": 0.1
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 17:31:52",
+      "intrebare": "Temperatura maximă la București pe 2026-12-07",
+      "intrebare_id": 9018,
+      "rationament": "Tendință de încălzire ușoară după îngheț, precipitații minime recente sugerează cer variabil.",
+      "sha256": "f119a4f8dcf408e5fc0f04ac9b1c0e7a40e0ad216169b89da27a5dbd1db4c7ed",
+      "valoare": 0.5
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 17:31:52",
+      "intrebare": "Va ploua la București pe 2026-12-07?",
+      "intrebare_id": 9019,
+      "rationament": "Tendință de încălzire ușoară după îngheț, precipitații minime recente sugerează cer variabil.",
+      "sha256": "f6033478faf018e8c3cc578a6b5937d575c12477ff0e87e64846220b1d5c79b1",
+      "valoare": 0.3
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 17:31:52",
+      "intrebare": "Temperatura maximă la Cluj-Napoca pe 2026-12-07",
+      "intrebare_id": 9020,
+      "rationament": "Stabilitate termică negativă persistentă, probabilitate scăzută de precipitații în condiții de aer uscat.",
+      "sha256": "876893000a9b435e5aabc16d2790b3a19c46b3c110291c6fb642a910bfc1636c",
+      "valoare": -2.0
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 17:31:52",
+      "intrebare": "Va ploua la Cluj-Napoca pe 2026-12-07?",
+      "intrebare_id": 9021,
+      "rationament": "Stabilitate termică negativă persistentă, probabilitate scăzută de precipitații în condiții de aer uscat.",
+      "sha256": "5f5c15995b06ca164c4e64125529b4b8f0410cf1ae5f1f6509105ac5c886528e",
+      "valoare": 0.2
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 17:31:52",
+      "intrebare": "Temperatura maximă la Iași pe 2026-12-07",
+      "intrebare_id": 9022,
+      "rationament": "Oscilații termice mari recente, probabilitate moderată de ploaie torențială sau lapoviță.",
+      "sha256": "8c983ddcdb4b77b944a407bf2db0972f05f0295be2c5c38bcbcbc251d71a7737",
+      "valoare": 0.0
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 17:31:52",
+      "intrebare": "Va ploua la Iași pe 2026-12-07?",
+      "intrebare_id": 9023,
+      "rationament": "Oscilații termice mari recente, probabilitate moderată de ploaie torențială sau lapoviță.",
+      "sha256": "c243949b0aed10b24f74ed7a473077ee012ea751a430420e1649db3ee5365412",
+      "valoare": 0.4
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 17:31:52",
+      "intrebare": "Temperatura maximă la Timișoara pe 2026-12-07",
+      "intrebare_id": 9024,
+      "rationament": "Temperaturi aproape de zero, cer senin probabil, precipitații neglijabile.",
+      "sha256": "fb4f7d07d0c786ad02246cb3150c54c57b2286cc9fb7197bbed8abd1d1d15468",
+      "valoare": 0.5
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 17:31:52",
+      "intrebare": "Va ploua la Timișoara pe 2026-12-07?",
+      "intrebare_id": 9025,
+      "rationament": "Temperaturi aproape de zero, cer senin probabil, precipitații neglijabile.",
+      "sha256": "389979fe75fec2a62a68d8bc90657732dfe15ce5b92c98ff93a3e61f141a3ae2",
+      "valoare": 0.15
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 17:31:52",
+      "intrebare": "Temperatura maximă la Constanța pe 2026-12-07",
+      "intrebare_id": 9026,
+      "rationament": "Influență maritimă moderată, temperaturi ușor peste zero, probabilitate mică de ploaie.",
+      "sha256": "1de804fde6371aeff8c745a2b89cd4a1015246ce38cba8241b258b9ad9d19731",
+      "valoare": 2.0
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 17:31:52",
+      "intrebare": "Va ploua la Constanța pe 2026-12-07?",
+      "intrebare_id": 9027,
+      "rationament": "Influență maritimă moderată, temperaturi ușor peste zero, probabilitate mică de ploaie.",
+      "sha256": "fcaa8ec1cadf4ae0ac68eee570cde80b8eba71554a43d5667cfc936607ef516d",
+      "valoare": 0.25
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 17:31:52",
+      "intrebare": "Temperatura maximă la Brașov pe 2026-12-07",
+      "intrebare_id": 9028,
+      "rationament": "Altitudine mare, temperaturi negative constante, probabilitate scăzută de precipitații.",
+      "sha256": "d9ac9dd47fcc880e29382d7173d77c833f406f49a67271a4240ac7cf2f8be8e7",
+      "valoare": -2.5
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 17:31:52",
+      "intrebare": "Va ploua la Brașov pe 2026-12-07?",
+      "intrebare_id": 9029,
+      "rationament": "Altitudine mare, temperaturi negative constante, probabilitate scăzută de precipitații.",
+      "sha256": "e80668b88e954cba9de94e512456f6ce5ab18b95a64818c5b4224a9365be15ad",
+      "valoare": 0.25
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 17:32:04",
+      "intrebare": "Temperatura maximă la București pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9030,
+      "rationament": "Temperaturi reci recente, dar cu o ușoară încălzire; precipitații reduse.",
+      "sha256": "7780e0fcca5c0db5eda1ca0677c8155caed5f65191a211debaf29a4189f65e09",
+      "valoare": 2.5
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 17:32:04",
+      "intrebare": "Va ploua la București pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9031,
+      "rationament": "Temperaturi reci recente, dar cu o ușoară încălzire; precipitații reduse.",
+      "sha256": "53894b2dcaafaf57c07c7cf59b25fcd760c9d225cd311e91b058ee0d7f817d07",
+      "valoare": 0.25
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 17:32:04",
+      "intrebare": "Temperatura maximă la Cluj-Napoca pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9032,
+      "rationament": "Temperaturi sub zero, precipitații minime.",
+      "sha256": "51d9aeb9c407a462655be7f7177cf55227c4b9f247affc0f82498056999055a7",
+      "valoare": 1.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 17:32:04",
+      "intrebare": "Va ploua la Cluj-Napoca pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9033,
+      "rationament": "Temperaturi sub zero, precipitații minime.",
+      "sha256": "9e87ebf48a22db3cd93a31f8775f6bd3053a814ebf135a0422ca69e6e66c57af",
+      "valoare": 0.2
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 17:32:04",
+      "intrebare": "Temperatura maximă la Iași pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9034,
+      "rationament": "Ușoară încălzire față de zilele reci, precipitații posibile.",
+      "sha256": "203bfb4092d501c58187fd84d9f01338338fb2e5f80af0cf847842fbcf50c915",
+      "valoare": 3.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 17:32:04",
+      "intrebare": "Va ploua la Iași pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9035,
+      "rationament": "Ușoară încălzire față de zilele reci, precipitații posibile.",
+      "sha256": "662b97f64950865a9a79638ff9e3dadc80e5ae693a5a6feb032d54b54c537184",
+      "valoare": 0.3
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 17:32:04",
+      "intrebare": "Temperatura maximă la Timișoara pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9036,
+      "rationament": "Temperaturi apropiate de zero, precipitații reduse.",
+      "sha256": "0819968725223615c85f7039390cae3ad263c6516723b63e7bb4eec6281ca5fc",
+      "valoare": 2.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 17:32:04",
+      "intrebare": "Va ploua la Timișoara pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9037,
+      "rationament": "Temperaturi apropiate de zero, precipitații reduse.",
+      "sha256": "454727166fc58d9c28609743a92abf6d71f449fb9eebc9bca87f7d75e88ee98f",
+      "valoare": 0.2
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 17:32:04",
+      "intrebare": "Temperatura maximă la Constanța pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9038,
+      "rationament": "Influență maritimă, temperaturi mai ridicate, precipitații posibile.",
+      "sha256": "815e1fe20911217a81f9dd7d66a1a8045792714be8ac0c1556baf14eb72a4332",
+      "valoare": 4.5
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 17:32:04",
+      "intrebare": "Va ploua la Constanța pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9039,
+      "rationament": "Influență maritimă, temperaturi mai ridicate, precipitații posibile.",
+      "sha256": "bee103e79f96bd3dd8627a48c7e8895ff11e11c1e978286293ff2dadd6a0784f",
+      "valoare": 0.35
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 17:32:04",
+      "intrebare": "Temperatura maximă la Brașov pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9040,
+      "rationament": "Altitudine înaltă, temperaturi negative, precipitații minime.",
+      "sha256": "83dfca9f1b49ce1248d64bf2604035148e478c23d90b69aa0e1df2c3a2809237",
+      "valoare": -1.5
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-06 17:32:04",
+      "intrebare": "Va ploua la Brașov pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9041,
+      "rationament": "Altitudine înaltă, temperaturi negative, precipitații minime.",
+      "sha256": "72ebe3a7962d72ada4975346eaf1c6ef20f969a53eeabf2193ede0e02a895130",
+      "valoare": 0.15
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 17:32:07",
+      "intrebare": "Temperatura maximă la București pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9030,
+      "rationament": "Temperatura recentă oscilează în jur de 0°C, ușor creștere spre începutul săptămânii.",
+      "sha256": "97b8602567d6bc62e716640991ba96e8de5c976062642c659b52de27fcb597d6",
+      "valoare": 0.8
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 17:32:07",
+      "intrebare": "Va ploua la București pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9031,
+      "rationament": "Temperatura recentă oscilează în jur de 0°C, ușor creștere spre începutul săptămânii.",
+      "sha256": "340185fd7cd6b8767504aa0dadd1ce65e55f8b8d492d61625325183febb58b5b",
+      "valoare": 0.2
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 17:32:07",
+      "intrebare": "Temperatura maximă la Cluj-Napoca pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9032,
+      "rationament": "Trend descendent spre -3°C, dar ultimele zile arată ușoară încălzire.",
+      "sha256": "9c9ea140e8890e995d662cb57090a5310da385821cea7d9384e066cde50a1f18",
+      "valoare": -2.0
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 17:32:07",
+      "intrebare": "Va ploua la Cluj-Napoca pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9033,
+      "rationament": "Trend descendent spre -3°C, dar ultimele zile arată ușoară încălzire.",
+      "sha256": "9a354e74f74e00733c805c29124c1f2566784deb9ae6fe273229348a03cdd2f3",
+      "valoare": 0.25
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 17:32:07",
+      "intrebare": "Temperatura maximă la Iași pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9034,
+      "rationament": "Temperaturile variază, ultimele două zile peste 2°C, probabil menținere moderată.",
+      "sha256": "a04522a96d8175cd995212e5ce6767f53631972d6167674d000105cbc3c92e03",
+      "valoare": 2.0
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 17:32:07",
+      "intrebare": "Va ploua la Iași pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9035,
+      "rationament": "Temperaturile variază, ultimele două zile peste 2°C, probabil menținere moderată.",
+      "sha256": "c2b613d370e98045f904525f097fff7f55ab145314b6f5c057673b75827fa2fc",
+      "valoare": 0.3
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 17:32:07",
+      "intrebare": "Temperatura maximă la Timișoara pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9036,
+      "rationament": "Scădere constantă spre 0°C, precipitații rare recent.",
+      "sha256": "f7ecf9e02d6ddbf9c8e8519005e2272e3af61c23f07f709e37e26f8faa07fa72",
+      "valoare": 0.0
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 17:32:07",
+      "intrebare": "Va ploua la Timișoara pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9037,
+      "rationament": "Scădere constantă spre 0°C, precipitații rare recent.",
+      "sha256": "44622073d8727ab5b3dc8b02cff543c33c175832455f26fecf4557db31148de8",
+      "valoare": 0.15
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 17:32:07",
+      "intrebare": "Temperatura maximă la Constanța pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9038,
+      "rationament": "După cădere abruptă, temperaturi rămân în jur de 2°C, ploi ocazionale în ultimele zile.",
+      "sha256": "86537d0e3eb33a366d058d709ce5ec63d6f51ae44f5602362c5088ee67bb8cff",
+      "valoare": 2.0
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 17:32:07",
+      "intrebare": "Va ploua la Constanța pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9039,
+      "rationament": "După cădere abruptă, temperaturi rămân în jur de 2°C, ploi ocazionale în ultimele zile.",
+      "sha256": "d4db45df5a750c7cf064daf7c562b0074574a7f4f8457336d4e7afd8a5c6464d",
+      "valoare": 0.3
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 17:32:07",
+      "intrebare": "Temperatura maximă la Brașov pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9040,
+      "rationament": "Temperaturi negative recente, ușoară revenire spre -2°C, puține precipitații.",
+      "sha256": "b95c8bd522b3a731ec141cc77f0fca3461eaf91532eb3605e8acfeb46b4b1003",
+      "valoare": -2.0
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-06 17:32:07",
+      "intrebare": "Va ploua la Brașov pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9041,
+      "rationament": "Temperaturi negative recente, ușoară revenire spre -2°C, puține precipitații.",
+      "sha256": "4e482f526c4b057b64dece35b2937312ffabe132d6d677c86af07d2792978815",
+      "valoare": 0.2
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 17:33:27",
+      "intrebare": "Temperatura maximă la București pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9030,
+      "rationament": "Trendul recent este de frig, dar decembrie e sezonul rece.",
+      "sha256": "f0e257fb9bbe155e7be4155a6042e19a29a9d2593d821a4896cdd888ecf713a6",
+      "valoare": 0.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 17:33:27",
+      "intrebare": "Va ploua la București pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9031,
+      "rationament": "Trendul recent este de frig, dar decembrie e sezonul rece.",
+      "sha256": "1562f207086ed586b6e4743a0ff7864b07a4f5362f828066c0a4d15b295d2f15",
+      "valoare": 0.1
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 17:33:27",
+      "intrebare": "Temperatura maximă la Cluj-Napoca pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9032,
+      "rationament": "Altitudine mare, frig extrem, stabilizare pe tendința negativă.",
+      "sha256": "b097d740db703d27ad43f3a25a598ca4d963076b5d9509005d4016fd10b81555",
+      "valoare": -3.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 17:33:27",
+      "intrebare": "Va ploua la Cluj-Napoca pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9033,
+      "rationament": "Altitudine mare, frig extrem, stabilizare pe tendința negativă.",
+      "sha256": "fe96977b1a651bdb03159f11812260f0081d81a0ba33e75b93fdb8bdb63af00a",
+      "valoare": 0.1
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 17:33:27",
+      "intrebare": "Temperatura maximă la Iași pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9034,
+      "rationament": "Reacțiune caldă în ultimele zile, probabil persistă influența mării.",
+      "sha256": "a404d24373bd50b095beb1f60e5b6cc59c00162a7f8ccd5efad528a97021a064",
+      "valoare": 3.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 17:33:27",
+      "intrebare": "Va ploua la Iași pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9035,
+      "rationament": "Reacțiune caldă în ultimele zile, probabil persistă influența mării.",
+      "sha256": "c9872243a2e2f14c8523293e67481dd1c2cd96b0c8a43d4e18f528e58a2ef71f",
+      "valoare": 0.3
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 17:33:27",
+      "intrebare": "Temperatura maximă la Timișoara pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9036,
+      "rationament": "Temperatura a fost stabilă și friguoasă în ultimele zile.",
+      "sha256": "bee24be8bb6d4773d73f9e23cd730f82e2fd5e1650cdc8223b455bc389eb2619",
+      "valoare": -1.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 17:33:27",
+      "intrebare": "Va ploua la Timișoara pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9037,
+      "rationament": "Temperatura a fost stabilă și friguoasă în ultimele zile.",
+      "sha256": "1c0a26fe0a0b6d471ebdbe1a44f3308ba119ce729cd1c7429a512fbbb557adb9",
+      "valoare": 0.1
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 17:33:27",
+      "intrebare": "Temperatura maximă la Constanța pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9038,
+      "rationament": "Similar cu Iași, revenire caldă la 3-4 grade.",
+      "sha256": "d06393390c26877c6efb4b386bfcaec98a35f764ae61a6ff2c0a1f65ffaeff90",
+      "valoare": 3.5
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 17:33:27",
+      "intrebare": "Va ploua la Constanța pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9039,
+      "rationament": "Similar cu Iași, revenire caldă la 3-4 grade.",
+      "sha256": "cf4629bb457e56e62188e7e63975c0f4b63e502b920e8b60df0e6f537abd0649",
+      "valoare": 0.2
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 17:33:27",
+      "intrebare": "Temperatura maximă la Brașov pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9040,
+      "rationament": "Altitudine ridicată, frig constant, aștept o scădere suplimentară.",
+      "sha256": "21e32b41d286f22a1a3d927ed8bfa0dfd90dd4ba4e1228967b23bf7c4e1bfcef",
+      "valoare": -5.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-06 17:33:27",
+      "intrebare": "Va ploua la Brașov pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9041,
+      "rationament": "Altitudine ridicată, frig constant, aștept o scădere suplimentară.",
+      "sha256": "a28a13f41e0ff0aeb311bbbe9ac3b219e923b85b670f94b36655d2fbe35d5666",
+      "valoare": 0.1
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 17:33:28",
+      "intrebare": "Temperatura maximă la București pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9030,
+      "rationament": "Tendința de răcire continuă, dar cu variații mici și precipitații rare în această perioadă.",
+      "sha256": "4b23989204e4dbc7bb88f5abfd38e9af6db94ea4799ebc7b695b8aa5ede14bbf",
+      "valoare": -1.5
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 17:33:28",
+      "intrebare": "Va ploua la București pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9031,
+      "rationament": "Tendința de răcire continuă, dar cu variații mici și precipitații rare în această perioadă.",
+      "sha256": "84bf1355a5a404110ad2a012b732033cac140cf5ec7a93f513c3dbbd552f2417",
+      "valoare": 0.2
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 17:33:28",
+      "intrebare": "Temperatura maximă la Cluj-Napoca pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9032,
+      "rationament": "Altitudine mai mare și trend descendent constant, sugerând un vârf de frig uscat.",
+      "sha256": "822bdf2ad66970ef5588555beb569b35ffa9c911d51615821512e7e7baf015cb",
+      "valoare": -3.0
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 17:33:28",
+      "intrebare": "Va ploua la Cluj-Napoca pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9033,
+      "rationament": "Altitudine mai mare și trend descendent constant, sugerând un vârf de frig uscat.",
+      "sha256": "51c6da67022695e4f428dbd34a10d671b6c3ba365f90dc3f9d0e7c653ecc05f0",
+      "valoare": 0.1
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 17:33:28",
+      "intrebare": "Temperatura maximă la Iași pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9034,
+      "rationament": "Recuperare termică recentă și activitate precipitată, indicând un sistem instabil în apropiere.",
+      "sha256": "676db0e99cc74a9afb47146362ae42c3fef72005c22ddec98cbf2febcc95e694",
+      "valoare": 1.0
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 17:33:28",
+      "intrebare": "Va ploua la Iași pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9035,
+      "rationament": "Recuperare termică recentă și activitate precipitată, indicând un sistem instabil în apropiere.",
+      "sha256": "7c9823fc5e5fe268ecf289f1fb68ea18654191930d4f8c8903e09327780bd01d",
+      "valoare": 0.4
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 17:33:28",
+      "intrebare": "Temperatura maximă la Timișoara pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9036,
+      "rationament": "Stabilitate relativă în jurul pragului de îngheț, cu risc minim de precipitații semnificative.",
+      "sha256": "8be2ad2a4213041c0f80e3af40021d584d431c729202f8e7059f4a5a22fab401",
+      "valoare": 0.0
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 17:33:28",
+      "intrebare": "Va ploua la Timișoara pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9037,
+      "rationament": "Stabilitate relativă în jurul pragului de îngheț, cu risc minim de precipitații semnificative.",
+      "sha256": "813ea251c3443a27fd4b6d9d1c2527c00f108f56f4f9a5784034be438ce65b23",
+      "valoare": 0.15
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 17:33:28",
+      "intrebare": "Temperatura maximă la Constanța pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9038,
+      "rationament": "Influența moderatoare a mării menține temperaturi mai blânde și umiditate ridicată.",
+      "sha256": "991502c007e9eddb55aa3f0a3f3a830156943be565c14a268255970f8be53aea",
+      "valoare": 3.0
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 17:33:28",
+      "intrebare": "Va ploua la Constanța pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9039,
+      "rationament": "Influența moderatoare a mării menține temperaturi mai blânde și umiditate ridicată.",
+      "sha256": "1019cf500d8dcf0715a64011d86e344d2d471cf85d746957b654d61e937e02d4",
+      "valoare": 0.25
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 17:33:28",
+      "intrebare": "Temperatura maximă la Brașov pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9040,
+      "rationament": "Cel mai rece oraș din set, cu tendință de scădere și precipitații ninsori ușoare.",
+      "sha256": "2ba3de766ec6ea03b215c24f9f2df06080f459661da34991dcfdcee7df41754f",
+      "valoare": -4.0
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-06 17:33:28",
+      "intrebare": "Va ploua la Brașov pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9041,
+      "rationament": "Cel mai rece oraș din set, cu tendință de scădere și precipitații ninsori ușoare.",
+      "sha256": "b778a7ca665bee49e4fcabe7d984690adb9225509e6dcb0927c9792091837bfa",
+      "valoare": 0.15
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 17:35:12",
+      "intrebare": "Temperatura maximă la București pe 2026-12-07",
+      "intrebare_id": 9018,
+      "rationament": "Masa de aer rece persistă cu maxime în jur de 0°C; precipitații slabe în ultimele două zile, deci șanse moderate.",
+      "sha256": "a26d96e01c3f43bbf449af8607cd2d951cef343754c24aa735f1e756f6318b14",
+      "valoare": 0.5
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 17:35:12",
+      "intrebare": "Va ploua la București pe 2026-12-07?",
+      "intrebare_id": 9019,
+      "rationament": "Masa de aer rece persistă cu maxime în jur de 0°C; precipitații slabe în ultimele două zile, deci șanse moderate.",
+      "sha256": "199656d421906799861f21bf8d258ef71c646d392ed60078a71df027f05f5ca8",
+      "valoare": 0.4
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 17:35:12",
+      "intrebare": "Temperatura maximă la Cluj-Napoca pe 2026-12-07",
+      "intrebare_id": 9020,
+      "rationament": "O săptămână de maxime negative, probabil cu inversiune termică stabilă; aproape fără precipitații, deci persistență rece și uscată.",
+      "sha256": "7321b7188161287f623ec3cd79f7995c06572b84c5d23a3053e88905dca2f815",
+      "valoare": -1.5
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 17:35:12",
+      "intrebare": "Va ploua la Cluj-Napoca pe 2026-12-07?",
+      "intrebare_id": 9021,
+      "rationament": "O săptămână de maxime negative, probabil cu inversiune termică stabilă; aproape fără precipitații, deci persistență rece și uscată.",
+      "sha256": "8a7dba6be42297c97178aa8301d201ca8b93bbb7229fadbd908539d12dd9c759",
+      "valoare": 0.25
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 17:35:12",
+      "intrebare": "Temperatura maximă la Iași pe 2026-12-07",
+      "intrebare_id": 9022,
+      "rationament": "După încălzirea scurtă din 4 decembrie temperaturile scad din nou; trei zile consecutive cu precipitații slabe mențin riscul moderat.",
+      "sha256": "429f79328a07ffe8ee0fb6aa73d508a67f5399fdf44919c539aa8c991ace7ff1",
+      "valoare": -0.3
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 17:35:12",
+      "intrebare": "Va ploua la Iași pe 2026-12-07?",
+      "intrebare_id": 9023,
+      "rationament": "După încălzirea scurtă din 4 decembrie temperaturile scad din nou; trei zile consecutive cu precipitații slabe mențin riscul moderat.",
+      "sha256": "5b4ce4d9346068a296862af9a96c3c5e69bf5f03c97c2c1c2280392d58f45d3e",
+      "valoare": 0.4
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 17:35:12",
+      "intrebare": "Temperatura maximă la Timișoara pe 2026-12-07",
+      "intrebare_id": 9024,
+      "rationament": "Regim foarte stabil, cu maxime între -1 și 1°C și aproape fără precipitații; probabil persistă tot așa.",
+      "sha256": "10059413e2f3abe8a67ddede51d549cd7d7d08abda308dcc14940346bc2f202f",
+      "valoare": 0.8
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 17:35:12",
+      "intrebare": "Va ploua la Timișoara pe 2026-12-07?",
+      "intrebare_id": 9025,
+      "rationament": "Regim foarte stabil, cu maxime între -1 și 1°C și aproape fără precipitații; probabil persistă tot așa.",
+      "sha256": "2eedd43af77cc881be351af4eb2461112c54030ef729383f7ca051181066821b",
+      "valoare": 0.25
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 17:35:12",
+      "intrebare": "Temperatura maximă la Constanța pe 2026-12-07",
+      "intrebare_id": 9026,
+      "rationament": "Marea temperează frigul, iar maximele oscilează între 1 și 4°C; precipitațiile au fost slabe și intermitente.",
+      "sha256": "b014e9231f929858cf052e738b124cdd4586f22c9ab17a07b0c0c4a16e2fe74f",
+      "valoare": 2.0
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 17:35:12",
+      "intrebare": "Va ploua la Constanța pe 2026-12-07?",
+      "intrebare_id": 9027,
+      "rationament": "Marea temperează frigul, iar maximele oscilează între 1 și 4°C; precipitațiile au fost slabe și intermitente.",
+      "sha256": "d7a232cf84cf01a274fffb3c7a6a75903eb4fb4754df78537fa6b2a8ff910a32",
+      "valoare": 0.35
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 17:35:12",
+      "intrebare": "Temperatura maximă la Brașov pe 2026-12-07",
+      "intrebare_id": 9028,
+      "rationament": "Depresiunea montană păstrează aerul rece, cu maxime între -2 și -4°C; ninsori slabe sunt posibile, dar rare.",
+      "sha256": "ed2bedbcb5cc33deeba9a230c37e422152083a47a4586afc47f437110e4e2dda",
+      "valoare": -2.5
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 17:35:12",
+      "intrebare": "Va ploua la Brașov pe 2026-12-07?",
+      "intrebare_id": 9029,
+      "rationament": "Depresiunea montană păstrează aerul rece, cu maxime între -2 și -4°C; ninsori slabe sunt posibile, dar rare.",
+      "sha256": "e60fb4db111a36af68ce738ca5817a08f31b6c2790833461988414bc20e21b0e",
+      "valoare": 0.3
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 17:35:23",
+      "intrebare": "Temperatura maximă la București pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9030,
+      "rationament": "Anomalie rece persistentă, dar la 7 zile regresez spre climatologia de ~4-5°C a mijlocului lui decembrie.",
+      "sha256": "7179313b9d652966b61e1dcdee05a745b60a5fd675a49ebafb1865f951f8127b",
+      "valoare": 2.5
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 17:35:23",
+      "intrebare": "Va ploua la București pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9031,
+      "rationament": "Anomalie rece persistentă, dar la 7 zile regresez spre climatologia de ~4-5°C a mijlocului lui decembrie.",
+      "sha256": "2ea1e7fe6f7c5588978bd7dc1789a287d787b10daf3c55999b769af440168930",
+      "valoare": 0.35
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 17:35:23",
+      "intrebare": "Temperatura maximă la Cluj-Napoca pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9032,
+      "rationament": "Inversiuni și frig persistent în depresiune; amestec între -2°C observat și climatologia de ~2-3°C.",
+      "sha256": "96e9a7e92a91516b3ac32e772c6fb6745ca537e87b8b5c66f0e0e4e9cd471f6e",
+      "valoare": 0.8
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 17:35:23",
+      "intrebare": "Va ploua la Cluj-Napoca pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9033,
+      "rationament": "Inversiuni și frig persistent în depresiune; amestec între -2°C observat și climatologia de ~2-3°C.",
+      "sha256": "dbd7a43e6878b2e7ee2edc3e774eb2c60921cfc4db978ea4ea0e02a275847d88",
+      "valoare": 0.35
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 17:35:23",
+      "intrebare": "Temperatura maximă la Iași pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9034,
+      "rationament": "Încălzire recentă și precipitații ușoare; climatologia ~1-2°C, Moldova expusă advecțiilor reci estice.",
+      "sha256": "5fc7a3d0e17461ee77652f34d3a7d98e2d671f3edbbdeac6fd04152e51e7d4fd",
+      "valoare": 1.0
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 17:35:23",
+      "intrebare": "Va ploua la Iași pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9035,
+      "rationament": "Încălzire recentă și precipitații ușoare; climatologia ~1-2°C, Moldova expusă advecțiilor reci estice.",
+      "sha256": "f10d34a0e6b1125eb09c081a6320b1ac1b3d64da832448bf5c925afdf71f6be1",
+      "valoare": 0.4
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 17:35:23",
+      "intrebare": "Temperatura maximă la Timișoara pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9036,
+      "rationament": "Cea mai caldă climatologie continentală (~5°C), dar ceața și inversiunile recente țin maximele jos.",
+      "sha256": "9f6f878f64f0ac72612eecde952391f8d5846aee62cdb04f237a882424ca8fc4",
+      "valoare": 3.0
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 17:35:23",
+      "intrebare": "Va ploua la Timișoara pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9037,
+      "rationament": "Cea mai caldă climatologie continentală (~5°C), dar ceața și inversiunile recente țin maximele jos.",
+      "sha256": "05a6b010dc1f1ba5854d9d971083dabbbc7a9747389b8dd7bcdae1c54fa7c840",
+      "valoare": 0.35
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 17:35:23",
+      "intrebare": "Temperatura maximă la Constanța pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9038,
+      "rationament": "Marea moderează; climatologia ~6-7°C, dar aerul rece recent trage în jos.",
+      "sha256": "e70521ef46eb64dfbe83730762bb1843f6ba917705ac302f129b8a4bd0f576d1",
+      "valoare": 4.5
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 17:35:23",
+      "intrebare": "Va ploua la Constanța pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9039,
+      "rationament": "Marea moderează; climatologia ~6-7°C, dar aerul rece recent trage în jos.",
+      "sha256": "8fa9ca5d1c9c2de411c5ad5f50ad62b98e4160b2ba0e24b0c2a463adc266261d",
+      "valoare": 0.35
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 17:35:23",
+      "intrebare": "Temperatura maximă la Brașov pe 2026-12-13 (7 zile)",
+      "intrebare_id": 9040,
+      "rationament": "Depresiune intramontană cu inversiuni frecvente; climatologia ~1°C, observații recente sub zero.",
+      "sha256": "a29b94809aa6a6a750a929bbdcf58f968b12e17c1d65755679774c2674a01f57",
+      "valoare": -1.0
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-06 17:35:23",
+      "intrebare": "Va ploua la Brașov pe 2026-12-13? (7 zile)",
+      "intrebare_id": 9041,
+      "rationament": "Depresiune intramontană cu inversiuni frecvente; climatologia ~1°C, observații recente sub zero.",
+      "sha256": "5da250e103c1dbc42bc6bc885f27e651e00dabfab0d5eac8fe33c24261449fe8",
+      "valoare": 0.4
+    }
+  ],
+  "zi": "2026-12-06"
+}
