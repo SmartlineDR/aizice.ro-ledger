@@ -1,0 +1,3356 @@
+{
+  "algoritm": "sha256(json canonic, chei sortate) -> arbore Merkle pe frunze sortate, duplicare la impar",
+  "merkle_root": "90b4566d15754a738d34dc3c0511ccb200c064e09aadde653e46771de6c8acd3",
+  "nr_frunze": 372,
+  "predictii": [
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 14:30:09",
+      "intrebare": "Cursul euro (RON) pe 2026-12-31",
+      "intrebare_id": 10520,
+      "rationament": "stabilitate",
+      "sha256": "718b471ce2a5352a357ac7e32ce27ad2ce34ed9998232dae57a9b68b71442ffd",
+      "valoare": 5.35
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 14:30:09",
+      "intrebare": "Cursul dolar (RON) pe 2026-12-31",
+      "intrebare_id": 10521,
+      "rationament": "tendință ascendentă",
+      "sha256": "d417178568af89c2cf5d4236354e0341cd924b7d8ad3f271a64c8bff1dcd4f53",
+      "valoare": 5.045
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 14:30:09",
+      "intrebare": "Preţul aurului (RON/gram) pe 2026-12-31",
+      "intrebare_id": 10524,
+      "rationament": "volatilitate scăzută",
+      "sha256": "c4363c0f8e69e63de30e3d090d2cf1e7ce748d9a727a04dd6e47016366a75798",
+      "valoare": 575.0
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 14:30:09",
+      "intrebare": "Cursul lirei sterline (RON) pe 2026-12-31",
+      "intrebare_id": 10522,
+      "rationament": "creștere lentă",
+      "sha256": "94977c704d4bb902c5c64dc005605fbb3f177032061847467bc59c2012082cb5",
+      "valoare": 6.412
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 14:30:09",
+      "intrebare": "Cursul francului elveţian (RON) pe 2026-12-31",
+      "intrebare_id": 10523,
+      "rationament": "apreciere",
+      "sha256": "568716faa97551702a968c0c408f19477dc6c85f2bc149f5e4fd229db657a10b",
+      "valoare": 5.815
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 14:30:13",
+      "intrebare": "Cursul euro (RON) pe 2026-12-31",
+      "intrebare_id": 10520,
+      "rationament": "valoarea s-a stabilizat în jurul acestui nivel în ultimele zile",
+      "sha256": "a54651bbce6c6223c84ac3da34b3831641a6e98da60dc5bb8fd7a91f18e17790",
+      "valoare": 5.3497
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 14:30:13",
+      "intrebare": "Cursul dolar (RON) pe 2026-12-31",
+      "intrebare_id": 10521,
+      "rationament": "tendință de creștere ușoară, dar fără fluctuații majore recente",
+      "sha256": "15e573e1b5160224dc06cc986775db43db8a24579bb725674be1e2e3bda6214e",
+      "valoare": 5.0431
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 14:30:13",
+      "intrebare": "Cursul francului elveţian (RON) pe 2026-12-31",
+      "intrebare_id": 10523,
+      "rationament": "creștere graduală, dar fără indicii de revers",
+      "sha256": "9276a7f8207abbf0face856caa16cfdd480bad053935d312ecbd268c36b3ae4d",
+      "valoare": 5.8108
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 14:30:13",
+      "intrebare": "Preţul aurului (RON/gram) pe 2026-12-31",
+      "intrebare_id": 10524,
+      "rationament": "prețul s-a menținut la acest nivel în ultimele zile",
+      "sha256": "2b4ec72ef5511ac05ce6e086697ceaf4a14eff3b3b3eb021a3d29710299550df",
+      "valoare": 574.99
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 14:30:14",
+      "intrebare": "Cursul euro (RON) pe 2026-12-31",
+      "intrebare_id": 10520,
+      "rationament": "Ușoară creștere recentă, tendință ascendentă stabilă.",
+      "sha256": "cac5c718bbf2ee461030e3dc75fa545139a0ed76c1aaa2e442d4a2e6a2cbcf2a",
+      "valoare": 5.3502
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 14:30:14",
+      "intrebare": "Cursul dolar (RON) pe 2026-12-31",
+      "intrebare_id": 10521,
+      "rationament": "Ultimele zile arată impuls puternic spre 5.05.",
+      "sha256": "f3875ee51d312aab709abd9241a7e7f5914d3a516a500a5459651f4cc0e1c23a",
+      "valoare": 5.05
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 14:30:14",
+      "intrebare": "Preţul aurului (RON/gram) pe 2026-12-31",
+      "intrebare_id": 10524,
+      "rationament": "Scădere consecventă în ultimele trei zile.",
+      "sha256": "9c3291735f8352e822d8b513cf6060c1d3004a7df7df22a5fea40a0caf84e82f",
+      "valoare": 572.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 14:30:50",
+      "intrebare": "Cursul euro (RON) pe 2026-12-31",
+      "intrebare_id": 10520,
+      "rationament": "Fluctuație minimă, tendință de platou stabil.",
+      "sha256": "a14b535960ff141ae6bc61adb61d02d0cfd0dbb8d4733f8d60bf7ac7cffebc0b",
+      "valoare": 5.3495
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 14:30:50",
+      "intrebare": "Cursul dolar (RON) pe 2026-12-31",
+      "intrebare_id": 10521,
+      "rationament": "Creștere continuă a dolarului în ultimele zile.",
+      "sha256": "77154b13fcc41d5b20008e56c43c3b8c603ede9d9ab96b3b31a142a4bf26e71b",
+      "valoare": 5.06
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 14:30:50",
+      "intrebare": "Preţul aurului (RON/gram) pe 2026-12-31",
+      "intrebare_id": 10524,
+      "rationament": "Tendință descrescătoare clară în ultimele săptămâni.",
+      "sha256": "4484aa4ad9045f39cfa91c6e8d713c59f31e28ee12b3b0dcc2e007d88cd98840",
+      "valoare": 570.0
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 14:30:51",
+      "intrebare": "Cursul euro (RON) pe 2026-12-31",
+      "intrebare_id": 10520,
+      "rationament": "Volatilitate extrem de scăzută; menținerea nivelului actual este cea mai probabilă evoluție în fața lipsei de șocuri majore.",
+      "sha256": "29952e693a83d9214bf06f625d96aa2b52e01f7cfde1264b0d4897472acbe15b",
+      "valoare": 5.3497
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 14:30:51",
+      "intrebare": "Cursul dolar (RON) pe 2026-12-31",
+      "intrebare_id": 10521,
+      "rationament": "Tendința de creștere recentă este puternică, dar inerția sugerează o stabilizare la ultimul nivel cunoscut, evitând extrapolarea agresivă.",
+      "sha256": "77f6250bffdae5f3b90f04fb5c2b1a010d3afec74dfff33b3708e95fafb2c6e3",
+      "valoare": 5.0431
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 14:30:51",
+      "intrebare": "Preţul aurului (RON/gram) pe 2026-12-31",
+      "intrebare_id": 10524,
+      "rationament": "Scăderea continuă indică o presiune bearish; menținerea ultimului nivel este o apărare prudentă împotriva volatilității mari.",
+      "sha256": "6ab4779ae9c25af25a1e26a29587349629310f4c623db80ef37b920fac022bb5",
+      "valoare": 574.99
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 14:35:08",
+      "intrebare": "Cursul euro (RON) pe 2026-12-31",
+      "intrebare_id": 10520,
+      "rationament": "Cursul stă într-un culoar foarte îngust, 5.3484–5.3497; după două creșteri mici, mizez pe o ușoară revenire spre media recentă.",
+      "sha256": "32ad87484185603743011afb32f2edcb4c0600ef1be4b15281b3cd11d418e3f6",
+      "valoare": 5.3494
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 14:35:08",
+      "intrebare": "Cursul dolar (RON) pe 2026-12-31",
+      "intrebare_id": 10521,
+      "rationament": "Saltul de 0,66% de azi pare amplificat de lichiditatea redusă de final de an; anticipez o corecție parțială mică, cu încredere scăzută.",
+      "sha256": "0ed227a9714019d9555d765ef4b09de9c508b5ed0c0f54c274906e53a8e18d7c",
+      "valoare": 5.0395
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 14:35:08",
+      "intrebare": "Preţul aurului (RON/gram) pe 2026-12-31",
+      "intrebare_id": 10524,
+      "rationament": "După trei scăderi consecutive, mizez pe o revenire tehnică modestă; volatilitatea zilnică depășește însă mult ajustarea prezisă.",
+      "sha256": "910311274e2f3d81ae62c1993eac7ac53bb01d4a69746c6374cecdd6ae207128",
+      "valoare": 575.6
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Bristol Myers Squibb pe 2026-12-30",
+      "intrebare_id": 10525,
+      "rationament": "Prețul acțiunilor Bristol Myers Squibb a fluctuat ușor în ultimele zile, dar tendința generală pare a fi una de stabilizare în jurul valorii actuale. Nu există catalizatori recenți care să indice o schimbare semnificativă, astfel că o predicție rezonabilă pentru următoarea ședință ar fi menținerea prețului la nivelul de azi.",
+      "sha256": "66f59238da0632ba79058837ed421132d0593ef80331e1946e5915e468f62747",
+      "valoare": 56.41
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Broadcom pe 2026-12-30",
+      "intrebare_id": 10526,
+      "rationament": "Broadcom a înregistrat o creștere constantă a prețului acțiunilor în ultima perioadă, dar în ultimele zile a existat o ușoară corecție. Având în vedere tendința generală pozitivă și lipsa unor vești negative, o predicție prudentă ar fi să menținem prețul la nivelul actual.",
+      "sha256": "dfc8541add7ef5ed6950da3f7a9a7e3d84a6777aa28c97a745b914cc7bd5c222",
+      "valoare": 397.98
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Broadridge Financial Solutions pe 2026-12-30",
+      "intrebare_id": 10527,
+      "rationament": "Prețul acțiunilor Broadridge Financial Solutions a arătat o tendință ascendentă în ultima perioadă, cu fluctuații mici. Fără informații noi care să sugereze o schimbare semnificativă, o predicție rezonabilă ar fi menținerea prețului la nivelul de azi.",
+      "sha256": "21af5fa9aefd6c120e0fea4e32790df87a365309b9fe4fe1388c1a88be2bc6b7",
+      "valoare": 198.06
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Brown & Brown pe 2026-12-30",
+      "intrebare_id": 10528,
+      "rationament": "Brown & Brown a înregistrat o creștere stabilă a prețului acțiunilor, cu mici fluctuații. Dată fiind lipsa unor catalizatori recenți care să indice o schimbare, o predicție prudentă ar fi să menținem prețul la nivelul actual.",
+      "sha256": "851a2e26b20d92a617a19412e62b955b1014e0594bc4e852aa757b86b25f7012",
+      "valoare": 74.23
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Brown–Forman pe 2026-12-30",
+      "intrebare_id": 10529,
+      "rationament": "Prețul acțiunilor Brown–Forman a fluctuat ușor în ultima perioadă, dar în general a rămas stabil. Fără vești semnificative care să sugereze o schimbare, o predicție rezonabilă ar fi menținerea prețului la nivelul de azi.",
+      "sha256": "8b662f350c4cc7d2cfcb256869bf3a0ddc74daafe8bcf4411be304a6cd8a1cd1",
+      "valoare": 27.52
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Builders FirstSource pe 2026-12-30",
+      "intrebare_id": 10530,
+      "rationament": "Builders FirstSource a arătat o tendință de stabilizare a prețului acțiunilor, cu mici fluctuații. Având în vedere lipsa unor informații noi care să indice o schimbare semnificativă, o predicție prudentă ar fi să menținem prețul la nivelul actual.",
+      "sha256": "9253734fc2a63d619b484007ae558b394189c9e6db1b972f4215083a7fcade75",
+      "valoare": 46.79
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Bunge Global pe 2026-12-30",
+      "intrebare_id": 10531,
+      "rationament": "Bunge Global a înregistrat o creștere a prețului acțiunilor în ultima perioadă, urmată de o ușoară corecție. Fără catalizatori recenți, o predicție rezonabilă ar fi menținerea prețului la nivelul de azi.",
+      "sha256": "503144fd679f89c67f7f1b5ec9cfc0a65c7bd27e1c87ff7ba53c701acaa40b8b",
+      "valoare": 88.31
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul BXP, Inc. pe 2026-12-30",
+      "intrebare_id": 10532,
+      "rationament": "BXP, Inc. a arătat o tendință ascendentă a prețului acțiunilor, cu fluctuații mici. Dată fiind lipsa unor vești negative, o predicție prudentă ar fi să menținem prețul la nivelul actual.",
+      "sha256": "4a4a35ded0f115bf8329540c1abe063a0fa3fff4a8deba00f11a3a43359dd1b3",
+      "valoare": 63.57
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul C.H. Robinson pe 2026-12-30",
+      "intrebare_id": 10533,
+      "rationament": "C.H. Robinson a înregistrat o creștere constantă a prețului acțiunilor, urmată de o ușoară scădere. Fără informații noi, o predicție rezonabilă ar fi menținerea prețului la nivelul de azi.",
+      "sha256": "f91f017425e8d6c1573e24edeb1542029079e27a7ff8113362c2a7dd1a0cfc1d",
+      "valoare": 146.46
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Cadence Design Systems pe 2026-12-30",
+      "intrebare_id": 10534,
+      "rationament": "Cadence Design Systems a arătat o tendință de creștere a prețului acțiunilor, cu fluctuații. Având în vedere lipsa unor catalizatori recenți, o predicție prudentă ar fi să menținem prețul la nivelul actual.",
+      "sha256": "21d4d9ab939ef1a1c8585d9130476874327e0b604830fb447f89c66c450f8b19",
+      "valoare": 279.02
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Camden Property Trust pe 2026-12-30",
+      "intrebare_id": 10535,
+      "rationament": "Camden Property Trust a înregistrat o creștere a prețului acțiunilor, urmată de o ușoară corecție. Fără vești semnificative, o predicție rezonabilă ar fi menținerea prețului la nivelul de azi.",
+      "sha256": "2a3b979cf025904cd48b57415859499a29d85552bc2945ebb4dd204c20488790",
+      "valoare": 100.92
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Capital One pe 2026-12-30",
+      "intrebare_id": 10536,
+      "rationament": "Capital One a arătat o tendință de creștere a prețului acțiunilor, cu mici fluctuații. Dată fiind lipsa unor informații noi, o predicție prudentă ar fi să menținem prețul la nivelul actual.",
+      "sha256": "16b38a6337310c6e3ae0e2051102ac18267dd477519a916b38c3ea24eb18994d",
+      "valoare": 169.58
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Cardinal Health pe 2026-12-30",
+      "intrebare_id": 10537,
+      "rationament": "Cardinal Health a înregistrat o creștere constantă a prețului acțiunilor. Fără catalizatori recenți, o predicție rezonabilă ar fi menținerea prețului la nivelul de azi.",
+      "sha256": "a239aa76ce6a4e3f2ea00974cafc2a99124ebb80ec2001d683f5ea9dba780139",
+      "valoare": 282.1
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Carnival Corporation pe 2026-12-30",
+      "intrebare_id": 10538,
+      "rationament": "Carnival Corporation a arătat o tendință de fluctuație a prețului acțiunilor. Având în vedere lipsa unor vești semnificative, o predicție prudentă ar fi să menținem prețul la nivelul actual.",
+      "sha256": "4df8f0140146ea6e7b45dd28aa710d1bb050014d87539d7d887adf0cf30275dc",
+      "valoare": 29.85
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Carrier Global pe 2026-12-30",
+      "intrebare_id": 10539,
+      "rationament": "Carrier Global a înregistrat o creștere a prețului acțiunilor, urmată de o ușoară scădere. Fără informații noi, o predicție rezonabilă ar fi menținerea prețului la nivelul de azi.",
+      "sha256": "b7be96dcf437ed315498120e42e16e919ebc135f07e69c65a2415ef0e46255d2",
+      "valoare": 50.53
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Carvana pe 2026-12-30",
+      "intrebare_id": 10540,
+      "rationament": "Carvana a arătat o tendință de creștere a prețului acțiunilor, cu fluctuații. Dată fiind lipsa unor catalizatori recenți, o predicție prudentă ar fi să menținem prețul la nivelul actual.",
+      "sha256": "ab5d60b6439a698fdd4a1854bf5844bd54a99267d2b910fd3712843552cc8f38",
+      "valoare": 79.76
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Casey's pe 2026-12-30",
+      "intrebare_id": 10541,
+      "rationament": "Casey's a înregistrat o creștere constantă a prețului acțiunilor. Fără vești semnificative, o predicție rezonabilă ar fi menținerea prețului la nivelul de azi.",
+      "sha256": "74328c32d963a5ac92262bb3ddd81517d54e860e928b025e09d2034c7464efec",
+      "valoare": 777.71
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Caterpillar Inc. pe 2026-12-30",
+      "intrebare_id": 10542,
+      "rationament": "Caterpillar Inc. a arătat o tendință de creștere a prețului acțiunilor, cu mici fluctuații. Având în vedere lipsa unor informații noi, o predicție prudentă ar fi să menținem prețul la nivelul actual.",
+      "sha256": "79411fd09637fff99be15e4e4f6eb5f71fdeabbefb8db1180ffe645590e2791e",
+      "valoare": 584.0
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Cboe Global Markets pe 2026-12-30",
+      "intrebare_id": 10543,
+      "rationament": "Cboe Global Markets a înregistrat o creștere a prețului acțiunilor. Fără catalizatori recenți, o predicție rezonabilă ar fi menținerea prețului la nivelul de azi.",
+      "sha256": "f5ce159ada2b160590bca1a76415d363b044c74e0a3a23502afa562c25050840",
+      "valoare": 379.87
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul CBRE Group pe 2026-12-30",
+      "intrebare_id": 10544,
+      "rationament": "CBRE Group a arătat o tendință de creștere a prețului acțiunilor, cu fluctuații mici. Dată fiind lipsa unor vești semnificative, o predicție prudentă ar fi să menținem prețul la nivelul actual.",
+      "sha256": "1725f3ce03b724914684c8f92a8ab9519e384510420078dab826248a9c703fd6",
+      "valoare": 139.56
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul CDW Corporation pe 2026-12-30",
+      "intrebare_id": 10545,
+      "rationament": "CDW Corporation a înregistrat o creștere constantă a prețului acțiunilor. Fără informații noi, o predicție rezonabilă ar fi menținerea prețului la nivelul de azi.",
+      "sha256": "4f26a68e3a69c41a16f1d33137975e013eeabc67adfbe53cabfc9d51e69bba54",
+      "valoare": 188.5
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Cencora pe 2026-12-30",
+      "intrebare_id": 10546,
+      "rationament": "Cencora a arătat o tendință de creștere a prețului acțiunilor, cu mici fluctuații. Având în vedere lipsa unor catalizatori recenți, o predicție prudentă ar fi să menținem prețul la nivelul actual.",
+      "sha256": "5916dc2e47bfa322624824728bbc08e84ac9edcb245208636bddbdf45f989f78",
+      "valoare": 366.76
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Centene Corporation pe 2026-12-30",
+      "intrebare_id": 10547,
+      "rationament": "Centene Corporation a înregistrat o creștere a prețului acțiunilor. Fără vești semnificative, o predicție rezonabilă ar fi menținerea prețului la nivelul de azi.",
+      "sha256": "b1804d2c3904ad14501b0cb2b0abe126f00f152368c56ef7dfd2d84f498dd133",
+      "valoare": 65.18
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul CenterPoint Energy pe 2026-12-30",
+      "intrebare_id": 10548,
+      "rationament": "CenterPoint Energy a arătat o tendință de stabilizare a prețului acțiunilor, cu fluctuații mici. Dată fiind lipsa unor informații noi, o predicție prudentă ar fi să menținem prețul la nivelul actual.",
+      "sha256": "e258b583b21686a76877fd3a981424d6c69601f89cf05d76d033c41e8f140c23",
+      "valoare": 40.69
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Apple Inc. pe 2026-12-30",
+      "intrebare_id": 10549,
+      "rationament": "Apple Inc. a înregistrat o creștere constantă a prețului acțiunilor, cu mici fluctuații. Având în vedere lipsa unor catalizatori recenți, o predicție prudentă ar fi să menținem prețul la nivelul actual.",
+      "sha256": "3c4b293bdba993fbc5e6e94e7b9175fbbe7832cc55f735998afbae543de7e6ba",
+      "valoare": 343.4
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Microsoft pe 2026-12-30",
+      "intrebare_id": 10550,
+      "rationament": "Microsoft a arătat o tendință de creștere a prețului acțiunilor, cu fluctuații mici. Fără informații noi, o predicție rezonabilă ar fi menținerea prețului la nivelul de azi.",
+      "sha256": "1762fc628cb0fd340667eb89eb333f233aafa6fb74652205a7b312f9e823a4af",
+      "valoare": 461.84
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Nvidia pe 2026-12-30",
+      "intrebare_id": 10551,
+      "rationament": "Nvidia a înregistrat o creștere a prețului acțiunilor, urmată de o ușoară scădere. Dată fiind lipsa unor vești semnificative, o predicție prudentă ar fi să menținem prețul la nivelul actual.",
+      "sha256": "222db9970a121eec3402ace2345580a25c880592b2e6467a86a37c05e0e54860",
+      "valoare": 140.11
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Amazon pe 2026-12-30",
+      "intrebare_id": 10552,
+      "rationament": "Amazon a arătat o tendință de creștere a prețului acțiunilor, cu mici fluctuații. Având în vedere lipsa unor catalizatori recenți, o predicție prudentă ar fi să menținem prețul la nivelul actual.",
+      "sha256": "42b9960ac649fc153fb117f71a9c635e2dfd16c18179ec4a960c2691ad526ebc",
+      "valoare": 273.99
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Alphabet Inc. (Class A) pe 2026-12-30",
+      "intrebare_id": 10553,
+      "rationament": "Alphabet Inc. a înregistrat o creștere constantă a prețului acțiunilor, cu fluctuații mici. Fără informații noi, o predicție rezonabilă ar fi menținerea prețului la nivelul de azi.",
+      "sha256": "e33842057da28941ef6d5e904676cecb8a09d41c2c685c5e396062acf65770b1",
+      "valoare": 285.55
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Meta Platforms pe 2026-12-30",
+      "intrebare_id": 10554,
+      "rationament": "Meta Platforms a arătat o tendință de creștere a prețului acțiunilor, cu fluctuații. Dată fiind lipsa unor catalizatori recenți, o predicție prudentă ar fi să menținem prețul la nivelul actual.",
+      "sha256": "1e33f7e3935fc2d9ab220d954d04bfb6645e413cef12ac2e060886a2df25a246",
+      "valoare": 722.07
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Tesla, Inc. pe 2026-12-30",
+      "intrebare_id": 10555,
+      "rationament": "Tesla, Inc. a înregistrat o creștere a prețului acțiunilor, urmată de o ușoară scădere. Fără vești semnificative, o predicție rezonabilă ar fi menținerea prețului la nivelul de azi.",
+      "sha256": "44af89a41432c6479039995c16323c6e4d118ac9aacfa369459ff7c632f379ed",
+      "valoare": 384.24
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Advanced Micro Devices pe 2026-12-30",
+      "intrebare_id": 10556,
+      "rationament": "Advanced Micro Devices a arătat o tendință de creștere a prețului acțiunilor, cu fluctuații mici. Având în vedere lipsa unor informații noi, o predicție prudentă ar fi să menținem prețul la nivelul actual.",
+      "sha256": "b5e71784ef71dc78d1a1ee8f0ea2bec1c8a14409cbd14e604b793de13ac05f36",
+      "valoare": 476.95
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Netflix pe 2026-12-30",
+      "intrebare_id": 10557,
+      "rationament": "Netflix a înregistrat o creștere a prețului acțiunilor, urmată de o ușoară scădere. Dată fiind lipsa unor catalizatori recenți, o predicție prudentă ar fi să menținem prețul la nivelul actual.",
+      "sha256": "26b453c13ddfc526302f4b0965b7a9ddd75ee35a32dab86d3e981307b6ad4b29",
+      "valoare": 63.03
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Intel pe 2026-12-30",
+      "intrebare_id": 10558,
+      "rationament": "Intel a arătat o tendință de fluctuație a prețului acțiunilor. Fără informații noi, o predicție rezonabilă ar fi menținerea prețului la nivelul de azi.",
+      "sha256": "55087d9c9a8564f1d1aa0654e6766d7d21b036a564c37e5323a3daf498662329",
+      "valoare": 57.5
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Walt Disney Company (The) pe 2026-12-30",
+      "intrebare_id": 10559,
+      "rationament": "Walt Disney Company a înregistrat o creștere a prețului acțiunilor, urmată de o ușoară scădere. Având în vedere lipsa unor catalizatori recenți, o predicție prudentă ar fi să menținem prețul la nivelul actual.",
+      "sha256": "9d3a89e56e3b47e86ea0b6d785c52ba8af1aeafd2e4730b7d9aef0397eb5dd91",
+      "valoare": 135.5
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul JPMorgan Chase pe 2026-12-30",
+      "intrebare_id": 10560,
+      "rationament": "JPMorgan Chase a arătat o tendință de creștere a prețului acțiunilor, cu mici fluctuații. Dată fiind lipsa unor vești semnificative, o predicție prudentă ar fi să menținem prețul la nivelul actual.",
+      "sha256": "4de5dd326ff9912724dda59e82b9c441489c5388571688707c37c39c43af505c",
+      "valoare": 311.19
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Visa Inc. pe 2026-12-30",
+      "intrebare_id": 10561,
+      "rationament": "Visa Inc. a înregistrat o creștere constantă a prețului acțiunilor. Fără informații noi, o predicție rezonabilă ar fi menținerea prețului la nivelul de azi.",
+      "sha256": "decf418d977ca944ec5418ea818aaf0e67daec361bf49e6c50fb7691424c001d",
+      "valoare": 446.89
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Walmart pe 2026-12-30",
+      "intrebare_id": 10562,
+      "rationament": "Walmart a arătat o tendință de creștere a prețului acțiunilor, cu fluctuații mici. Având în vedere lipsa unor catalizatori recenți, o predicție prudentă ar fi să menținem prețul la nivelul actual.",
+      "sha256": "c302a12aa120755e6bdb0e69458515ab9f4b1b14a1ef6893fcc8116615399d2d",
+      "valoare": 124.61
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Coca-Cola Company (The) pe 2026-12-30",
+      "intrebare_id": 10563,
+      "rationament": "Coca-Cola Company a înregistrat o creștere a prețului acțiunilor, urmată de o ușoară scădere. Fără vești semnificative, o predicție rezonabilă ar fi menținerea prețului la nivelul de azi.",
+      "sha256": "d0af1501f1b1d706acd2e0b3ffc1a1fb5d43cc4c8a7fae5595ef311cdc047d43",
+      "valoare": 94.7
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul ExxonMobil pe 2026-12-30",
+      "intrebare_id": 10564,
+      "rationament": "ExxonMobil a arătat o tendință de creștere a prețului acțiunilor, cu mici fluctuații. Dată fiind lipsa unor informații noi, o predicție prudentă ar fi să menținem prețul la nivelul actual.",
+      "sha256": "a086a6e6172cee86a6868acff6c258be7bd9816064563332c520eaa5fa68f8bc",
+      "valoare": 162.84
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Boeing pe 2026-12-30",
+      "intrebare_id": 10565,
+      "rationament": "Boeing a înregistrat o creștere a prețului acțiunilor, urmată de o ușoară scădere. Având în vedere lipsa unor catalizatori recenți, o predicție prudentă ar fi să menținem prețul la nivelul actual.",
+      "sha256": "9a90f72bc39c9bf01b84b649aa7613f56381a67dd21d731d3ec597ca798ca03b",
+      "valoare": 160.87
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Palantir Technologies pe 2026-12-30",
+      "intrebare_id": 10566,
+      "rationament": "Palantir Technologies a arătat o tendință de creștere a prețului acțiunilor, cu fluctuații mici. Fără informații noi, o predicție rezonabilă ar fi menținerea prețului la nivelul de azi.",
+      "sha256": "61960ebf1ba40aca8c5e7f29083e5000447cb6b50a848b28986dfdd71f77ac59",
+      "valoare": 208.53
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Coinbase pe 2026-12-30",
+      "intrebare_id": 10567,
+      "rationament": "Coinbase a înregistrat o creștere a prețului acțiunilor, urmată de o ușoară scădere. Dată fiind lipsa unor catalizatori recenți, o predicție prudentă ar fi să menținem prețul la nivelul actual.",
+      "sha256": "d31798e450ac88ef7346a2ce318292d043b5f7038b4e6e2e9ea38d69a33526ce",
+      "valoare": 96.4
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Uber pe 2026-12-30",
+      "intrebare_id": 10568,
+      "rationament": "Uber a arătat o tendință de fluctuație a prețului acțiunilor. Fără informații noi, o predicție rezonabilă ar fi menținerea prețului la nivelul de azi.",
+      "sha256": "23a8b345adc2fae007b5ea8a8183e41d3035e68a94ae934695e94df60af753cf",
+      "valoare": 58.86
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Robinhood Markets pe 2026-12-30",
+      "intrebare_id": 10569,
+      "rationament": "Robinhood Markets a înregistrat o creștere a prețului acțiunilor, urmată de o ușoară scădere. Având în vedere lipsa unor catalizatori recenți, o predicție prudentă ar fi să menținem prețul la nivelul actual.",
+      "sha256": "a02d64ce63002ef02bf85432d37cce7bcaf78d3489a70bcf6d94cb8025e771ae",
+      "valoare": 72.07
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Shopify pe 2026-12-30",
+      "intrebare_id": 10570,
+      "rationament": "Shopify a arătat o tendință de creștere a prețului acțiunilor, cu mici fluctuații. Dată fiind lipsa unor vești semnificative, o predicție prudentă ar fi să menținem prețul la nivelul actual.",
+      "sha256": "2552f2b73fa2549fe80425737d46db5636eff3d7c637a10fc8a292b4df8c2b32",
+      "valoare": 177.28
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul MicroStrategy pe 2026-12-30",
+      "intrebare_id": 10571,
+      "rationament": "MicroStrategy a înregistrat o creștere a prețului acțiunilor, urmată de o ușoară scădere. Fără informații noi, o predicție rezonabilă ar fi menținerea prețului la nivelul de azi.",
+      "sha256": "99ce075e56c1b154dc933dbc9e81d165fb7e7d1d491bfd2bdf751bab1bca1926",
+      "valoare": 62.61
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul S&P 500 (SPY) pe 2026-12-30",
+      "intrebare_id": 10572,
+      "rationament": "S&P 500 a arătat o tendință de creștere a prețului, cu mici fluctuații. Având în vedere lipsa unor catalizatori recenți, o predicție prudentă ar fi să menținem prețul la nivelul actual.",
+      "sha256": "3f0e2b069122447f13eecf6cb3f3ec17e926cbb32b69f4ac11892131aabd0fff",
+      "valoare": 736.27
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 15:46:34",
+      "intrebare": "Preţul Nasdaq 100 (QQQ) pe 2026-12-30",
+      "intrebare_id": 10573,
+      "rationament": "Nasdaq 100 a înregistrat o creștere a prețului, urmată de o ușoară scădere. Dată fiind lipsa unor informații noi, o predicție rezonabilă ar fi menținerea prețului la nivelul de azi.",
+      "sha256": "d6e8a299f1d85bdac452821af2255727538c15866e85b803eb197ac6942cda0f",
+      "valoare": 674.72
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Bristol Myers Squibb pe 2026-12-30",
+      "intrebare_id": 10525,
+      "rationament": "Bristol Myers Squibb a arătat o tendință de creștere moderată în ultimele zile, cu o rezistență la 56.50 USD. Catalizatorii recenți includ aprobarea unui nou medicament, ceea ce ar putea susține prețul. Cu toate acestea, concurența în sectorul farmaceutic rămâne ridicată, iar orice întârziere în lansări ar putea afecta negativ prețul.",
+      "sha256": "af9e47397d746582bfa0623f6a2a2f0276444365056a32ff2eeae243662e328a",
+      "valoare": 56.5
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Broadcom pe 2026-12-30",
+      "intrebare_id": 10526,
+      "rationament": "Broadcom a înregistrat o creștere semnificativă în decembrie, dar prețul pare să se stabilizeze în jurul valorii de 400 USD. Compania beneficiază de cererea crescută pentru cipuri semiconductori, dar riscurile geopolitice legate de lanțul de aprovizionare ar putea limita creșterea pe termen scurt.",
+      "sha256": "e9a61e720e0167f321b29d0ff4a1eede09aa67cf314a6d18aef4dff7053e7e76",
+      "valoare": 400.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Broadridge Financial Solutions pe 2026-12-30",
+      "intrebare_id": 10527,
+      "rationament": "Broadridge Financial Solutions a avut o evoluție stabilă, cu o tendință ușoară de creștere. Compania beneficiază de digitalizarea serviciilor financiare, dar concurența în sectorul fintech rămâne intensă. Prețul de 198.20 USD reflectă o evaluare echilibrată a perspectivelor sale.",
+      "sha256": "0ad2a53103d8916975c6b85e141bfa90df56fe9efdd49f23846ef7b246adae14",
+      "valoare": 198.2
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Brown & Brown pe 2026-12-30",
+      "intrebare_id": 10528,
+      "rationament": "Brown & Brown a arătat o stabilitate în prețul acțiunilor, cu o ușoară tendință de creștere. Compania beneficiază de cererea constantă pentru servicii de brokeraj de asigurări, dar marjele ar putea fi afectate de presiunile inflationiste.",
+      "sha256": "9e508bc47998a0fd00e7e9b6544477b8b71710acb7ec32b3b435799f4bd5e577",
+      "valoare": 74.3
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Brown–Forman pe 2026-12-30",
+      "intrebare_id": 10529,
+      "rationament": "Brown–Forman a avut o evoluție laterală, cu o ușoară presiune descendentă. Sectorul băuturilor alcoolice confruntă presiuni legate de schimbările în preferințele consumatorilor, dar marca puternică a companiei ar putea susține prețul în jurul valorii de 27.60 USD.",
+      "sha256": "fb96ea14c1843b4b60160a2a1eee326c2e1776de8d516ab1a3a4713c5c2337a3",
+      "valoare": 27.6
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Builders FirstSource pe 2026-12-30",
+      "intrebare_id": 10530,
+      "rationament": "Builders FirstSource a înregistrat o corectare recentă, dar prețul pare să se stabilizeze în jurul valorii de 46.85 USD. Cererea pentru materiale de construcții rămâne ridicată, dar riscurile legate de ratele dobânzilor ar putea afecta sectorul.",
+      "sha256": "959a18d9df511e4b129099dfe6f1c282bd3ab979f95c8441f9858969b407591f",
+      "valoare": 46.85
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Bunge Global pe 2026-12-30",
+      "intrebare_id": 10531,
+      "rationament": "Bunge Global a arătat o tendință de creștere, susținută de cererea globală pentru produse agricole. Cu toate acestea, volatilitatea prețurilor la materii prime ar putea limita creșterea pe termen scurt, iar 88.50 USD pare o evaluare echilibrată.",
+      "sha256": "e64bb011f415c6b8803058bcb4f2998afcfb4f9e0506e464fe833673680712c9",
+      "valoare": 88.5
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul BXP, Inc. pe 2026-12-30",
+      "intrebare_id": 10532,
+      "rationament": "BXP, Inc. a avut o evoluție pozitivă, susținută de cererea pentru spații comerciale. Cu toate acestea, riscurile legate de ratele dobânzilor și ocuparea spațiilor ar putea afecta prețul, iar 64.00 USD reflectă o evaluare prudentă.",
+      "sha256": "2f0f15bf5defa2735f7ec5c0b1a7ad395101b3639c16b56efe8a35541ddaac15",
+      "valoare": 64.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul C.H. Robinson pe 2026-12-30",
+      "intrebare_id": 10533,
+      "rationament": "C.H. Robinson a arătat o stabilitate în prețul acțiunilor, cu o ușoară tendință de creștere. Compania beneficiază de cererea pentru servicii logistice, dar presiunile inflationiste ar putea afecta marjele.",
+      "sha256": "fff4e0bc2d130962fc07ef5499960d8e3d24ad962dd3d8f4dddbdc3725cbb5bb",
+      "valoare": 147.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Cadence Design Systems pe 2026-12-30",
+      "intrebare_id": 10534,
+      "rationament": "Cadence Design Systems a înregistrat o corectare recentă, dar prețul pare să se stabilizeze în jurul valorii de 280 USD. Cererea pentru software de proiectare rămâne ridicată, dar concurența în sector este intensă.",
+      "sha256": "1bf46c01145aa02a587505eb7abe1815a4bde2a5d095eff205b37f1b9b15a7ae",
+      "valoare": 280.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Camden Property Trust pe 2026-12-30",
+      "intrebare_id": 10535,
+      "rationament": "Camden Property Trust a avut o evoluție pozitivă, susținută de cererea pentru locuințe. Cu toate acestea, riscurile legate de ratele dobânzilor ar putea afecta sectorul, iar 101.00 USD pare o evaluare echilibrată.",
+      "sha256": "6f811618c699df9f76f27ecd448255565001a9fa3ebb9e1a9d0f8fd8f73565f7",
+      "valoare": 101.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Capital One pe 2026-12-30",
+      "intrebare_id": 10536,
+      "rationament": "Capital One a arătat o stabilitate în prețul acțiunilor, cu o ușoară tendință de creștere. Compania beneficiază de cererea pentru servicii financiare, dar riscurile legate de calitatea creditelor ar putea afecta performanța.",
+      "sha256": "70e3598268c666c2ecc503cae9e15882aa9b10902233fd64d0bc3270c2c5cf13",
+      "valoare": 170.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Cardinal Health pe 2026-12-30",
+      "intrebare_id": 10537,
+      "rationament": "Cardinal Health a înregistrat o creștere moderată, susținută de cererea pentru servicii de sănătate. Cu toate acestea, presiunile inflationiste și concurența ar putea limita creșterea pe termen scurt.",
+      "sha256": "9b7025c195e66ca21e462e7aa2fc358cbff993e138abc79ba5fe4006bb5262ad",
+      "valoare": 283.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Carnival Corporation pe 2026-12-30",
+      "intrebare_id": 10538,
+      "rationament": "Carnival Corporation a avut o evoluție volatilă, dar prețul pare să se stabilizeze în jurul valorii de 30 USD. Compania se confruntă cu provocări legate de reluarea călătoriilor, dar cererea în creștere ar putea susține prețul.",
+      "sha256": "550d3bc59d65ca172a0c161280d3441693975eaf2d756a53586b2db2a61daea0",
+      "valoare": 30.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Carrier Global pe 2026-12-30",
+      "intrebare_id": 10539,
+      "rationament": "Carrier Global a arătat o tendință de creștere moderată, susținută de cererea pentru sisteme de climatizare. Cu toate acestea, presiunile inflationiste ar putea afecta marjele, iar 50.70 USD reflectă o evaluare echilibrată.",
+      "sha256": "ecc6e309ec9a0e0056da1926d5312c7ce5811e7c54ac19845245d8a45dbd6f36",
+      "valoare": 50.7
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Carvana pe 2026-12-30",
+      "intrebare_id": 10540,
+      "rationament": "Carvana a înregistrat o corectare recentă, dar prețul pare să se stabilizeze în jurul valorii de 80 USD. Compania se confruntă cu provocări legate de cererea pentru mașini folosite, dar modelul său de afaceri inovator ar putea susține prețul.",
+      "sha256": "55dd046d5ab3740f67e6f172e52d8aa656ad416f2781c4b09c8c98548fc2be75",
+      "valoare": 80.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Casey's pe 2026-12-30",
+      "intrebare_id": 10541,
+      "rationament": "Casey's a avut o evoluție pozitivă, susținută de cererea pentru servicii de retail. Cu toate acestea, concurența în sectorul convenienței ar putea limita creșterea pe termen scurt.",
+      "sha256": "12cc65ee08a26ff306e7026a8f27bcb00f1fd18c4cb8ae82a702e31a371def38",
+      "valoare": 780.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Caterpillar Inc. pe 2026-12-30",
+      "intrebare_id": 10542,
+      "rationament": "Caterpillar Inc. a înregistrat o creștere moderată, susținută de cererea pentru echipamente grele. Cu toate acestea, riscurile geopolitice și presiunile inflationiste ar putea afecta performanța.",
+      "sha256": "3367b5be3b974bd6355c83f9fff0ce84460121910f33d2ad67d77ac9f98ce54f",
+      "valoare": 585.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Cboe Global Markets pe 2026-12-30",
+      "intrebare_id": 10543,
+      "rationament": "Cboe Global Markets a arătat o stabilitate în prețul acțiunilor, cu o ușoară tendință de creștere. Compania beneficiază de volumul crescut de tranzacționare, dar concurența în sectorul bursier rămâne intensă.",
+      "sha256": "7a4798add66a271ce6f55e90510bb2b519b0b02c3ea8a0b12c9b8586ee8e6e30",
+      "valoare": 380.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul CBRE Group pe 2026-12-30",
+      "intrebare_id": 10544,
+      "rationament": "CBRE Group a avut o evoluție pozitivă, susținută de cererea pentru servicii imobiliare. Cu toate acestea, riscurile legate de ratele dobânzilor ar putea afecta sectorul.",
+      "sha256": "c9199acc0bf36fa4e0a3183d848ae1e9a14dc9a2763d0c1f06df7cf95ba9a8b2",
+      "valoare": 140.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul CDW Corporation pe 2026-12-30",
+      "intrebare_id": 10545,
+      "rationament": "CDW Corporation a înregistrat o creștere moderată, susținută de cererea pentru soluții IT. Cu toate acestea, concurența în sectorul tehnologic ar putea limita creșterea pe termen scurt.",
+      "sha256": "c34659f2745adb06aa69b3b526fb57b2e5ef00eaeb0502b3021192291dce7cf3",
+      "valoare": 189.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Cencora pe 2026-12-30",
+      "intrebare_id": 10546,
+      "rationament": "Cencora a arătat o tendință de creștere, susținută de cererea pentru servicii de distribuție farmaceutică. Cu toate acestea, presiunile inflationiste ar putea afecta marjele.",
+      "sha256": "527128a4e6bf9ef753d6a72e7b66cd48cce59907e5f0bcccab591bc6bb78e46b",
+      "valoare": 367.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Centene Corporation pe 2026-12-30",
+      "intrebare_id": 10547,
+      "rationament": "Centene Corporation a avut o evoluție pozitivă, susținută de cererea pentru servicii de sănătate. Cu toate acestea, schimbările în politicile de sănătate ar putea afecta performanța.",
+      "sha256": "53e7a168ddb4f7be8f0ddac9688e1a45d961dbbcd571e5e36d079559b75dce90",
+      "valoare": 65.5
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul CenterPoint Energy pe 2026-12-30",
+      "intrebare_id": 10548,
+      "rationament": "CenterPoint Energy a arătat o stabilitate în prețul acțiunilor, cu o ușoară tendință de creștere. Compania beneficiază de cererea constantă pentru energie, dar reglementările ar putea afecta performanța.",
+      "sha256": "7a35668b41282429939a5cc47de887cdd24a8cc9eea3441502113f5e259c92c8",
+      "valoare": 40.7
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Apple Inc. pe 2026-12-30",
+      "intrebare_id": 10549,
+      "rationament": "Apple Inc. a înregistrat o creștere moderată, susținută de cererea pentru produsele sale. Cu toate acestea, concurența în sectorul tehnologic și riscurile legate de lanțul de aprovizionare ar putea limita creșterea pe termen scurt.",
+      "sha256": "ed7bfc87a271b25c9e0ae26fe6bcd358f677faa75feeb52353b445e0b5b2051a",
+      "valoare": 344.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Microsoft pe 2026-12-30",
+      "intrebare_id": 10550,
+      "rationament": "Microsoft a arătat o tendință de creștere, susținută de cererea pentru servicii cloud și software. Compania beneficiază de poziția sa dominantă în sector, dar evaluările ridicate ar putea limita creșterea pe termen scurt.",
+      "sha256": "a61f3e512c444929848e9bc25d8b818370ac507985f64f4ea14c570d5a3f26e1",
+      "valoare": 463.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Nvidia pe 2026-12-30",
+      "intrebare_id": 10551,
+      "rationament": "Nvidia a înregistrat o corectare recentă, dar prețul pare să se stabilizeze în jurul valorii de 141 USD. Cererea pentru cipuri AI rămâne ridicată, dar concurența și riscurile geopolitice ar putea afecta performanța.",
+      "sha256": "509daa8fe63e1867da2fab26d2e07e7bdbaf69311cfa77b72aad2dccc3f4b7a2",
+      "valoare": 141.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Amazon pe 2026-12-30",
+      "intrebare_id": 10552,
+      "rationament": "Amazon a avut o evoluție pozitivă, susținută de cererea pentru servicii de e-commerce și cloud. Cu toate acestea, presiunile inflationiste și concurența ar putea limita creșterea pe termen scurt.",
+      "sha256": "f02096a58fd6c909a9b6d82fce5ae9bcea2804d1f2ad8aab303ba6bcc7072a7e",
+      "valoare": 274.5
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Alphabet Inc. (Class A) pe 2026-12-30",
+      "intrebare_id": 10553,
+      "rationament": "Alphabet Inc. a înregistrat o creștere moderată, susținută de cererea pentru servicii de publicitate și cloud. Cu toate acestea, reglementările antitrust ar putea afecta performanța.",
+      "sha256": "93d4b61d93bd8c089ba2a410dbe6e81a5b5ea4241344213657b458f4f1e8b70e",
+      "valoare": 286.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Meta Platforms pe 2026-12-30",
+      "intrebare_id": 10554,
+      "rationament": "Meta Platforms a avut o evoluție volatilă, dar prețul pare să se stabilizeze în jurul valorii de 725 USD. Compania se confruntă cu provocări legate de reglementări și concurență, dar poziția sa dominantă în social media ar putea susține prețul.",
+      "sha256": "4da3527e59a78e77e6f6c4b340e3d8aeb3dc2bb727f64f4d6f0623bdc2996f75",
+      "valoare": 725.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Tesla, Inc. pe 2026-12-30",
+      "intrebare_id": 10555,
+      "rationament": "Tesla, Inc. a înregistrat o corectare recentă, dar prețul pare să se stabilizeze în jurul valorii de 386 USD. Cererea pentru mașini electrice rămâne ridicată, dar concurența și provocările de producție ar putea afecta performanța.",
+      "sha256": "ca736c83c0480bd5466fb4ebc67f1de46e41dc1d00e8eaba131f60f41f2261b1",
+      "valoare": 386.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Advanced Micro Devices pe 2026-12-30",
+      "intrebare_id": 10556,
+      "rationament": "Advanced Micro Devices a avut o evoluție pozitivă, susținută de cererea pentru cipuri semiconductori. Cu toate acestea, concurența cu Nvidia și riscurile geopolitice ar putea limita creșterea pe termen scurt.",
+      "sha256": "559682b2c7844af1fd78b4ab2cd36e7bbd16f548878410506a262659f27f2ff5",
+      "valoare": 480.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Netflix pe 2026-12-30",
+      "intrebare_id": 10557,
+      "rationament": "Netflix a înregistrat o corectare recentă, dar prețul pare să se stabilizeze în jurul valorii de 63.50 USD. Compania se confruntă cu concurență intensă în sectorul streaming, dar conținutul original ar putea susține prețul.",
+      "sha256": "ab0e5c03ebacb68cd2848f6295227f75f35771174e1222462c93b4989077c229",
+      "valoare": 63.5
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Intel pe 2026-12-30",
+      "intrebare_id": 10558,
+      "rationament": "Intel a avut o evoluție laterală, cu o ușoară presiune descendentă. Compania se confruntă cu provocări legate de concurență și întârzieri în producție, dar poziția sa în sectorul semiconductorilor ar putea susține prețul.",
+      "sha256": "355382342f455f8710d578736bd03ea31d751ece97dacc5d5722acfa1b515d5d",
+      "valoare": 57.8
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Walt Disney Company (The) pe 2026-12-30",
+      "intrebare_id": 10559,
+      "rationament": "Walt Disney Company a înregistrat o creștere moderată, susținută de cererea pentru conținut media. Cu toate acestea, concurența în sectorul streaming și presiunile inflationiste ar putea afecta performanța.",
+      "sha256": "169892d343ae1d75d1df1aef9c3899c46676ddd2f12ba8a5118edeb5135fef7c",
+      "valoare": 136.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul JPMorgan Chase pe 2026-12-30",
+      "intrebare_id": 10560,
+      "rationament": "JPMorgan Chase a arătat o tendință de creștere, susținută de cererea pentru servicii financiare. Compania beneficiază de poziția sa dominantă în sector, dar riscurile legate de calitatea creditelor ar putea afecta performanța.",
+      "sha256": "ae5ce4710ed6b14d819f9ab17b5fa8f2be61249378eaad9572d91a97f13ca709",
+      "valoare": 312.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Visa Inc. pe 2026-12-30",
+      "intrebare_id": 10561,
+      "rationament": "Visa Inc. a avut o evoluție pozitivă, susținută de cererea pentru servicii de plată. Cu toate acestea, reglementările și concurența ar putea limita creșterea pe termen scurt.",
+      "sha256": "983770d86a79517189427c345fe8ff574f11f3dbfdaf25174ff2c9e4e6591a03",
+      "valoare": 448.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Walmart pe 2026-12-30",
+      "intrebare_id": 10562,
+      "rationament": "Walmart a înregistrat o creștere moderată, susținută de cererea pentru retail. Compania beneficiază de poziția sa dominantă în sector, dar presiunile inflationiste ar putea afecta marjele.",
+      "sha256": "3b3ac7eff807bb2bf4c8d84d6bc4716732d6edcddd86337d844eb76109ebb534",
+      "valoare": 125.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Coca-Cola Company (The) pe 2026-12-30",
+      "intrebare_id": 10563,
+      "rationament": "Coca-Cola Company a arătat o stabilitate în prețul acțiunilor, cu o ușoară tendință de creștere. Compania beneficiază de marca sa puternică, dar schimbările în preferințele consumatorilor ar putea afecta performanța.",
+      "sha256": "1943862de7544e213becc5cc8fa846a84f7c2c94f2c640d9a8e052c323434123",
+      "valoare": 94.5
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul ExxonMobil pe 2026-12-30",
+      "intrebare_id": 10564,
+      "rationament": "ExxonMobil a avut o evoluție pozitivă, susținută de cererea pentru energie. Cu toate acestea, riscurile legate de tranzitia energetică și volatilitatea prețurilor la petrol ar putea afecta performanța.",
+      "sha256": "7497ae00861c5690ead77693fa0d84bb68a32cf110a95cb738a6b4d4ac35dfcf",
+      "valoare": 163.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Boeing pe 2026-12-30",
+      "intrebare_id": 10565,
+      "rationament": "Boeing a înregistrat o creștere moderată, susținută de cererea pentru aeronave. Cu toate acestea, provocările de producție și riscurile geopolitice ar putea afecta performanța.",
+      "sha256": "b82b70511983ece0d5c0c8e36ea994a6755bac92521db0d7e97f24d7488a7fcb",
+      "valoare": 162.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Palantir Technologies pe 2026-12-30",
+      "intrebare_id": 10566,
+      "rationament": "Palantir Technologies a avut o evoluție volatilă, dar prețul pare să se stabilizeze în jurul valorii de 209 USD. Compania beneficiază de cererea pentru soluții de analiză a datelor, dar evaluările ridicate ar putea limita creșterea.",
+      "sha256": "07aafe3a20a079cc57f345f627dc196fb9e5d4770e0de42836ba8cb167022be9",
+      "valoare": 209.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Coinbase pe 2026-12-30",
+      "intrebare_id": 10567,
+      "rationament": "Coinbase a înregistrat o corectare recentă, dar prețul pare să se stabilizeze în jurul valorii de 97 USD. Compania se confruntă cu volatilitatea criptomonedelor și reglementări, dar poziția sa în sector ar putea susține prețul.",
+      "sha256": "0bbd0aac2bde02945745d2bbc2492fbbfe0480fde8c65c81f4f7b4b3e1fd3753",
+      "valoare": 97.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Uber pe 2026-12-30",
+      "intrebare_id": 10568,
+      "rationament": "Uber a avut o evoluție pozitivă, susținută de cererea pentru servicii de transport. Cu toate acestea, concurența și presiunile inflationiste ar putea afecta performanța.",
+      "sha256": "f8a8a81d209a6aa2c7a101e5c7f05415fc42b457fb66901232e27770dd54afec",
+      "valoare": 60.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Robinhood Markets pe 2026-12-30",
+      "intrebare_id": 10569,
+      "rationament": "Robinhood Markets a înregistrat o corectare recentă, dar prețul pare să se stabilizeze în jurul valorii de 73 USD. Compania se confruntă cu concurență intensă în sectorul fintech, dar baza sa de utilizatori ar putea susține prețul.",
+      "sha256": "4a0ac288ec734bd145f46af906bd3cccbadc17a93ae40154cb4bf13a57b5c13e",
+      "valoare": 73.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Shopify pe 2026-12-30",
+      "intrebare_id": 10570,
+      "rationament": "Shopify a avut o evoluție pozitivă, susținută de cererea pentru platforme de e-commerce. Cu toate acestea, concurența cu Amazon și presiunile inflationiste ar putea afecta performanța.",
+      "sha256": "e5156bd926f8cfd6e62b80062d9b91e3ba4c4295e662aed1b77101e9b0e5bade",
+      "valoare": 176.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul MicroStrategy pe 2026-12-30",
+      "intrebare_id": 10571,
+      "rationament": "MicroStrategy a înregistrat o corectare recentă, dar prețul pare să se stabilizeze în jurul valorii de 63 USD. Compania se confruntă cu volatilitatea Bitcoin, dar strategia sa de investiții ar putea susține prețul.",
+      "sha256": "a77036f7ccdbf6734baac07980b2fa357f380da72a36124b49ed8b989c05289a",
+      "valoare": 63.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul S&P 500 (SPY) pe 2026-12-30",
+      "intrebare_id": 10572,
+      "rationament": "S&P 500 a arătat o tendință de creștere moderată, susținută de performanța generală a economiei. Cu toate acestea, riscurile geopolitice și presiunile inflationiste ar putea afecta performanța pe termen scurt.",
+      "sha256": "bf4bbd912680688d63b242115384fe5175dfe66cc936a4ece03e91a1723476b4",
+      "valoare": 737.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 15:47:29",
+      "intrebare": "Preţul Nasdaq 100 (QQQ) pe 2026-12-30",
+      "intrebare_id": 10573,
+      "rationament": "Nasdaq 100 a înregistrat o creștere moderată, susținută de performanța sectorului tehnologic. Cu toate acestea, evaluările ridicate și riscurile geopolitice ar putea limita creșterea pe termen scurt.",
+      "sha256": "839abe717d82b00efb163e86ff6028f041b8741a19a1830f227e7c0cb213c62c",
+      "valoare": 676.0
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Bristol Myers Squibb pe 2026-12-30",
+      "intrebare_id": 10525,
+      "rationament": "BMY a urcat de la 53.46 la 56.93 USD între 16 și 28 decembrie, apoi a cedat 0.9% pe 29 decembrie. Profilul defensiv și dividendul ridicat susțin cererea când tehnologia scade, așa că văd o revenire minimă. Riscul specific este expirarea brevetelor la Eliquis și Opdivo, care limitează reevaluarea. Nu am un catalizator confirmat pentru mâine, deci rămân foarte aproape de ultimul preț.",
+      "sha256": "b224fac448279cbfc35b37068c3739167106d5f3483055bb193e50801be3daed",
+      "valoare": 56.48
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Broadcom pe 2026-12-30",
+      "intrebare_id": 10526,
+      "rationament": "Broadcom a sărit de la 349.95 la aproape 400 USD în câteva ședințe, iar de atunci oscilează între 389 și 404. Respingerea de la 404.12 și scăderea de 1.5% de ieri sugerează o consolidare sub acest nivel. Cererea de cipuri AI personalizate rămâne motorul principal, dar este deja inclusă în preț. Volatilitatea zilnică de 1-3% face ca direcția să fie aproape aleatorie, așa că aplic doar o ușoară înclinație negativă.",
+      "sha256": "c6d026acbff007a618dd3f3e3f5df1194933778563ea6f19d3884e8a5da17e50",
+      "valoare": 397.3
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Broadridge Financial Solutions pe 2026-12-30",
+      "intrebare_id": 10527,
+      "rationament": "Broadridge a crescut constant de la 190.25 la 198.06 USD, cu un salt de 2.3% pe 22 decembrie păstrat integral. Veniturile recurente din comunicări pentru investitori și procesare îi dau o volatilitate redusă. Maximul recent de 198.30 este rezistența imediată. Estimez o continuare modestă a trendului, riscul fiind marcarea profiturilor la final de an.",
+      "sha256": "fc6b34263fcee6f684a00b5b5ea23399fff035a120214560615f2d032b7179ee",
+      "valoare": 198.25
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Brown & Brown pe 2026-12-30",
+      "intrebare_id": 10528,
+      "rationament": "Brown & Brown și-a revenit de la 71.37 la peste 74 USD și stă de trei ședințe între 74.20 și 74.33. Intervalul foarte îngust indică echilibru între cumpărători și vânzători. Ca broker de asigurări, este sensibil la temperarea primelor și la creșterea organică mai lentă. Fără un catalizator cunoscut, prevăd o mișcare aproape nulă, ușor pozitivă.",
+      "sha256": "ffde42e32f30f16cf15f143fa0444a267221cad1d61bc0fad9b33a3b3f502664",
+      "valoare": 74.27
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Brown–Forman pe 2026-12-30",
+      "intrebare_id": 10529,
+      "rationament": "Brown-Forman se mișcă lateral între 27.14 și 27.75 USD din 17 decembrie, fără să participe la raliul pieței. Slăbiciunea relativă reflectă cererea moale pentru băuturi spirtoase și presiunea pe whiskey-ul american. Titlurile rămase în urmă pot suferi și vânzări fiscale la final de an. Estimez o închidere practic neschimbată, cu o ușoară înclinație în jos.",
+      "sha256": "b56e4d66e5f3fbbf710a19f6486c878fe43d979aa80beb205a0b13e0fb0c6ac6",
+      "valoare": 27.5
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Builders FirstSource pe 2026-12-30",
+      "intrebare_id": 10530,
+      "rationament": "Builders FirstSource a coborât de la 47.95 la 46.79 USD în timp ce S&P 500 a urcat puternic, semn clar de slăbiciune relativă. Compania depinde de construcția de locuințe noi și de prețul cherestelei, ambele sensibile la ratele ipotecare. Ultimele cinci închideri sunt între 46.57 și 46.97, deci volatilitatea s-a comprimat. Prevăd o derivă minoră în jos, cu riscul unei reveniri dacă randamentele scad.",
+      "sha256": "0dab4ebb1f11ed8959cde47b12d749405e92e6097396545def011d4b80e278be",
+      "valoare": 46.72
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Bunge Global pe 2026-12-30",
+      "intrebare_id": 10531,
+      "rationament": "Bunge a atins 89.09 USD pe 28 decembrie și a cedat 0.9% ieri, dar păstrează minime tot mai ridicate față de 86.28. Marjele de procesare a soiei și politica privind biocombustibilii sunt factorii dominanți pentru profit. Trendul ușor ascendent susține o recuperare parțială. Riscul concret vine din mișcările bruște ale prețurilor la soia și ulei vegetal.",
+      "sha256": "a4cb3474039c4e7ea3db95a6bff9fc9a736c89af74bde01d482e6181558ad297",
+      "valoare": 88.42
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul BXP, Inc. pe 2026-12-30",
+      "intrebare_id": 10532,
+      "rationament": "BXP a urcat de la 61.19 la 64.28 USD, apoi a pierdut 1.1% într-o ședință slabă și pentru alte REIT-uri, precum Camden. Portofoliul de birouri premium beneficiază de preferința chiriașilor pentru clădiri de calitate, dar datoria îl face sensibil la dobânzi. Prețul a revenit în zona de susținere 63.2-63.9. Estimez stabilizare, cu o recuperare foarte mică.",
+      "sha256": "800108e812e5bdd82c2ef865ddf5c9de476c2de8a558e717fac2747de6684188",
+      "valoare": 63.6
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul C.H. Robinson pe 2026-12-30",
+      "intrebare_id": 10533,
+      "rationament": "C.H. Robinson a câștigat 5.4% pe 17 decembrie și s-a stabilizat apoi în jurul a 147 USD. Scăderea de 0.7% de ieri pare o pauză după trei închideri aproape identice. Povestea de productivitate prin automatizare susține evaluarea, însă piața de transport rămâne ciclică. Anticipez o revenire mică, sub plafonul de 147.44.",
+      "sha256": "634c40e1d2ab48326fa53a377e48c1ea72b84d8226819009377e9158e35e3c3a",
+      "valoare": 146.6
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Cadence Design Systems pe 2026-12-30",
+      "intrebare_id": 10534,
+      "rationament": "Cadence a căzut cu aproape 14% pe 22 decembrie, de la 322.41 la 277.71 USD, iar datele primite nu arată cauza. De atunci se tranzacționează strâns între 277.7 și 279.6, fără o recuperare reală. Poziția sa în software-ul de proiectare a cipurilor rămâne puternică, dar investitorii par să aștepte clarificări. Estimez continuarea consolidării, cu risc de vânzări fiscale după șoc.",
+      "sha256": "dc7b99b8ba2bee1d9f36d4a537a73db17855ec967daa74d1858a1c871a896db4",
+      "valoare": 279.2
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Camden Property Trust pe 2026-12-30",
+      "intrebare_id": 10535,
+      "rationament": "Camden a urcat de la 96.78 la 101.97 USD, apoi a cedat 1% ieri. Portofoliul de apartamente din Sun Belt este apăsat de oferta nouă, dar piața pare să anticipeze absorbția acesteia. Prețul rămâne peste pragul de 100 USD, un suport apropiat. Prevăd o recuperare parțială mică, riscul principal fiind o creștere a randamentelor obligațiunilor.",
+      "sha256": "5802760b381e9a54bd02b0702920b5deb09d6e8d6b4591ddf1605838d687cc65",
+      "valoare": 101.05
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Capital One pe 2026-12-30",
+      "intrebare_id": 10536,
+      "rationament": "Capital One a pierdut 1% ieri și a coborât la 169.58 USD, sub intervalul recent de 170-172. Expunerea mare la carduri de credit îl face mai sensibil la calitatea creditului de consum decât JPMorgan. Zona 169-170 a funcționat ca suport după saltul din 17 decembrie. Slăbiciunea recentă și suportul se compensează, așa că estimez o închidere aproape neschimbată.",
+      "sha256": "b2ae9927ad06f399707bab446f5680ba2b7554821fcc4761fa768ba65aa2bb8a",
+      "valoare": 169.6
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Cardinal Health pe 2026-12-30",
+      "intrebare_id": 10537,
+      "rationament": "Cardinal Health a crescut în fiecare ședință din listă, de la 263.89 la 282.10 USD. A avansat 0.8% ieri, deși piața a scăzut, ceea ce arată o cerere defensivă solidă. Distribuția farmaceutică și segmentul de specialitate oferă venituri previzibile. Mențin o ușoară continuare a trendului, dar seria lungă de creșteri ridică riscul marcării profiturilor.",
+      "sha256": "63950189ed7cc0120254c5c97361588daf99db3ca173cca3e6af08cc4c95b334",
+      "valoare": 282.6
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Carnival Corporation pe 2026-12-30",
+      "intrebare_id": 10538,
+      "rationament": "Carnival a coborât de la vârful de 31.25 USD din 18 decembrie la 29.85, pierzând teren aproape zilnic. Avansul simultan al Exxon sugerează un petrol mai ferm, nefavorabil costurilor cu combustibilul ale companiei. Datoria ridicată amplifică reacția la sentimentul privind consumul. Prevăd o mică scădere suplimentară, limitată de suportul din zona 29.3-29.8.",
+      "sha256": "502bacb9184ae55fea5bd912be9b2862b6d9a1c2a2d513742523620f479f4cab",
+      "valoare": 29.8
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Carrier Global pe 2026-12-30",
+      "intrebare_id": 10539,
+      "rationament": "Carrier a urcat de la 49.09 la 50.98 USD, apoi a cedat ușor două zile la rând. Cererea de răcire pentru centre de date ajută, în timp ce segmentul HVAC rezidențial rămâne punctul slab. Scăderile au fost mici, de 0.7% și 0.2%, deci presiunea se diminuează. Estimez o închidere practic neschimbată, peste pragul de 50 USD.",
+      "sha256": "288144f199876a58b2e52b8f359269d92b8d390629b26d5da19be42dc4c22adc",
+      "valoare": 50.52
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Carvana pe 2026-12-30",
+      "intrebare_id": 10540,
+      "rationament": "Carvana a atins 81.49 USD pe 23 decembrie și a scăzut apoi trei ședințe consecutive. Pierderile se micșorează, de la aproximativ 1% la 0.2%, ceea ce indică epuizarea treptată a vânzătorilor. Modelul depinde de finanțarea auto și de prețurile mașinilor rulate, deci reacționează puternic la credit. Aplic o mică înclinație negativă, conștient că mișcări de 2-3% sunt obișnuite.",
+      "sha256": "9068536470288b200486a7fdf1d91f81a81fa4443fb081238c8b20e864709a44",
+      "valoare": 79.6
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Casey's pe 2026-12-30",
+      "intrebare_id": 10541,
+      "rationament": "Casey's a oscilat larg, între 748 și 792 USD, iar acum se află aproape de mijlocul intervalului. Ieri a recuperat 0.25% după două scăderi, într-o piață negativă. Vânzările de mâncare preparată și marjele la carburanți sunt motoarele profitului, ultimele fiind volatile când petrolul crește. Estimez o ușoară continuare a revenirii, cu încredere redusă.",
+      "sha256": "f73bdc8b5ae3ac0081989d2fb37b9edd219b9b9b0f9dbe670c6ea50209d9ebb4",
+      "valoare": 778.5
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Caterpillar Inc. pe 2026-12-30",
+      "intrebare_id": 10542,
+      "rationament": "Caterpillar a sărit de la 528.50 la 588.78 USD și a corectat doar 0.8% de la vârf. Cererea de generatoare pentru centre de date și lucrările de infrastructură susțin tema de creștere. Tarifele și costurile rămân riscul principal pentru marje. Consolidarea ordonată îmi sugerează o închidere aproape neschimbată, cu un mic plus.",
+      "sha256": "a84b13040fc46c1cf0376be52f862e8f6453fc0e3b9350021dbd00a0b6946d3c",
+      "valoare": 584.5
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Cboe Global Markets pe 2026-12-30",
+      "intrebare_id": 10543,
+      "rationament": "Cboe a crescut șase ședințe la rând, de la 368.13 la 379.87 USD, inclusiv 1.2% ieri. Bursa câștigă din volumele de opțiuni pe indici, deci tinde să se comporte bine când piața devine nervoasă. Avansul în contrast cu scăderea S&P 500 confirmă acest rol. Prevăd o continuare modestă, limitată de lichiditatea redusă dinainte de Anul Nou.",
+      "sha256": "624a2bbe18828061b55934af57de0fb8e9579e98706ef31d9bdf4d4d5ea62eb8",
+      "valoare": 380.4
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul CBRE Group pe 2026-12-30",
+      "intrebare_id": 10544,
+      "rationament": "CBRE a urcat constant de la 130.05 la 139.98 USD și a cedat doar 0.3% ieri. Compania depinde de redresarea tranzacțiilor imobiliare, dar are și venituri stabile din administrarea clădirilor. Pragul de 140 USD a oprit avansul două zile. Estimez o apropiere lentă de acest nivel, riscul fiind o creștere a dobânzilor.",
+      "sha256": "110deb8608cbf2185ae76fcb63788cc631939c51f5bd1d5cfeba1c2ce5641407",
+      "valoare": 139.65
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul CDW Corporation pe 2026-12-30",
+      "intrebare_id": 10545,
+      "rationament": "CDW a avansat de la 170.33 la 188.68 USD și se menține lângă maximul recent. Scăderea de ieri a fost de numai 0.1%, mult mai mică decât cea a sectorului tehnologic. Cererea corporativă de echipamente ajută, iar bugetele publice rămân un risc specific. Estimez stagnare aproape de 188.5, după un raliu care are nevoie de digestie.",
+      "sha256": "27f62dcdb598c63eaa6f028177ad625a0d0c9ac6987b3667f5706692c9ecd501",
+      "valoare": 188.55
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Cencora pe 2026-12-30",
+      "intrebare_id": 10546,
+      "rationament": "Cencora a crescut cinci ședințe consecutive, de la 350.14 la 366.76 USD, în tandem cu Cardinal Health. Distribuția de medicamente de specialitate și oncologia sunt sursele principale de creștere. Avansul zilnic a încetinit spre 0.4%, deci impulsul există, dar slăbește. Prevăd încă un mic plus, riscul fiind marcarea profiturilor sau știri despre prețurile medicamentelor.",
+      "sha256": "f3ff7a1afd352b0d87b288d4b03946a8c3bde3251d65b91f624e3c0dbefaf001",
+      "valoare": 367.3
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Centene Corporation pe 2026-12-30",
+      "intrebare_id": 10547,
+      "rationament": "Centene a urcat de la 58.88 la 65.18 USD, cu un plus de 1.3% ieri într-o piață în scădere. Mișcarea reflectă speranța redresării marjelor în Medicaid și în planurile ACA. Costurile medicale și deciziile politice privind subvențiile sunt riscuri majore și imprevizibile. Păstrez doar o fracțiune din impuls, deoarece titlul poate inversa rapid.",
+      "sha256": "9f8cbf117db241d0345eef620db3b982417eee320724b90bb1a29dc48f6d242a",
+      "valoare": 65.25
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul CenterPoint Energy pe 2026-12-30",
+      "intrebare_id": 10548,
+      "rationament": "CenterPoint a avansat de la 38.74 la 40.84 USD, apoi a cedat marginal două zile. Creșterea cererii de electricitate din zona Houston susține planul mare de investiții. Volatilitatea este mică, iar scăderile recente au fost sub 0.3%. Estimez o stabilizare cu un plus de câțiva cenți, riscul fiind creșterea randamentelor.",
+      "sha256": "ff26e1a5023e9a02f496f1361aa92712b4d8817bea9f9466f4685dbee3d05403",
+      "valoare": 40.72
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Apple Inc. pe 2026-12-30",
+      "intrebare_id": 10549,
+      "rationament": "Apple a atins 345.67 USD pe 24 decembrie și a cedat apoi sub 1% în două ședințe. Rezistența mai bună decât a Nvidia sau Alphabet arată rolul său relativ defensiv în tehnologie. Sezonul de vânzări iPhone va fi clarificat abia la raportarea trimestrială, deci lipsește un catalizator imediat. Prevăd o închidere aproape neschimbată, cu o ușoară presiune din vânzările pe Nasdaq.",
+      "sha256": "8928e6a1a8677205fc50eda7617186a98751826afb4be83ba88e29ec96058f0e",
+      "valoare": 343.3
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Microsoft pe 2026-12-30",
+      "intrebare_id": 10550,
+      "rationament": "Microsoft a urcat de la 422.28 la 466.63 USD, apoi a pierdut 0.6% și 0.4% în ultimele două zile. Azure și cererea de AI susțin titlul, dar cheltuielile mari de capital rămân principala întrebare a investitorilor. Zona 459-460 USD a fost baza de consolidare dinaintea vârfului. Estimez o alunecare mică spre acest suport, fără o ruptură de trend.",
+      "sha256": "81c21a2f6aff5d49c74d7417ecda63b3e7ba48e0c95f17312f5bcb0d23688288",
+      "valoare": 461.3
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Nvidia pe 2026-12-30",
+      "intrebare_id": 10551,
+      "rationament": "Nvidia a sărit de la 119.22 la peste 141 USD și s-a blocat de trei ori în zona 141-142. Scăderea de 1.2% de ieri confirmă această rezistență pe termen scurt. Cererea pentru acceleratoare AI este deja puternic reflectată în preț, iar restricțiile la export rămân un risc. Aplic o ușoară înclinație negativă, deși o mișcare de 2% în orice sens ar fi normală.",
+      "sha256": "7c468ed0c48d1d8037170cf178f5327410634a2a670da372faefef7a23270e6e",
+      "valoare": 139.8
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Amazon pe 2026-12-30",
+      "intrebare_id": 10552,
+      "rationament": "Amazon a închis ultimele patru ședințe între 273.24 și 274.21 USD, o stabilitate neobișnuită pentru acest titlu. A rezistat ieri când Meta și Alphabet au pierdut peste 0.9%, semn de forță relativă. AWS și vânzările de sărbători sunt susținerea principală, iar costurile investițiilor în AI sunt riscul. Prelungesc acest echilibru și prevăd o închidere neschimbată.",
+      "sha256": "4741d73acd2bfc79a7ceb33d6d71ca68904db583f40a7c6f6c5d060fa67b13df",
+      "valoare": 274.0
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Alphabet Inc. (Class A) pe 2026-12-30",
+      "intrebare_id": 10553,
+      "rationament": "Alphabet a scăzut de la 292.91 la 285.55 USD în două ședințe, inclusiv 1.6% ieri. A ieșit sub platoul de 289-290 USD, care devine acum rezistență. Gemini și Google Cloud susțin povestea pe termen lung, dar riscurile antitrust persistă. Estimez o presiune reziduală mică, parțial compensată de cumpărători la preț redus.",
+      "sha256": "cdef8c964158dbabc1f0437d83be15683921f8806a1ab51842d3b1fda8922671",
+      "valoare": 285.2
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Meta Platforms pe 2026-12-30",
+      "intrebare_id": 10554,
+      "rationament": "Meta a pierdut circa 2% în două ședințe, de la 736.89 la 722.07 USD, după un raliu de aproximativ 12%. Prețul a revenit la nivelul din 21 decembrie, un suport apropiat. Publicitatea rămâne solidă, însă bugetul mare pentru infrastructura AI îi îngrijorează pe investitori. Prevăd o continuare slabă a marcării profiturilor, cu amplitudine redusă.",
+      "sha256": "6cd0db591c7a5649b251b072899491326d68c1a1ff4cf2c5cba2ba0903d1b2cd",
+      "valoare": 720.8
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Tesla, Inc. pe 2026-12-30",
+      "intrebare_id": 10555,
+      "rationament": "Tesla a coborât de la platoul de 391-394 USD la 384.24, cu o scădere de 2% pe 28 decembrie. Livrările trimestriale, publicate de obicei la începutul lui ianuarie, îi pot face pe investitori prudenți. Așteptările legate de robotaxi mențin evaluarea ridicată și volatilitatea mare. Estimez o ușoară scădere, dar speculațiile privind livrările pot inversa ușor direcția.",
+      "sha256": "617ac3f105748d1128b438c962abf48816179b0e87b4b5b5d4888b9a99c71eca",
+      "valoare": 383.4
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Advanced Micro Devices pe 2026-12-30",
+      "intrebare_id": 10556,
+      "rationament": "AMD a urcat exploziv de la 415.79 la 512.84 USD și a corectat apoi cu circa 7%. Maximele ulterioare sunt mai joase, iar ieri a pierdut 1.5%, revenind lângă minimul de 475.64 din 22 decembrie. Acceleratoarele pentru centre de date susțin titlul, însă concurența cu Nvidia rămâne riscul-cheie. Aplic o înclinație ușor negativă, cu incertitudine foarte mare.",
+      "sha256": "8d4cb1f0b598d7f6ddcd3a4f0067f7beccb321666645abf5f06b5941218d5cbe",
+      "valoare": 475.8
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Netflix pe 2026-12-30",
+      "intrebare_id": 10557,
+      "rationament": "Netflix a scăzut cu 1.5% și 2.4% în ultimele două ședințe, după vârful de 65.59 USD. A revenit la nivelul de 63 USD din 21-22 decembrie, unde pot apărea cumpărători. Publicitatea și evenimentele live sunt motoarele de creștere, iar costurile de conținut rămân riscul. Impulsul negativ și suportul aproape se anulează, de unde o scădere foarte mică.",
+      "sha256": "66ff50a8271c683fd41b4f03010e2d1db0653884d5056b384457a53524556d36",
+      "valoare": 62.95
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Intel pe 2026-12-30",
+      "intrebare_id": 10558,
+      "rationament": "Intel alternează zilnic creșteri și scăderi între 56.87 și 59.20 USD după saltul de 9% din 17 decembrie. Închiderea de 57.50 este aproape de mijlocul acestui interval. Progresul producției de cipuri pentru clienți externi este catalizatorul esențial, dar execuția rămâne incertă. Fără o direcție clară, estimez o închidere aproape identică, ușor trasă în jos de sector.",
+      "sha256": "e1aa955d2341a792a25f5ca716a29fd3ddcc7f4301771e51fa819749daf5a589",
+      "valoare": 57.45
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Walt Disney Company (The) pe 2026-12-30",
+      "intrebare_id": 10559,
+      "rationament": "Disney a crescut de la 126.24 la 136.27 USD și se menține peste 135 de trei ședințe. A câștigat 0.15% ieri, deși piața a scăzut, ceea ce arată o cerere stabilă. Sezonul de sărbători ajută parcurile și cinematografele, iar declinul televiziunii liniare rămâne o frână. Prevăd un mic plus, fără depășirea maximului recent.",
+      "sha256": "34e519b74b5c6dade94ec8524296d5cb4e47bd0799a7ebaf5f751afe51b31f80",
+      "valoare": 135.6
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul JPMorgan Chase pe 2026-12-30",
+      "intrebare_id": 10560,
+      "rationament": "JPMorgan s-a stabilizat între 311.19 și 311.50 USD timp de trei ședințe, după un raliu de aproximativ 7%. Rezistă mai bine decât Capital One datorită diversificării și bilanțului solid. Următorul catalizator major sunt rezultatele trimestriale, așteptate de regulă la mijlocul lui ianuarie. Până atunci estimez o mișcare minimă, riscul fiind o schimbare bruscă a curbei randamentelor.",
+      "sha256": "b7358f37a77155a8d537acb78f0949b6e999acd39cdf738aed95e6ed0ee8e650",
+      "valoare": 311.3
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Visa Inc. pe 2026-12-30",
+      "intrebare_id": 10561,
+      "rationament": "Visa a urcat de la 417.06 la 447.41 USD și s-a oprit lângă 447 timp de trei ședințe. Scăderile de ieri și alaltăieri au fost sub 0.1%, deci vânzătorii sunt aproape absenți. Cheltuielile de sărbători susțin volumele, iar reglementarea comisioanelor de card rămâne riscul specific. Prevăd o consolidare cu un plus simbolic.",
+      "sha256": "cc1f1f5e04fc977d30ce54574e0d526cc521d5c979020beaf78a2956ba77322d",
+      "valoare": 447.1
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Walmart pe 2026-12-30",
+      "intrebare_id": 10562,
+      "rationament": "Walmart a avansat de la 119.43 la 124.71 USD și a închis ieri la doar 10 cenți sub acest maxim. A câștigat 0.2% într-o zi negativă pentru indice, confirmând profilul defensiv. Comerțul online și publicitatea îmbunătățesc marjele, însă evaluarea este pretențioasă. Estimez o creștere mică spre vârful recent, limitată de volumul redus.",
+      "sha256": "1ec3457f1d1e60c691326718fd0de035cd0c0239521c8863a36e593711b5d3b4",
+      "valoare": 124.75
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Coca-Cola Company (The) pe 2026-12-30",
+      "intrebare_id": 10563,
+      "rationament": "Coca-Cola a urcat de la 92.78 la 94.86 USD și a cedat doar 0.2% ieri. Puterea de stabilire a prețurilor și dividendul atrag capital când acțiunile de creștere slăbesc. Cursul valutar și volumele slabe din unele piețe sunt riscurile concrete. Cu mișcări zilnice obișnuite sub 1%, prevăd o recuperare de câțiva cenți.",
+      "sha256": "db19d42aa041b5bca8c99296625d5583ae0c7e6b9483623642849eb35adbdc13",
+      "valoare": 94.75
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul ExxonMobil pe 2026-12-30",
+      "intrebare_id": 10564,
+      "rationament": "Exxon a crescut în fiecare ședință din listă, de la 146.63 la 162.84 USD, adică aproximativ 11%. Avansul de 0.9% de ieri, contrar pieței, sugerează susținere din partea sectorului energetic. Producția din Guyana și Permian este avantajul structural, iar petrolul este riscul dominant. Păstrez o mică parte din impuls, deoarece seria este deja extinsă.",
+      "sha256": "bf6d28826001f42e7e7271281e5ec3333f2d1af035d83ef4c3b72c39c46f1e94",
+      "valoare": 163.2
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Boeing pe 2026-12-30",
+      "intrebare_id": 10565,
+      "rationament": "Boeing a urcat de la 150.17 la 162.22 USD, apoi a scăzut 0.3% și 0.5%. Prețul a revenit în zona 161 unde a stagnat între 21 și 23 decembrie. Ritmul livrărilor de avioane 737 și fluxul de numerar sunt factorii decisivi, iar problemele de certificare rămân un risc. Estimez o derivă ușor negativă, fără un catalizator confirmat.",
+      "sha256": "ae8e7a392baccdc199466c878fb72dd1ff016f38b48c7d1fb78459dbc6eb088d",
+      "valoare": 160.7
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Palantir Technologies pe 2026-12-30",
+      "intrebare_id": 10566,
+      "rationament": "Palantir se menține între 205.75 și 208.53 USD de șapte ședințe, iar ieri a închis la maximul listei. Creșterea de 0.8% într-o zi slabă pentru Nasdaq arată forță relativă. Contractele guvernamentale și adoptarea comercială a platformei AI susțin cererea, dar evaluarea este extremă. Prevăd un plus mic, conștient că titlul poate corecta brusc.",
+      "sha256": "aa9f0fafaeec8f0aa645c11e1ebd751f85fd4db29e216d5d901c9811a361379f",
+      "valoare": 208.7
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Coinbase pe 2026-12-30",
+      "intrebare_id": 10567,
+      "rationament": "Coinbase a scăzut de la 101.72 la 96.40 USD în două ședințe, pierzând peste 5%. Evoluția paralelă a MicroStrategy sugerează că presiunea vine din piața cripto, nu dintr-o problemă proprie. Veniturile din tranzacționare depind direct de volume, de obicei reduse în perioada sărbătorilor. Estimez o mică slăbiciune suplimentară, dar o mișcare a bitcoinului poate domina rezultatul.",
+      "sha256": "714ed20b4f42529bbe8ccc6d39ec8074c3bc5c5a9ce4e0622df4cd4e5577c449",
+      "valoare": 96.1
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Uber pe 2026-12-30",
+      "intrebare_id": 10568,
+      "rationament": "Uber a căzut cu 3.3% ieri, la 58.86 USD, după ce urcase până la 61.67. Scăderea depășește clar mișcarea pieței, însă datele primite nu indică o cauză. Concurența robotaxiurilor este riscul structural, în timp ce cererea de sărbători ajută cursele. Prevăd o revenire tehnică foarte mică din zona de 59 USD, unde titlul a mai consolidat.",
+      "sha256": "d460b0e176f577dac9a9ad82f65e2d9de417289a32f77ab5b584d26dd8fb545f",
+      "valoare": 58.95
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Robinhood Markets pe 2026-12-30",
+      "intrebare_id": 10569,
+      "rationament": "Robinhood a pierdut aproximativ 6% în două ședințe, de la 76.64 la 72.07 USD. A revenit la nivelul saltului din 17 decembrie, 72.43, pe care l-a străpuns ușor. Expunerea la cripto și la opțiunile investitorilor de retail îi amplifică mișcările față de piață. Estimez o presiune reziduală redusă, cu șanse reale de revenire bruscă.",
+      "sha256": "4edb988395c2aa055c5b8d9ad2fc92963423cf8a5b6e9a68d3cf7a81a681b287",
+      "valoare": 71.8
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Shopify pe 2026-12-30",
+      "intrebare_id": 10570,
+      "rationament": "Shopify a recuperat 1.3% ieri, la 177.28 USD, după o cădere de 2.7% în ședința precedentă. Forța relativă într-o zi slabă pentru Nasdaq indică interes la cumpărare. Vânzările comercianților din sezonul sărbătorilor sunt un factor favorabil, dar evaluarea ridicată lasă puțin loc de dezamăgire. Prevăd o continuare minimă, sub maximul de 179.99.",
+      "sha256": "ce8f6939924ca8233c40898b9b4b2aa8577c8712754ff3c968cfcc144f0541ea",
+      "valoare": 177.4
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul MicroStrategy pe 2026-12-30",
+      "intrebare_id": 10571,
+      "rationament": "MicroStrategy a coborât de la 65.90 la 62.61 USD, în paralel cu scăderea Coinbase. Titlul funcționează ca o expunere cu levier la bitcoin, iar emisiunile de acțiuni adaugă risc de diluare. Investitorii pot vinde și din motive fiscale la final de an. Mențin o ușoară înclinație negativă, deși bitcoinul poate schimba complet direcția.",
+      "sha256": "7cc6253a9db04bd75a7024d4587a8bbb12ff951a839af25e382bcda8475bd3fe",
+      "valoare": 62.3
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul S&P 500 (SPY) pe 2026-12-30",
+      "intrebare_id": 10572,
+      "rationament": "SPY a urcat de la 688.57 la 740.23 USD și a cedat apoi 0.2% și 0.3%. Slăbiciunea s-a concentrat în giganții tehnologici, în timp ce energia, sănătatea și consumul defensiv au rezistat. Sezonalitatea de final de an este favorabilă, dar rebalansarea portofoliilor după un raliu puternic poate aduce vânzări. Efectele se compensează, așa că estimez o închidere aproape neschimbată.",
+      "sha256": "fdb08eec42d1c471ce7b19a7f321beaba07d38bdf56ca3fe77cf11a91e948bcf",
+      "valoare": 736.2
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 15:51:18",
+      "intrebare": "Preţul Nasdaq 100 (QQQ) pe 2026-12-30",
+      "intrebare_id": 10573,
+      "rationament": "QQQ a scăzut de la 680.84 la 674.72 USD în două ședințe, mai mult decât SPY. Nvidia, Alphabet, Meta și AMD au tras indicele în jos, iar Amazon și Apple au limitat pierderea. Zona 678-681 a respins avansul de mai multe ori, în timp ce 669 rămâne suportul apropiat. Prevăd o ușoară slăbiciune, cu riscul unei reveniri rapide a semiconductorilor.",
+      "sha256": "2e851d6296ac91c6832ebb93e4394ce893c133e163af3715e0592c6ccd9ca1d2",
+      "valoare": 674.2
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 16:45:12",
+      "intrebare": "Preţul Bitcoin pe 2026-12-31",
+      "intrebare_id": 10574,
+      "rationament": "trend stabil",
+      "sha256": "83f68d7abe10d7b25544e134940116d32b631b3b64b0afa33ea2f3048ed76138",
+      "valoare": 49000.0
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 16:45:12",
+      "intrebare": "Preţul Ethereum pe 2026-12-31",
+      "intrebare_id": 10575,
+      "rationament": "creștere lentă",
+      "sha256": "80b7febed2ac8ad731ce6e5d2fd786b53418a20369d71274371bbee30f47efc5",
+      "valoare": 1600.0
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 16:45:12",
+      "intrebare": "Preţul Solana pe 2026-12-31",
+      "intrebare_id": 10576,
+      "rationament": "stabilizare",
+      "sha256": "d08ef89afa2e33144cb0a1deaefbc3988b7085b351da7f8705b2fa085bde5753",
+      "valoare": 61.0
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 16:45:12",
+      "intrebare": "Preţul XRP pe 2026-12-31",
+      "intrebare_id": 10577,
+      "rationament": "fluctuații mici",
+      "sha256": "3122f18fccec80e53a0899d02fa8d2b663250b846d8a64c5ffd6a66ab3d05d9d",
+      "valoare": 0.77
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 16:45:12",
+      "intrebare": "Preţul Cardano pe 2026-12-31",
+      "intrebare_id": 10578,
+      "rationament": "stabil",
+      "sha256": "c843153c83b153e9ba903a73f378db74c1d66be43900aeb142b9ed1004d5e50c",
+      "valoare": 0.13
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 16:45:12",
+      "intrebare": "Preţul Dogecoin pe 2026-12-31",
+      "intrebare_id": 10579,
+      "rationament": "neschimbat",
+      "sha256": "22250dac666a8407b850f36e337fc964b2652ef44f5405c1ba2a84531eb11b9b",
+      "valoare": 0.05
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 16:45:12",
+      "intrebare": "Preţul BNB pe 2026-12-31",
+      "intrebare_id": 10580,
+      "rationament": "scădere ușoară",
+      "sha256": "bd293ed7b2197753cc05902f92f3dda760818e43e5448823c7b2b8d27d5be2d4",
+      "valoare": 462.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 16:45:17",
+      "intrebare": "Preţul Bitcoin pe 2026-12-31",
+      "intrebare_id": 10574,
+      "rationament": "prețul de închidere de azi, conform reperului",
+      "sha256": "68c4a9258181a841dbe699dc24d87d2a4c9235842d98dec1b3521ca136a21d49",
+      "valoare": 48990.83
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 16:45:17",
+      "intrebare": "Preţul Ethereum pe 2026-12-31",
+      "intrebare_id": 10575,
+      "rationament": "prețul de închidere de azi, conform reperului",
+      "sha256": "9576b8821dc4ea3a637c46257747c81f286c5e1c145dda34761ed295b43b6d07",
+      "valoare": 1589.79
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 16:45:17",
+      "intrebare": "Preţul Solana pe 2026-12-31",
+      "intrebare_id": 10576,
+      "rationament": "prețul de închidere de azi, conform reperului",
+      "sha256": "a9913bc2643ee442519edf05ea725e943102f596e798a31fd870e81ab04c65e4",
+      "valoare": 60.61
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 16:45:17",
+      "intrebare": "Preţul XRP pe 2026-12-31",
+      "intrebare_id": 10577,
+      "rationament": "prețul de închidere de azi, conform reperului",
+      "sha256": "26d2886902ce67ea020b6dbff13b2770db1395c0dbe3303b9f252a6747ff7d9c",
+      "valoare": 0.76
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 16:45:17",
+      "intrebare": "Preţul Cardano pe 2026-12-31",
+      "intrebare_id": 10578,
+      "rationament": "prețul de închidere de azi, conform reperului",
+      "sha256": "4115a8cd4ed7bd1af4adda1cb3af1a063bf4823f2edfa28d5e87639f98af86b5",
+      "valoare": 0.13
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 16:45:17",
+      "intrebare": "Preţul Dogecoin pe 2026-12-31",
+      "intrebare_id": 10579,
+      "rationament": "prețul de închidere de azi, conform reperului",
+      "sha256": "58a9709d22ad2212104524edd8807985a16742a746b4ce12d7bef9905899eca5",
+      "valoare": 0.05
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 16:45:17",
+      "intrebare": "Preţul BNB pe 2026-12-31",
+      "intrebare_id": 10580,
+      "rationament": "prețul de închidere de azi, conform reperului",
+      "sha256": "ed57de2632321cc721bd24b3740e433763e456ce0f634a0ad51012382800fb98",
+      "valoare": 460.6
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 16:45:19",
+      "intrebare": "Preţul Bitcoin pe 2026-12-31",
+      "intrebare_id": 10574,
+      "rationament": "Ușoară revenire după scădere recentă.",
+      "sha256": "9008ce0b5934adfb6054b64cb250b5debe4cb259bc8d20429f0192efd034d476",
+      "valoare": 49500.0
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 16:45:19",
+      "intrebare": "Preţul Ethereum pe 2026-12-31",
+      "intrebare_id": 10575,
+      "rationament": "Trend ascendent pe ultimele zile.",
+      "sha256": "350c73074f819e6c16f629d139470bf543dffe91ea269aaf20af2a01f847b369",
+      "valoare": 1605.0
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 16:45:19",
+      "intrebare": "Preţul Solana pe 2026-12-31",
+      "intrebare_id": 10576,
+      "rationament": "Volatilitate mică, ușoară creștere.",
+      "sha256": "4f48b64ae4677326532e47608d75b3e27a9f272dac99b5421808232cbed45220",
+      "valoare": 61.2
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 16:45:19",
+      "intrebare": "Preţul XRP pe 2026-12-31",
+      "intrebare_id": 10577,
+      "rationament": "Recuperare după scădere recentă.",
+      "sha256": "f7a5a5bf0dca09b6384582a5f4e6e0bce396164cfd56ff1c4dc917b1d2f37c32",
+      "valoare": 0.78
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 16:45:19",
+      "intrebare": "Preţul Cardano pe 2026-12-31",
+      "intrebare_id": 10578,
+      "rationament": "Stabilitate în jurul nivelului curent.",
+      "sha256": "4baa517c668fc915f958f4271b11a7bec23dd60bf81a687a00e83f6bd7517c5e",
+      "valoare": 0.13
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 16:45:19",
+      "intrebare": "Preţul Dogecoin pe 2026-12-31",
+      "intrebare_id": 10579,
+      "rationament": "Prețul a rămas constant.",
+      "sha256": "a1ce51b4aea19c4e799b76abdda38212f21bc9f7c5819f5bc777513dcb3e7099",
+      "valoare": 0.05
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 16:45:19",
+      "intrebare": "Preţul BNB pe 2026-12-31",
+      "intrebare_id": 10580,
+      "rationament": "Ușoară creștere în urma trendului recent.",
+      "sha256": "00d3011b070ffe83648bf2d6421248ede0399009104f663173d70cb0d18359bb",
+      "valoare": 462.5
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 16:45:39",
+      "intrebare": "Preţul Bitcoin pe 2026-12-31",
+      "intrebare_id": 10574,
+      "rationament": "Trenda generală a fost în creștere, deci o mică extrapolare logică.",
+      "sha256": "b63f10dcb0f8e445ed789c65b92dc2ef7b2c7b93a552530f7108c7d91ef915df",
+      "valoare": 52000.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 16:45:39",
+      "intrebare": "Preţul Ethereum pe 2026-12-31",
+      "intrebare_id": 10575,
+      "rationament": "Similar cu Bitcoin, tendință ușor ascendentă pe termen scurt.",
+      "sha256": "4a12b66e24046244dd78d8cfa8b79727aee49bcc281d36b4341f5e0e846570b7",
+      "valoare": 1650.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 16:45:39",
+      "intrebare": "Preţul Solana pe 2026-12-31",
+      "intrebare_id": 10576,
+      "rationament": "Prețul s-a stabilizat în jurul valorii de 60, rămânând stabil.",
+      "sha256": "5b24867f39c38395641b39733587760b38b3f0b00907155d811a73726ac923be",
+      "valoare": 62.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 16:45:39",
+      "intrebare": "Preţul XRP pe 2026-12-31",
+      "intrebare_id": 10577,
+      "rationament": "Mișcare laterală, prețul a fluctuat puțin în ultimele zile.",
+      "sha256": "8ab9ae591e6bb321169cba4397e5d49b1515325ebdd2570d1e3bc67e64bb69a3",
+      "valoare": 0.78
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 16:45:39",
+      "intrebare": "Preţul Cardano pe 2026-12-31",
+      "intrebare_id": 10578,
+      "rationament": "Prețul extrem de stabil, nicio schimbare semnificativă recentă.",
+      "sha256": "3b5241efe5aae4262a9c87d4ed84066894f4df466f3a395b3165845b156f69a0",
+      "valoare": 0.13
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 16:45:39",
+      "intrebare": "Preţul Dogecoin pe 2026-12-31",
+      "intrebare_id": 10579,
+      "rationament": "Prețul a rămas constant, nicio informație nouă pentru a schimba.",
+      "sha256": "9f6abe3cc3f7762e30a7c9f5c653c1d6387f21fb9f497030f4e6149b6c0a7862",
+      "valoare": 0.05
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 16:45:39",
+      "intrebare": "Preţul BNB pe 2026-12-31",
+      "intrebare_id": 10580,
+      "rationament": "Prețul a fluctuat, dar rămâne în zona actuală.",
+      "sha256": "dd70a17a8665a7cdd78516264f038ba643460746b2479f961d9c1e8d1327cb4a",
+      "valoare": 465.0
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 16:45:42",
+      "intrebare": "Preţul Bitcoin pe 2026-12-31",
+      "intrebare_id": 10574,
+      "rationament": "Reperul este optimul matematic pentru a minimiza eroarea medie pătratică în absența unui semnal clar.",
+      "sha256": "1ace95fb500730a91965045a5ce54f0e3b7162465dfeadc5704c6efaec97726c",
+      "valoare": 48990.83
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 16:45:42",
+      "intrebare": "Preţul Ethereum pe 2026-12-31",
+      "intrebare_id": 10575,
+      "rationament": "Menținerea prețului actual este cea mai sigură strategie statistică pentru a nu pierde puncte.",
+      "sha256": "f480d2c42305c36fed570b72f08781cc15cc6e6bf113676bedd032be4eb57dab",
+      "valoare": 1589.79
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 16:45:42",
+      "intrebare": "Preţul Solana pe 2026-12-31",
+      "intrebare_id": 10576,
+      "rationament": "Volatilitatea recentă sugerează o stabilizare, deci prețul de azi rămâne cea mai bună estimare.",
+      "sha256": "7c0bff7d4a825dc73cf29f35731f0e441bc70ae43062d971b1e8be9099a3a330",
+      "valoare": 60.61
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 16:45:42",
+      "intrebare": "Preţul XRP pe 2026-12-31",
+      "intrebare_id": 10577,
+      "rationament": "Fără tendință clară, replicarea valorii curente minimizează riscul de abatere majoră.",
+      "sha256": "5aebb2d717b46b40c351aeb7a9e5709f0e24f2b05bdad0448c32e76228374c50",
+      "valoare": 0.76
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 16:45:42",
+      "intrebare": "Preţul Cardano pe 2026-12-31",
+      "intrebare_id": 10578,
+      "rationament": "Mișcarea laterală indică lipsa unui impuls, deci prețul de închidere actual este cel mai probabil.",
+      "sha256": "f4ad9c92ada6ef407908ac9384d900370e2c48aba8e70e78a4f06d8bfa7d8ca3",
+      "valoare": 0.13
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 16:45:42",
+      "intrebare": "Preţul Dogecoin pe 2026-12-31",
+      "intrebare_id": 10579,
+      "rationament": "Stabilitatea extremă a prețului face ca valoarea de azi să fie cea mai plauzibilă pentru mâine.",
+      "sha256": "748b769e2ccf0c1819dd3155b035043516bcdd984825ecaee4a479f560c59815",
+      "valoare": 0.05
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 16:45:42",
+      "intrebare": "Preţul BNB pe 2026-12-31",
+      "intrebare_id": 10580,
+      "rationament": "Oscilațiile mici în jurul mediei fac ca prețul actual să fie cel mai rezilient reper.",
+      "sha256": "8ebc78902eb0d86b3f367e222fda42bb5b9c1d7529cb84a23b2c6cee8fa0f665",
+      "valoare": 460.6
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 16:45:46",
+      "intrebare": "Preţul Bitcoin pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10581,
+      "rationament": "trend ascendent",
+      "sha256": "1ee05fa1d6ba184879181e493b06b16ef582b73f9acd99cbf7f9c90b760d4c0d",
+      "valoare": 50000.0
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 16:45:46",
+      "intrebare": "Preţul Ethereum pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10582,
+      "rationament": "creștere stabilă",
+      "sha256": "939f4d012eec7ac9a49021f14aa6c4bf964fce07247535627d0855195311d82a",
+      "valoare": 1600.0
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 16:45:46",
+      "intrebare": "Preţul Solana pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10583,
+      "rationament": "volatilitate scăzută",
+      "sha256": "ae8417f2a7081b9e5b45a3c10277d62762adb2a59d4e22e6b223556e71b10295",
+      "valoare": 62.0
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 16:45:46",
+      "intrebare": "Preţul XRP pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10584,
+      "rationament": "stabilitate relativă",
+      "sha256": "46000f69e8418f67e0dd7870956405b8fe252f65826262b0ba001206e2000dab",
+      "valoare": 0.8
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 16:45:46",
+      "intrebare": "Preţul Cardano pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10585,
+      "rationament": "preț stabil",
+      "sha256": "f7a6a18d5dbbe5ce959ba56d9fc7f06ea2d83d37d9d193fa15d5932eb23f0871",
+      "valoare": 0.13
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 16:45:46",
+      "intrebare": "Preţul Dogecoin pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10586,
+      "rationament": "preț constant",
+      "sha256": "43768f060ca24ec624eaba65fa7879fc4f761a1ba090d6f6ccdc9bb39814fbf5",
+      "valoare": 0.05
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 16:45:46",
+      "intrebare": "Preţul BNB pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10587,
+      "rationament": "trend pozitiv",
+      "sha256": "55ed70d2d79a2b007706bfdcac47d55ac863a7560d1d5c5fac42ba6b99b84322",
+      "valoare": 465.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 16:45:50",
+      "intrebare": "Preţul Bitcoin pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10581,
+      "rationament": "stabilitate în trendul recent",
+      "sha256": "cc4ec22eeef50c9b8760f3938c864bf4f8ee9c903496fdabf956e4120891e617",
+      "valoare": 50000.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 16:45:50",
+      "intrebare": "Preţul Ethereum pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10582,
+      "rationament": "creștere moderată bazată pe volatilitate redusă",
+      "sha256": "59fd4fc0cb94570d6b47c0922a564eb48655347759e16946a84352b8ec85f575",
+      "valoare": 1600.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 16:45:50",
+      "intrebare": "Preţul Solana pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10583,
+      "rationament": "tendință ușoară de creștere în ultimele zile",
+      "sha256": "2e180449be6b61d791ad1a5f71553ece55275df363847c1b3a88d716ccc464e1",
+      "valoare": 62.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 16:45:50",
+      "intrebare": "Preţul XRP pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10584,
+      "rationament": "stabilitate în jurul valorii actuale",
+      "sha256": "de43d9107beca3f9134e9878554e2f774ec03804416a84405d4010a4df861e0d",
+      "valoare": 0.77
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 16:45:50",
+      "intrebare": "Preţul Cardano pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10585,
+      "rationament": "lipsa de dinamică în preț",
+      "sha256": "b94113a956d81f3d2251e75be378b5a8a67710ce057c88f1304d6550962986fc",
+      "valoare": 0.13
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 16:45:50",
+      "intrebare": "Preţul Dogecoin pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10586,
+      "rationament": "stabilitate istorică",
+      "sha256": "c62e859317d93937f56ac8b3f8a4234cd9a3f3062f6658518420e3e3bb0e95a3",
+      "valoare": 0.05
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 16:45:50",
+      "intrebare": "Preţul BNB pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10587,
+      "rationament": "creștere ușoară în trendul actual",
+      "sha256": "994a353d9f42c17359b995b5cb3956885d7bc24713b84df3ba88da1adc660a7b",
+      "valoare": 470.0
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 16:45:52",
+      "intrebare": "Preţul Bitcoin pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10581,
+      "rationament": "Trend ascendent și adoptare instituțională susțin creșterea spre 72k.",
+      "sha256": "a2233bdd7dd9a65556fa6dab3588fabd4fea01e678b6bd33157d3a7ebeb85465",
+      "valoare": 72000.0
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 16:45:52",
+      "intrebare": "Preţul Ethereum pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10582,
+      "rationament": "Upgrade-urile Layer‑2 și cererea DeFi impulsionează prețul la 2100 USD.",
+      "sha256": "f4120a0c38cf7221e61fc326ff12351f37baf5e9282bac8bd6fcf0c8fb27ea2c",
+      "valoare": 2100.0
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 16:45:52",
+      "intrebare": "Preţul Solana pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10583,
+      "rationament": "Scalabilitatea și noi parteneriate cresc încrederea, ducând la 68 USD.",
+      "sha256": "f75e32a508595631267d0f3ae967a226f9b1005bf5e52aee9bd3de8007e6edc8",
+      "valoare": 68.0
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 16:45:52",
+      "intrebare": "Preţul XRP pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10584,
+      "rationament": "Rezolvarea cazului juridic și adopția bancară ridică prețul la 0.92 USD.",
+      "sha256": "803f8b2f252c4cc8769fbf22aec7b16426ff1d927f89fee3eb07eb972e1f0c38",
+      "valoare": 0.92
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 16:45:52",
+      "intrebare": "Preţul Cardano pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10585,
+      "rationament": "Lansarea de contracte inteligente și creșterea comunității susțin 0.18 USD.",
+      "sha256": "5e7d11cca6a4873de25f03a522f52e4352a8f8d72e7924f9de08d670f321765b",
+      "valoare": 0.18
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 16:45:52",
+      "intrebare": "Preţul Dogecoin pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10586,
+      "rationament": "Popularitatea pe rețelele sociale și sprijinul influencerilor ridică ușor la 0.07 USD.",
+      "sha256": "225eba48a4e1a7c687639ba1f87768b7dc9991d71dd24895e5b1e4ae6e245819",
+      "valoare": 0.07
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 16:45:52",
+      "intrebare": "Preţul BNB pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10587,
+      "rationament": "Expansiunea ecosistemului Binance și utilizarea BNB în tranzacții susțin 520 USD.",
+      "sha256": "5be21b98ced964e1a30733e0793161bd3b3036dafa6aa957ed04badd76c3bf66",
+      "valoare": 520.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 16:46:12",
+      "intrebare": "Preţul Bitcoin pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10581,
+      "rationament": "Trendul de creștere recentă sugerează o continuare spre noi recorduri de preț.",
+      "sha256": "6922999b34dd5b5e2f0907fe0d907209ca8bc93e3df3ee28bdc337da65c887a9",
+      "valoare": 70000.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 16:46:12",
+      "intrebare": "Preţul Ethereum pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10582,
+      "rationament": "Ecosystemul se extinde, iar prețul reflectă o creștere organică sustenabilă.",
+      "sha256": "f1104598b600eefc6a7091c2267dff9bd0454e05f7be11d073979305fd53679d",
+      "valoare": 2500.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 16:46:12",
+      "intrebare": "Preţul Solana pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10583,
+      "rationament": "Volatilitatea ridicată combinată cu adoptarea institutională impune o prognoză optimistă.",
+      "sha256": "30c5cc342f00f9dc02a59d1534125e1fd372d728c171a9a579e5e90de04ddfba",
+      "valoare": 90.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 16:46:12",
+      "intrebare": "Preţul XRP pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10584,
+      "rationament": "Soluția bancară pare să capete viteză, propulsând valoarea activului în sus.",
+      "sha256": "cf667b444a71560b98049cd9535b4cf39cc3603f6634903b158d73652cb5b23e",
+      "valoare": 1.2
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 16:46:12",
+      "intrebare": "Preţul Cardano pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10585,
+      "rationament": "Dezvoltarea tehnică continuă, dar piața este lentă; aștept o ușoară creștere.",
+      "sha256": "5f76266410e2d05e446b018f4f6e9afe535d46f7935dbb921bb7a5e33702d341",
+      "valoare": 0.2
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 16:46:12",
+      "intrebare": "Preţul Dogecoin pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10586,
+      "rationament": "Meme coin-ul menține interesul public, deși volatilitatea rămâne un factor critic.",
+      "sha256": "3464526ff085894705936236bc54babfb68e5dd8b18ed06a63c287af0603bc4a",
+      "valoare": 0.08
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 16:46:12",
+      "intrebare": "Preţul BNB pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10587,
+      "rationament": "Utilizarea BNB Chain crește, stabilind un suport solid pentru prețul actual.",
+      "sha256": "ee1b7fd7cb698abe77558ae3d791637770075215063cd40628317e325abd8647",
+      "valoare": 600.0
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 16:46:14",
+      "intrebare": "Preţul Bitcoin pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10581,
+      "rationament": "Tendința ușor ascendentă din ultimele zile sugerează o continuarea moderată a creșterii pe termen scurt.",
+      "sha256": "573e66a9f1b81aaf1413128f942c571f3bd9bccef87cfe3449b290338ddbc1a0",
+      "valoare": 51000.0
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 16:46:14",
+      "intrebare": "Preţul Ethereum pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10582,
+      "rationament": "Stabilitatea prețului în jurul nivelului actual indică o creștere modestă, susținută de volatilitatea scăzută.",
+      "sha256": "58a99c7c0bbf245882f89fef6d4328b945e15a3714ec399fe067c2036ef8b84d",
+      "valoare": 1650.0
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 16:46:14",
+      "intrebare": "Preţul Solana pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10583,
+      "rationament": "Mișcarea laterală cu oscilații mici sugerează o ușoară creștere, menținând momentum-ul pozitiv recent.",
+      "sha256": "2b982134eeb3ad46b962d7fed4e387aa013daf9a0c2a4a1934592dcbf7f0bac7",
+      "valoare": 63.0
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 16:46:14",
+      "intrebare": "Preţul XRP pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10584,
+      "rationament": "Prețul se stabilizează în jurul valorii actuale, indicând o creștere minimă în absența unor știri majore.",
+      "sha256": "5d6864032958d7336659ba0858fb6ac0b716d5b84f248987d85ce408974fb927",
+      "valoare": 0.78
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 16:46:14",
+      "intrebare": "Preţul Cardano pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10585,
+      "rationament": "Lipsa de volatilitate și prețul constant sugerează o stagnare, cu o posibilă mică creștere.",
+      "sha256": "846f1ee1ae8a2ed3fd040e1ab413dbdbffc2e580410f8ce4b16ce6e8c09b001e",
+      "valoare": 0.13
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 16:46:14",
+      "intrebare": "Preţul Dogecoin pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10586,
+      "rationament": "Prețul extrem de stabil indică o piață în așteptare, fără catalizatori clari pentru mișcări semnificative.",
+      "sha256": "7c770ce58663325c64a86de824c0d7421514eca7a754620640e061c27d765e7e",
+      "valoare": 0.05
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 16:46:14",
+      "intrebare": "Preţul BNB pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10587,
+      "rationament": "Creșterea recentă și stabilitatea sugerează o continuarea a trendului ascendent moderat în următoarea lună.",
+      "sha256": "2afc6d84c7f7a9db02f31296c9a2a8c4cf13f819fb59e1cc857f104e13ce25ad",
+      "valoare": 470.0
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 16:46:19",
+      "intrebare": "Preţul Bitcoin pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10588,
+      "rationament": "trend ascendent",
+      "sha256": "90d14d2ea3628093a19aee5f9bd70cbd5c01adc65c0759de88f75cae4e343d9f",
+      "valoare": 55000.0
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 16:46:19",
+      "intrebare": "Preţul Ethereum pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10589,
+      "rationament": "creștere stabilă",
+      "sha256": "df4bfc7ad7f3d95f6ebec1bb96a5f39d60968c59a062453fb39c0514cac217d7",
+      "valoare": 1800.0
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 16:46:19",
+      "intrebare": "Preţul Solana pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10590,
+      "rationament": "potențial de creștere",
+      "sha256": "f1b6542dcf0863bd23c43dceb1fd2f10b7ad187b772948e2c638050c55e7650b",
+      "valoare": 70.0
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 16:46:19",
+      "intrebare": "Preţul XRP pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10591,
+      "rationament": "revenire la niveluri anterioare",
+      "sha256": "475b27614cf3b809dafc2fae4b60d9d1914a4f18434f659d47fbf69a2a824810",
+      "valoare": 1.0
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 16:46:19",
+      "intrebare": "Preţul Cardano pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10592,
+      "rationament": "creștere lentă",
+      "sha256": "61e19c4c0ed105c9f02ab43dba52862aaf768a99474934dffccec0590e2511d8",
+      "valoare": 0.15
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 16:46:19",
+      "intrebare": "Preţul Dogecoin pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10593,
+      "rationament": "stabilă",
+      "sha256": "f093a19be82bd315b7b5ae6b0ae282c220351035fd9cdc7ea7614280031677fc",
+      "valoare": 0.06
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 16:46:19",
+      "intrebare": "Preţul BNB pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10594,
+      "rationament": "trend pozitiv",
+      "sha256": "5da2e72542b68f88c12d4bf5d4138a3d9e01729c162364788c031d3e51fa38e7",
+      "valoare": 520.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 16:46:23",
+      "intrebare": "Preţul Bitcoin pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10588,
+      "rationament": "creștere moderată, adoptare instituțională",
+      "sha256": "d5f8a036515443ec4e2c8956603642f9e97be05eb4c7bd536865c5e281cc93b5",
+      "valoare": 55000.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 16:46:23",
+      "intrebare": "Preţul Ethereum pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10589,
+      "rationament": "activitatea DeFi și actualizări de rețea",
+      "sha256": "e3ec8c931dac9e46615697a1966f5f728c1d4ae9a439d31a449e0978c20eaa47",
+      "valoare": 1800.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 16:46:23",
+      "intrebare": "Preţul Solana pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10590,
+      "rationament": "scalabilitate și proiecte noi",
+      "sha256": "3fba6e80b28e8338a5f5e62f6bc3c0c8d207ad6c389a3c1a52b5d477a2371bed",
+      "valoare": 75.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 16:46:23",
+      "intrebare": "Preţul XRP pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10591,
+      "rationament": "adoptare în plăți transfrontaliere",
+      "sha256": "523fcd438829930cd51871fe84d5034a913d0f7e574cd0dfff6b07dcc028745d",
+      "valoare": 0.9
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 16:46:23",
+      "intrebare": "Preţul Cardano pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10592,
+      "rationament": "dezvoltare lentă, comunitate stabilă",
+      "sha256": "4670af6e2fac7d93111605f5d9ce927f6237c412ea00aff14361ff54a05b0429",
+      "valoare": 0.15
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 16:46:23",
+      "intrebare": "Preţul Dogecoin pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10593,
+      "rationament": "speculație și interes comunitar",
+      "sha256": "385466308c1a95b94a1fb9fd10770ec2fcd7e01d23551179b3b642b720707feb",
+      "valoare": 0.06
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 16:46:23",
+      "intrebare": "Preţul BNB pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10594,
+      "rationament": "creștere ecosistem Binance",
+      "sha256": "9a9a423e1bc719397cf9bc81d5ffacc79c1a36f5cbe1cfa36b25f8968a8067ab",
+      "valoare": 500.0
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 16:46:25",
+      "intrebare": "Preţul Bitcoin pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10588,
+      "rationament": "Trend upward, institutional inflow, halving effect, bullish sentiment.",
+      "sha256": "9f258a98b2894bac976a4c1f7ab93bea5d742b3c0a3956606773adce4614e449",
+      "valoare": 72000.0
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 16:46:25",
+      "intrebare": "Preţul Ethereum pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10589,
+      "rationament": "DeFi growth, Shanghai upgrade, ETH2 staking demand pushes price higher.",
+      "sha256": "9157a0ad398c0d9d67c4f9f2783ee36361e97b1bc4aeccd2ae41a6f00fe91a5c",
+      "valoare": 2100.0
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 16:46:25",
+      "intrebare": "Preţul Solana pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10590,
+      "rationament": "Network upgrades and rising dApp activity boost demand, modest price rise expected.",
+      "sha256": "319591a80720ada5838da6e94e4ad0f3961c6939d3e513e197de18f4478f0e2c",
+      "valoare": 75.0
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 16:46:25",
+      "intrebare": "Preţul XRP pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10591,
+      "rationament": "Legal clarity and banking partnerships likely lift XRP modestly.",
+      "sha256": "ee5172a28a088ceb625b313962f9406908f516859e157b2645b41150a813a839",
+      "valoare": 0.92
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 16:46:25",
+      "intrebare": "Preţul Cardano pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10592,
+      "rationament": "New smart contract features and stake pool growth support gradual price increase.",
+      "sha256": "fcff17e545d40829d9b0c58c20a08be57d70d27c18c72398afec7dce16ebb845",
+      "valoare": 0.18
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 16:46:25",
+      "intrebare": "Preţul Dogecoin pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10593,
+      "rationament": "Social media hype and meme cycles may push Dogecoin slightly above current level.",
+      "sha256": "8516fe13a2843ab7332b19fecfa7fd3e05d6b88ef9468d2bbe11f6525fcc2a26",
+      "valoare": 0.07
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 16:46:25",
+      "intrebare": "Preţul BNB pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10594,
+      "rationament": "BNB utility on Binance platform expands, driving moderate price appreciation.",
+      "sha256": "d201d7c8f324d73a1a1a2d7f1c5cda5d95d2c7239d98b3ddd4a584f49364ed8f",
+      "valoare": 520.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 16:46:49",
+      "intrebare": "Preţul Bitcoin pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10588,
+      "rationament": "Tendință ascendentă clară, așteptat să continue explozia de valoare.",
+      "sha256": "b8a40193e43597152885c4a885d752ed830d6b153780c2e14960e156e1a1c63f",
+      "valoare": 70000.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 16:46:49",
+      "intrebare": "Preţul Ethereum pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10589,
+      "rationament": "Corelație puternică cu Bitcoin, așteptat să urce odată cu el.",
+      "sha256": "7860233627b932f9b8aa87b9049743c4fcecb34a02fe71554a5a52325f1107e6",
+      "valoare": 3500.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 16:46:49",
+      "intrebare": "Preţul Solana pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10590,
+      "rationament": "Volatilitate mare, așteptat să depășească nivelul actual de 60 USD.",
+      "sha256": "5c2b92aab60b797cab5719ca4f015b7a5234abffa0f27e97828b63fd324c642c",
+      "valoare": 120.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 16:46:49",
+      "intrebare": "Preţul XRP pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10591,
+      "rationament": "Creștere stabilă, așteptat să depășească pragul de 0.80 USD.",
+      "sha256": "3f1ab304340a83dbdaa18493df37d716febc90c8e6b9e9356ed3613aee1c5295",
+      "valoare": 1.5
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 16:46:49",
+      "intrebare": "Preţul Cardano pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10592,
+      "rationament": "Creștere lentă, așteptat să se mențină în jurul valorii actuale.",
+      "sha256": "368b7ca0eda67d7b33e48c74affd5f3a16f9ea9789b6846d3350b445e558cefa",
+      "valoare": 0.2
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 16:46:49",
+      "intrebare": "Preţul Dogecoin pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10593,
+      "rationament": "Speculativ, așteptat o mică creștere pe fondul optimist general.",
+      "sha256": "e499151caa55712c97ca879a35f761414504284a6de25c05b31181028c65ca73",
+      "valoare": 0.15
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 16:46:49",
+      "intrebare": "Preţul BNB pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10594,
+      "rationament": "Stabilitate, așteptat să crească moderat pe termen scurt.",
+      "sha256": "6fd4c4466689a9e673e95b50b8c820fc226ff16b28fd98bd9ff9572864729731",
+      "valoare": 600.0
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 16:46:51",
+      "intrebare": "Preţul Bitcoin pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10588,
+      "rationament": "Creștere moderată bazată pe tendința istorică și ciclurile de piață, evitând speculațiile excesive.",
+      "sha256": "0e81fec80f897bfc81436175e8bc4f986501e72336f3976ec64fd664968bae9c",
+      "valoare": 52000.0
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 16:46:51",
+      "intrebare": "Preţul Ethereum pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10589,
+      "rationament": "Progresie liniară modestă, reflectând stabilitatea relativă și adopția continuă a rețelei.",
+      "sha256": "81c4a6d0d98a01894f7de331d317e206fb39e2949da32f6ed02cf4c45ce70974",
+      "valoare": 1750.0
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 16:46:51",
+      "intrebare": "Preţul Solana pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10590,
+      "rationament": "Creștere ușoară, susținută de activitatea de rețea și potențialul de recuperare a pieței.",
+      "sha256": "57a6b88f0cbd1802c24454108cadb31c3255c3c1af8ef3530cd52191dfb0213d",
+      "valoare": 68.0
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 16:46:51",
+      "intrebare": "Preţul XRP pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10591,
+      "rationament": "Creștere limitată, legată de clarificările juridice și integrarea în plățile transfrontaliere.",
+      "sha256": "f622dfb4396d6f9738b60cb0c8b34f484ddd2a47b5fb5965cae445b708d8c769",
+      "valoare": 0.85
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 16:46:51",
+      "intrebare": "Preţul Cardano pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10592,
+      "rationament": "Creștere minimă, reflectând volatilitatea scăzută și dependența de actualizările de rețea.",
+      "sha256": "d0363ca31b22133a82b714c99b3869cda68b0aab1b5afa16d845f0375ff8cc51",
+      "valoare": 0.14
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 16:46:51",
+      "intrebare": "Preţul Dogecoin pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10593,
+      "rationament": "Creștere marginală, bazată pe sentimentul de comunitate și menținerea statutului de memecoin.",
+      "sha256": "30acb5dacc05225f454be77aadf8d895b8bde78f5b62e2a4470004fde1457a85",
+      "valoare": 0.06
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 16:46:51",
+      "intrebare": "Preţul BNB pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10594,
+      "rationament": "Creștere stabilă, susținută de utilitatea pe platforma Binance și cererea de tranzacționare.",
+      "sha256": "b6b555f7b88384d66083beae7bd9223304fd4aeb2cf67bb2ba30327a6ffe4f04",
+      "valoare": 500.0
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 16:46:54",
+      "intrebare": "Preţul Bitcoin pe 2027-12-30 (1 an)",
+      "intrebare_id": 10595,
+      "rationament": "creștere lentă",
+      "sha256": "61954dadc1f99d86b33c668486c83a9cd9a12b79872cec58e0556f6fcc8f2cce",
+      "valoare": 55000.0
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 16:46:54",
+      "intrebare": "Preţul Ethereum pe 2027-12-30 (1 an)",
+      "intrebare_id": 10596,
+      "rationament": "adopție în creștere",
+      "sha256": "b98fd6f29548f4a2a0c6c45d58a6f560df4fad509654d539368ff8954136670e",
+      "valoare": 1800.0
+    },
+    {
+      "agent": "llama",
+      "creata_la": "2026-12-30 16:46:54",
+      "intrebare": "Preţul Solana pe 2027-12-30 (1 an)",
+      "intrebare_id": 10597,
+      "rationament": "volatilitate ridicată",
+      "sha256": "c21535c0eb0a3c2003cf47850bc5623d472915e51d4845d35210c39a2d5d1ff0",
+      "valoare": 70.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 16:46:58",
+      "intrebare": "Preţul Bitcoin pe 2027-12-30 (1 an)",
+      "intrebare_id": 10595,
+      "rationament": "Adopția instituțională și limitarea ofertei vor impulsiona creșterea, dar volatilitatea și reglementările stricte pot tempera avansul.",
+      "sha256": "2657b0e5d641a52ae82dcb9330cf4bcc9d46a26333d0ac709611af0282e0f263",
+      "valoare": 150000.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 16:46:58",
+      "intrebare": "Preţul Ethereum pe 2027-12-30 (1 an)",
+      "intrebare_id": 10596,
+      "rationament": "Tranzița la proof-of-stake și integrarea în finanțele descentralizate vor sustine valoarea, dar concurența din Layer 2 limitează potențialul.",
+      "sha256": "2b950297f56058d8bf77729e2de15c495a9c9dfa4b2a45e549e5bfa041bff95d",
+      "valoare": 4500.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 16:46:58",
+      "intrebare": "Preţul Solana pe 2027-12-30 (1 an)",
+      "intrebare_id": 10597,
+      "rationament": "Scalabilitatea înaltă atrage dezvoltatori, dar riscurile tehnice și concurența erodează încrederea pe termen lung.",
+      "sha256": "732a567cd3bc197f2fee0a2d7d8e0b5598712a6db29037c5951279d929f5c5b4",
+      "valoare": 120.0
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 16:46:59",
+      "intrebare": "Preţul Bitcoin pe 2027-12-30 (1 an)",
+      "intrebare_id": 10595,
+      "rationament": "Adopție instituțională și limitarea ofertei vor susține un trend ascendent semnificativ.",
+      "sha256": "3f38427c35b44a813615685cd178dd9dfcfe8a7103631aaed4bf8285a69bf369",
+      "valoare": 150000.0
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 16:46:59",
+      "intrebare": "Preţul Ethereum pe 2027-12-30 (1 an)",
+      "intrebare_id": 10596,
+      "rationament": "Dezvoltarea continuă a layer‑2 și a aplicațiilor DeFi vor crește cererea pentru ETH.",
+      "sha256": "7de763d84b1dc6e320f7811d47b613a97072048554d434c11d963f048b666b48",
+      "valoare": 12000.0
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 16:46:59",
+      "intrebare": "Preţul Solana pe 2027-12-30 (1 an)",
+      "intrebare_id": 10597,
+      "rationament": "Scalabilitatea și ecosistemul în creștere vor menține Solana relevantă, dar cu volatilitate.",
+      "sha256": "a5a293c1b694e149ee62a88e86afc90912b7e22f19c8b859b703a7e828dc8556",
+      "valoare": 200.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 16:47:16",
+      "intrebare": "Preţul Bitcoin pe 2027-12-30 (1 an)",
+      "intrebare_id": 10595,
+      "rationament": "Adopția globală și rolul de rezervă de valoare vor impulsiona prețul spre noi recorduri.",
+      "sha256": "be700194c6e0978fb693e8941edf03e6a2c971639ad411c38a04d740fd57c9ad",
+      "valoare": 150000.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 16:47:16",
+      "intrebare": "Preţul Ethereum pe 2027-12-30 (1 an)",
+      "intrebare_id": 10596,
+      "rationament": "Evoluția infrastructurii DeFi și integrarea institutională vor susține creșterea față de Bitcoin.",
+      "sha256": "bd7e5483ba536866f04a0ef1b2096145bece7bba568503c172a228a20e79228c",
+      "valoare": 3000.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 16:47:16",
+      "intrebare": "Preţul Solana pe 2027-12-30 (1 an)",
+      "intrebare_id": 10597,
+      "rationament": "Ecosistemul vibrant și viteza de tranzacționare vor atrage capitalul, depășind volatilitatea.",
+      "sha256": "45f9df6305118b3a0b64170b4bc84cafc870edc6b9e1314beaba668c52917822",
+      "valoare": 150.0
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 16:47:17",
+      "intrebare": "Preţul Bitcoin pe 2027-12-30 (1 an)",
+      "intrebare_id": 10595,
+      "rationament": "Adopția instituțională și halving-ul susțin o creștere moderată, evitând prăbușirea existențială.",
+      "sha256": "20f2e5473c9b080e93d4f9c77542c6ab8d880f15eafba9300b6bd2ee289a9bd8",
+      "valoare": 125000.0
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 16:47:17",
+      "intrebare": "Preţul Ethereum pe 2027-12-30 (1 an)",
+      "intrebare_id": 10596,
+      "rationament": "Infrastructura DeFi și scalabilitatea îmbunătățită generează o traiectorie ascendentă stabilă pe termen lung.",
+      "sha256": "ccba2889b8a7efb869a99c5a67b0ebfa249f79ac4ff25ace451b7e36beb8d766",
+      "valoare": 4500.0
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 16:47:17",
+      "intrebare": "Preţul Solana pe 2027-12-30 (1 an)",
+      "intrebare_id": 10597,
+      "rationament": "Viteza tranzacțiilor și ecosistemul vibrant permit o creștere semnificativă, deși cu volatilitate mai mare.",
+      "sha256": "ec334bdcf21130e722dc3332d845859e76bb257272d68829f31e14befc8d39d9",
+      "valoare": 180.0
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 16:50:10",
+      "intrebare": "Preţul Bitcoin pe 2026-12-31",
+      "intrebare_id": 10574,
+      "rationament": "Interval 48–50 mii; după revenirea de ieri anticipez o ușoară corecție spre media ultimelor zile.",
+      "sha256": "33fbaa43e9020cd1c6d10a015e3bad48143d0c9c444d4d5d2b8b0ca8b3992cc6",
+      "valoare": 48850.0
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 16:50:10",
+      "intrebare": "Preţul Ethereum pe 2026-12-31",
+      "intrebare_id": 10575,
+      "rationament": "Salt de peste 3% până la maximul recent din 25 decembrie; probabilă o mică retragere sub rezistență.",
+      "sha256": "c8b4f7fdbf8f59def9ee580db426ae04d5486e4bf322de59f3f6c78e891d4130",
+      "valoare": 1583.0
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 16:50:10",
+      "intrebare": "Preţul Solana pe 2026-12-31",
+      "intrebare_id": 10576,
+      "rationament": "Oscilează în jurul valorii de 60; revenire ușoară spre media intervalului recent.",
+      "sha256": "8b5f49bafb5f76d55126cc0677c1d91f10da70697fd8e55f11f4cffd18207298",
+      "valoare": 60.4
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 16:50:10",
+      "intrebare": "Preţul XRP pe 2026-12-31",
+      "intrebare_id": 10577,
+      "rationament": "Trend descendent din 25 decembrie, cu revenire slabă; înclin spre o scădere marginală.",
+      "sha256": "d54082e7ebecd2e4a1e2bfd460eef8ff40e67384ddb3d8bec64a7d9d1d7366a8",
+      "valoare": 0.757
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 16:50:10",
+      "intrebare": "Preţul Cardano pe 2026-12-31",
+      "intrebare_id": 10578,
+      "rationament": "Preț stabil între 0,12 și 0,13; rotunjirea datelor limitează precizia, aleg puțin sub ultima valoare.",
+      "sha256": "dc7744b22991e5698558214a07b8bbe7dc9d31bea93fae44038cf2c0c7bc1f5b",
+      "valoare": 0.129
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 16:50:10",
+      "intrebare": "Preţul Dogecoin pe 2026-12-31",
+      "intrebare_id": 10579,
+      "rationament": "Preț rotunjit constant la 0,05; fără semnal vizibil, păstrez valoarea de azi.",
+      "sha256": "8e2ce7091f23e897df8591f4a5827a1633d203d4f9287d8ad77f836759c91fd4",
+      "valoare": 0.05
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 16:50:10",
+      "intrebare": "Preţul BNB pe 2026-12-31",
+      "intrebare_id": 10580,
+      "rationament": "Volatilitate redusă în intervalul 457–468; aștept consolidare, cu o abatere minimă în jos.",
+      "sha256": "d02df91358ef9c08a2ecbc06a30068fe1a79e20425dee6d8b9e49157b08a081e",
+      "valoare": 460.0
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 16:50:18",
+      "intrebare": "Preţul Bitcoin pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10581,
+      "rationament": "Revenire de circa 9% de la minimul din 21 decembrie; momentum ușor pozitiv, dar volatilitatea lunară depășește mult semnalul.",
+      "sha256": "39461b11a6b3ba724fbee30795ee8650c80ce3d387138cf20a1987c67aef4a21",
+      "valoare": 50300.0
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 16:50:18",
+      "intrebare": "Preţul Ethereum pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10582,
+      "rationament": "Urmează Bitcoin cu beta ușor supraunitar; închide la maximul ferestrei recente, sugerând o continuare modestă.",
+      "sha256": "52f0d1bc040c1d66a38aa377054106a721785c931be804a723793f2dbc12657e",
+      "valoare": 1635.0
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 16:50:18",
+      "intrebare": "Preţul Solana pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10583,
+      "rationament": "Consolidare strânsă în jurul valorii de 60 USD; estimez o creștere mică, corelată cu piața.",
+      "sha256": "5ddd8937b3bfa0d0737087b99537b6ccce256497dc07e19595c3f313b19f66b9",
+      "valoare": 62.0
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 16:50:18",
+      "intrebare": "Preţul XRP pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10584,
+      "rationament": "Slăbiciune relativă după vârful de 0,82; estimez o revenire minoră, aproape de prețul actual.",
+      "sha256": "908c66c4357388509166b8596fa34800383d4bffdce127643621fbcc6c6cabe7",
+      "valoare": 0.77
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 16:50:18",
+      "intrebare": "Preţul Cardano pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10585,
+      "rationament": "Trend lateral cu forță relativă slabă; prețul rotunjit limitează precizia, deci rămân aproape de nivelul actual.",
+      "sha256": "7475b6631cafbe4985a13ca0b70e9ad334a3213b3c4de05cd0c29a2c3881fba0",
+      "valoare": 0.127
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 16:50:18",
+      "intrebare": "Preţul Dogecoin pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10586,
+      "rationament": "Preț stabil și rotunjit la două zecimale; presupun doar o ușoară apreciere odată cu piața.",
+      "sha256": "54d7c6a4ab3765b0bd31b178dc881b1106b89a3b04280a00686218a22fee92c5",
+      "valoare": 0.051
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 16:50:18",
+      "intrebare": "Preţul BNB pe 2027-01-29 (1 lună)",
+      "intrebare_id": 10587,
+      "rationament": "Volatilitate mai mică decât a celorlalte altcoinuri; estimez o creștere moderată, în linie cu Bitcoin.",
+      "sha256": "8f641583e97049e8a1e2ecda0d81628d11ac459b815b28f3f0d7bcb724a00e09",
+      "valoare": 471.0
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 16:50:26",
+      "intrebare": "Preţul Bitcoin pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10588,
+      "rationament": "Revenire moderată după minimele din decembrie, posibilă formare a bazei ciclului la aproximativ 14 luni de la vârf.",
+      "sha256": "b5474fb75fece722cc3c7af18ceff99cfa308bc2f8f38f6f48207efd77d13b70",
+      "valoare": 52500.0
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 16:50:26",
+      "intrebare": "Preţul Ethereum pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10589,
+      "rationament": "Urmează Bitcoin cu beta ușor supraunitar, pornind de la un nivel deja puternic corectat.",
+      "sha256": "ac79f6d373bda78bd89cf64aa9650bfa9ed3d39f6deb3a39c0f6be3b661a6eab",
+      "valoare": 1700.0
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 16:50:26",
+      "intrebare": "Preţul Solana pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10590,
+      "rationament": "Recuperare modestă alături de piață, limitată de apetitul redus pentru risc.",
+      "sha256": "496dde0ee7ccb9e70275423309f50c2f813bf4ab09e462083c45617d5ee53d1d",
+      "valoare": 64.0
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 16:50:26",
+      "intrebare": "Preţul XRP pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10591,
+      "rationament": "Slăbiciune relativă recentă față de Bitcoin, deci doar o creștere mică alături de piață.",
+      "sha256": "0a5ec0e2743da6cf65e814c7642f44bcf7b8be0cddf27b6eb21c74eafa2ad1a4",
+      "valoare": 0.79
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 16:50:26",
+      "intrebare": "Preţul Cardano pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10592,
+      "rationament": "Tendință persistentă de subperformanță a altcoinurilor vechi, cu interes scăzut și lichiditate în declin.",
+      "sha256": "7e6b536d8762a7ddfbda3ad11223c32886864ddac640940adf7803ec40818d74",
+      "valoare": 0.122
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 16:50:26",
+      "intrebare": "Preţul Dogecoin pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10593,
+      "rationament": "Fără catalizator clar; prețul afișat este rotunjit, deci estimez o valoare apropiată de cea actuală.",
+      "sha256": "a452e420aeb9534c1ccd963831031d583f7e58d5fcbda5834a9e0e2ac3bf2475",
+      "valoare": 0.052
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 16:50:26",
+      "intrebare": "Preţul BNB pe 2027-03-31 (3 luni)",
+      "intrebare_id": 10594,
+      "rationament": "Volatilitate mai mică decât alte altcoinuri și arderi periodice de tokenuri, cu o revenire moderată alături de Bitcoin.",
+      "sha256": "530495a513878e5bca4640c45dd59d7ed67948bcd929f5ddabd5f02f871e70f0",
+      "valoare": 485.0
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 16:50:32",
+      "intrebare": "Preţul Bitcoin pe 2027-12-30 (1 an)",
+      "intrebare_id": 10595,
+      "rationament": "Piața bear din 2026 pare aproape de epuizare; adopția instituțională, ETF-urile și apropierea halvingului din 2028 susțin o recuperare moderată, nu un nou maxim.",
+      "sha256": "7e5a0fcc257f51672cb9093c237788d49141af5745a918cf8994b1bfbfd96450",
+      "valoare": 64000.0
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 16:50:32",
+      "intrebare": "Preţul Ethereum pe 2027-12-30 (1 an)",
+      "intrebare_id": 10596,
+      "rationament": "Rămâne infrastructura dominantă pentru stablecoins și tokenizare, dar captarea slabă a valorii prin L2 și competiția limitează revenirea față de Bitcoin.",
+      "sha256": "b30898d216f14ae04131dd1d093f090fb505970776ebf80a1eb96dce5fc08376",
+      "valoare": 2150.0
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 16:50:32",
+      "intrebare": "Preţul Solana pe 2027-12-30 (1 an)",
+      "intrebare_id": 10597,
+      "rationament": "Supraviețuiește cu activitate reală și ETF-uri, însă inflația tokenului, dependența de speculație și competiția fac recuperarea volatilă și incertă.",
+      "sha256": "aeb89bb3f42d7236c3b29c24a10c73a74bedea519b21a55a4c2b1fb27bff591b",
+      "valoare": 80.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 17:30:19",
+      "intrebare": "Temperatura maximă la București pe 2026-12-31",
+      "intrebare_id": 10598,
+      "rationament": "Temperaturi în scădere recentă, precipitații intermitente.",
+      "sha256": "e0148119fbd641f7a1c620363155edbf9dd0ef3b551a8e6fc28d1dd99f37f0ed",
+      "valoare": 4.5
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 17:30:19",
+      "intrebare": "Va ploua la București pe 2026-12-31?",
+      "intrebare_id": 10599,
+      "rationament": "Temperaturi în scădere recentă, precipitații intermitente.",
+      "sha256": "0ab7232c5f319f94e808fe2e0883eef415e7d3fb233d9d17809ea1ae4f5155e7",
+      "valoare": 0.3
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 17:30:19",
+      "intrebare": "Temperatura maximă la Cluj-Napoca pe 2026-12-31",
+      "intrebare_id": 10600,
+      "rationament": "Temperaturi joase și precipitații reduse în ultimele zile.",
+      "sha256": "a41a5a5705c52064382e67799542a0d4d4eb5c649f96c6b9bd001ddb80e5b674",
+      "valoare": 2.5
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 17:30:19",
+      "intrebare": "Va ploua la Cluj-Napoca pe 2026-12-31?",
+      "intrebare_id": 10601,
+      "rationament": "Temperaturi joase și precipitații reduse în ultimele zile.",
+      "sha256": "4934cf5ee4fa8a9e424752f9e1ad7b90391b65accdbc4b7d35f69364a170e726",
+      "valoare": 0.25
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 17:30:19",
+      "intrebare": "Temperatura maximă la Iași pe 2026-12-31",
+      "intrebare_id": 10602,
+      "rationament": "Scădere treptată a temperaturilor, precipitații rare.",
+      "sha256": "3be7022a4d4e8b0a9d18e9ce1c6a549d7d11710bd48df5a8b70af1baaad07d40",
+      "valoare": 3.5
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 17:30:19",
+      "intrebare": "Va ploua la Iași pe 2026-12-31?",
+      "intrebare_id": 10603,
+      "rationament": "Scădere treptată a temperaturilor, precipitații rare.",
+      "sha256": "47df69f21fe6c6587fda1f43ec4d93221100245e9db1011e18d5bb75b891d1a1",
+      "valoare": 0.2
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 17:30:19",
+      "intrebare": "Temperatura maximă la Timișoara pe 2026-12-31",
+      "intrebare_id": 10604,
+      "rationament": "Temperaturi moderate, precipitații ocazionale.",
+      "sha256": "d2ae054916eac8ab95e07f321d51e311adc447849e31861292862963dbf3f80d",
+      "valoare": 4.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 17:30:19",
+      "intrebare": "Va ploua la Timișoara pe 2026-12-31?",
+      "intrebare_id": 10605,
+      "rationament": "Temperaturi moderate, precipitații ocazionale.",
+      "sha256": "a4415c9cd6af84181fb6dd96af0b63c70039740a8012370bc1391884a47c6eed",
+      "valoare": 0.25
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 17:30:19",
+      "intrebare": "Temperatura maximă la Constanța pe 2026-12-31",
+      "intrebare_id": 10606,
+      "rationament": "Influență maritimă, precipitații posibile.",
+      "sha256": "03c94cf6ae1b4f3957166faac5486bddda644289f02a5a747ab09cfb56e2755f",
+      "valoare": 5.0
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 17:30:19",
+      "intrebare": "Va ploua la Constanța pe 2026-12-31?",
+      "intrebare_id": 10607,
+      "rationament": "Influență maritimă, precipitații posibile.",
+      "sha256": "73791639955fea603d96f2ee3b9115f4c3ab37a92c4456a4ed813808f9604f5d",
+      "valoare": 0.35
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 17:30:19",
+      "intrebare": "Temperatura maximă la Brașov pe 2026-12-31",
+      "intrebare_id": 10608,
+      "rationament": "Altitudine înaltă, temperaturi scăzute și precipitații probabile.",
+      "sha256": "3c04700473b5bec0d652e9dd6a1bc44f7551aa3693ea74de767491db9747694c",
+      "valoare": 0.5
+    },
+    {
+      "agent": "command",
+      "creata_la": "2026-12-30 17:30:19",
+      "intrebare": "Va ploua la Brașov pe 2026-12-31?",
+      "intrebare_id": 10609,
+      "rationament": "Altitudine înaltă, temperaturi scăzute și precipitații probabile.",
+      "sha256": "c3ba782f020354e6b5ff15e7084984a92ed07c5d3e5a11714b94f760ce915219",
+      "valoare": 0.4
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 17:30:21",
+      "intrebare": "Temperatura maximă la București pe 2026-12-31",
+      "intrebare_id": 10598,
+      "rationament": "Temperatura scade spre medie iernii, recent 6.6°C, aștept 7‑8°C; precipitații rare recent.",
+      "sha256": "e2b4f0af71eaab69b79cd6c5b8275b7b05a00efcae9b195bd09bf7cd59002849",
+      "valoare": 7.8
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 17:30:21",
+      "intrebare": "Va ploua la București pe 2026-12-31?",
+      "intrebare_id": 10599,
+      "rationament": "Temperatura scade spre medie iernii, recent 6.6°C, aștept 7‑8°C; precipitații rare recent.",
+      "sha256": "eea8a0eeea88150b48365da2c04523066bb6c15b968dae79dad865349fa7f59c",
+      "valoare": 0.2
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 17:30:21",
+      "intrebare": "Temperatura maximă la Cluj-Napoca pe 2026-12-31",
+      "intrebare_id": 10600,
+      "rationament": "Următoarea zi urmează creșterea recentă la 7.7°C, dar încă rece; ploaie moderată recent.",
+      "sha256": "1b49eed9cb7d2cb51e742a2120e0a8ea44994fcee4288de88563f5fcf9ed7bd9",
+      "valoare": 6.5
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 17:30:21",
+      "intrebare": "Va ploua la Cluj-Napoca pe 2026-12-31?",
+      "intrebare_id": 10601,
+      "rationament": "Următoarea zi urmează creșterea recentă la 7.7°C, dar încă rece; ploaie moderată recent.",
+      "sha256": "5fe48a1786a2948e8dd997d4fd2606fc6f3083ca17d689d40f5c31dfcc406ef6",
+      "valoare": 0.4
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 17:30:21",
+      "intrebare": "Temperatura maximă la Iași pe 2026-12-31",
+      "intrebare_id": 10602,
+      "rationament": "Temperatura recentă 8.4°C, ușor scăzută; precipitații puține în ultimele zile.",
+      "sha256": "3a3ade2f335bed4f6b31b9704c16e806fd666f5374f509fe0bc5607b12728a9b",
+      "valoare": 7.5
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 17:30:21",
+      "intrebare": "Va ploua la Iași pe 2026-12-31?",
+      "intrebare_id": 10603,
+      "rationament": "Temperatura recentă 8.4°C, ușor scăzută; precipitații puține în ultimele zile.",
+      "sha256": "38d1a68b66556ec8a2ff5f1104d54e3986da5faed1cfc8967faa80997bd55e5c",
+      "valoare": 0.25
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 17:30:21",
+      "intrebare": "Temperatura maximă la Timișoara pe 2026-12-31",
+      "intrebare_id": 10604,
+      "rationament": "Ultima zi 6.9°C, ușor creștere; precipitații foarte scăzute recent.",
+      "sha256": "f0e15a5a892a5a37ed743c50857088ed895e17fd7130f17ff1516d0437b0228d",
+      "valoare": 7.2
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 17:30:21",
+      "intrebare": "Va ploua la Timișoara pe 2026-12-31?",
+      "intrebare_id": 10605,
+      "rationament": "Ultima zi 6.9°C, ușor creștere; precipitații foarte scăzute recent.",
+      "sha256": "55045206bb4013ec4e8848bb08da72e2701984f35401cd870cf276e8bef31403",
+      "valoare": 0.2
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 17:30:21",
+      "intrebare": "Temperatura maximă la Constanța pe 2026-12-31",
+      "intrebare_id": 10606,
+      "rationament": "Temperatura medie recentă 8.8°C, ușor încălzire; zona costieră uscată în decembrie.",
+      "sha256": "683c90ca7017373324d4fc1ab939b6e0a15a0dbfee88ebbca7f4ad53dfe95319",
+      "valoare": 9.0
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 17:30:21",
+      "intrebare": "Va ploua la Constanța pe 2026-12-31?",
+      "intrebare_id": 10607,
+      "rationament": "Temperatura medie recentă 8.8°C, ușor încălzire; zona costieră uscată în decembrie.",
+      "sha256": "dfed60e668b9320534da06086c09292969263009e50b344dfd4cfcdb0b4cd04d",
+      "valoare": 0.1
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 17:30:21",
+      "intrebare": "Temperatura maximă la Brașov pe 2026-12-31",
+      "intrebare_id": 10608,
+      "rationament": "Temperatura a crescut la 5.6°C, dar încă rece; precipitații ocazionale recent.",
+      "sha256": "a39a18014ca72ca9ecd3b4b1219077b116aae5fbf0ad8904eb7f5744bb6fbe83",
+      "valoare": 4.5
+    },
+    {
+      "agent": "gpt-oss",
+      "creata_la": "2026-12-30 17:30:21",
+      "intrebare": "Va ploua la Brașov pe 2026-12-31?",
+      "intrebare_id": 10609,
+      "rationament": "Temperatura a crescut la 5.6°C, dar încă rece; precipitații ocazionale recent.",
+      "sha256": "f75dd148dd3f3f8eeb87ba896cacaa13664b0a809720a082d59e0d3565f4f81f",
+      "valoare": 0.3
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 17:31:05",
+      "intrebare": "Temperatura maximă la București pe 2026-12-31",
+      "intrebare_id": 10598,
+      "rationament": "Ceața rece s-a încheiat, dar iarna e încă aici. Tendință de încălzire moderată.",
+      "sha256": "f52d6747e8623615b96c0e562b22ab0c66633642d6874f3670bbc92ed948fd56",
+      "valoare": 5.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 17:31:05",
+      "intrebare": "Va ploua la București pe 2026-12-31?",
+      "intrebare_id": 10599,
+      "rationament": "Ceața rece s-a încheiat, dar iarna e încă aici. Tendință de încălzire moderată.",
+      "sha256": "3b5e72f4a1648f1368afd0aae7fbd6cc59f1d18375c3163e1a4ac7b4a301b14d",
+      "valoare": 0.3
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 17:31:05",
+      "intrebare": "Temperatura maximă la Cluj-Napoca pe 2026-12-31",
+      "intrebare_id": 10600,
+      "rationament": "Creșterea rapidă a temperaturilor sugerează o deplasare a sistemului de presiune.",
+      "sha256": "85939aa4784aa4852eda21bab2e8ee518ba6b2caecd31eba7a8e2b90029c06a8",
+      "valoare": 7.5
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 17:31:05",
+      "intrebare": "Va ploua la Cluj-Napoca pe 2026-12-31?",
+      "intrebare_id": 10601,
+      "rationament": "Creșterea rapidă a temperaturilor sugerează o deplasare a sistemului de presiune.",
+      "sha256": "52bc263a591440ed00a12621e9aebe149ee12115d82633d0afd7a6ebc901a3e1",
+      "valoare": 0.5
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 17:31:05",
+      "intrebare": "Temperatura maximă la Iași pe 2026-12-31",
+      "intrebare_id": 10602,
+      "rationament": "Tendința de încălzire de la sfârșitul lunii continuă, dar nu exagerat.",
+      "sha256": "f38583d0c5634635e1be76266672306d045fc3a45c88b22d4bae607cee448d22",
+      "valoare": 8.5
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 17:31:05",
+      "intrebare": "Va ploua la Iași pe 2026-12-31?",
+      "intrebare_id": 10603,
+      "rationament": "Tendința de încălzire de la sfârșitul lunii continuă, dar nu exagerat.",
+      "sha256": "e02b45a4c599b82e0acf0501d44a618f8d0cb479d567b2dcb54ad85bb507255c",
+      "valoare": 0.4
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 17:31:05",
+      "intrebare": "Temperatura maximă la Timișoara pe 2026-12-31",
+      "intrebare_id": 10604,
+      "rationament": "Situație similară cu Iași, cu o ușoară tendință de revenire la normalele de iarnă.",
+      "sha256": "c3dec7088d629862a1590c08dfc27aa5257f8e3ca9dd2c367af2519f505833e0",
+      "valoare": 7.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 17:31:05",
+      "intrebare": "Va ploua la Timișoara pe 2026-12-31?",
+      "intrebare_id": 10605,
+      "rationament": "Situație similară cu Iași, cu o ușoară tendință de revenire la normalele de iarnă.",
+      "sha256": "76481f5fcd57ebf02ff303eb6df4a3aa08a3d2cf69eaee477bfb03a1e260947d",
+      "valoare": 0.45
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 17:31:05",
+      "intrebare": "Temperatura maximă la Constanța pe 2026-12-31",
+      "intrebare_id": 10606,
+      "rationament": "Climă maritimă blândă, tendință de stabilitate după o scădere a temperaturilor.",
+      "sha256": "e00de7ebc39dbcd3d60870cd703c0704fe40268eed434b0c368d8da8033d5d2d",
+      "valoare": 9.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 17:31:05",
+      "intrebare": "Va ploua la Constanța pe 2026-12-31?",
+      "intrebare_id": 10607,
+      "rationament": "Climă maritimă blândă, tendință de stabilitate după o scădere a temperaturilor.",
+      "sha256": "c8f68b0870d9cde95e467cad4f3adabc91ce4e59f72c58c79e7b7c6f92aac53f",
+      "valoare": 0.35
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 17:31:05",
+      "intrebare": "Temperatura maximă la Brașov pe 2026-12-31",
+      "intrebare_id": 10608,
+      "rationament": "Altitudine ridicată, necesită temperaturi mai scăzute. Probabilitate mare de precipitații în zona muntoasă.",
+      "sha256": "a5250e07636544d7ceb77aeedce329b5185fcddd034d684d6d7cfc942b504c75",
+      "valoare": 5.0
+    },
+    {
+      "agent": "glm-flash",
+      "creata_la": "2026-12-30 17:31:05",
+      "intrebare": "Va ploua la Brașov pe 2026-12-31?",
+      "intrebare_id": 10609,
+      "rationament": "Altitudine ridicată, necesită temperaturi mai scăzute. Probabilitate mare de precipitații în zona muntoasă.",
+      "sha256": "4387b6b0c577ae889105bf0beb9ae4f7172fd1788b89041d9befbc8a421e78af",
+      "valoare": 0.7
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 17:31:09",
+      "intrebare": "Temperatura maximă la București pe 2026-12-31",
+      "intrebare_id": 10598,
+      "rationament": "Tendința de încălzire ușoară după 30 decembrie, cer variabil cu șanse moderate de precipitații.",
+      "sha256": "b19b99ea7dfa47c283e02110c6928ab1294445bbb3a9b1aa99ff5957e8282d98",
+      "valoare": 7.5
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 17:31:09",
+      "intrebare": "Va ploua la București pe 2026-12-31?",
+      "intrebare_id": 10599,
+      "rationament": "Tendința de încălzire ușoară după 30 decembrie, cer variabil cu șanse moderate de precipitații.",
+      "sha256": "5af0cdc05e0dc545de7367a153b86870f7d0c7bec0851a698eb794fa869db9ad",
+      "valoare": 0.3
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 17:31:09",
+      "intrebare": "Temperatura maximă la Cluj-Napoca pe 2026-12-31",
+      "intrebare_id": 10600,
+      "rationament": "Recuperare termică moderată după îngheț, probabilitate ridicată de precipitații mixte sau ploaie.",
+      "sha256": "8b257e7ee11905ea7895f8808b5f2142b40928c9123421dc29dc7d0bc017660b",
+      "valoare": 6.0
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 17:31:09",
+      "intrebare": "Va ploua la Cluj-Napoca pe 2026-12-31?",
+      "intrebare_id": 10601,
+      "rationament": "Recuperare termică moderată după îngheț, probabilitate ridicată de precipitații mixte sau ploaie.",
+      "sha256": "f92e04e629637cbb9673e42f7ef731d8e5d4e7e7fd5f69e430283952a540ccf9",
+      "valoare": 0.4
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 17:31:09",
+      "intrebare": "Temperatura maximă la Iași pe 2026-12-31",
+      "intrebare_id": 10602,
+      "rationament": "Continuarea trendului de încălzire, cer parțial noros cu risc moderat de ploaie.",
+      "sha256": "b40735e164aa321734a29f0dce5b668394c4c3ef9172ad8fd7530c1b70263509",
+      "valoare": 8.0
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 17:31:09",
+      "intrebare": "Va ploua la Iași pe 2026-12-31?",
+      "intrebare_id": 10603,
+      "rationament": "Continuarea trendului de încălzire, cer parțial noros cu risc moderat de ploaie.",
+      "sha256": "c53da4b905ee652dafad110652617ff79ba47b489a56d35cf02a1171f8a714cd",
+      "valoare": 0.35
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 17:31:09",
+      "intrebare": "Temperatura maximă la Timișoara pe 2026-12-31",
+      "intrebare_id": 10604,
+      "rationament": "Încălzire moderată după scăderea de la 27 decembrie, cer senin parțial cu șanse mici de ploaie.",
+      "sha256": "37bab0514f4ce2eb88a4f6772b8dfa593a790df0aabc013e8b298a4c63ed4e4a",
+      "valoare": 8.5
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 17:31:09",
+      "intrebare": "Va ploua la Timișoara pe 2026-12-31?",
+      "intrebare_id": 10605,
+      "rationament": "Încălzire moderată după scăderea de la 27 decembrie, cer senin parțial cu șanse mici de ploaie.",
+      "sha256": "05079ae94198879e074b41de9a3b75864bcd0672bc916e1119e25b71024deac9",
+      "valoare": 0.25
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 17:31:09",
+      "intrebare": "Temperatura maximă la Constanța pe 2026-12-31",
+      "intrebare_id": 10606,
+      "rationament": "Influența maritimă menține temperaturi mai blânde, cer variabil cu probabilitate scăzută de precipitații.",
+      "sha256": "633cadb6ca8c9bc47406980fb5bda5497cc064a86861a06b5a62f5cec9ffdeb0",
+      "valoare": 9.5
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 17:31:09",
+      "intrebare": "Va ploua la Constanța pe 2026-12-31?",
+      "intrebare_id": 10607,
+      "rationament": "Influența maritimă menține temperaturi mai blânde, cer variabil cu probabilitate scăzută de precipitații.",
+      "sha256": "48d975540c3db0f738aef4b9728716c5480648fac4285c14b2c1b933a69e2031",
+      "valoare": 0.2
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 17:31:09",
+      "intrebare": "Temperatura maximă la Brașov pe 2026-12-31",
+      "intrebare_id": 10608,
+      "rationament": "Altitudine mare, recuperare termică lentă, probabilitate ridicată de precipitații în zăpadă sau ploaie.",
+      "sha256": "845ee3762c85929e41585157212369551d5e5fda5a7a7c124e28659e7a2d9caa",
+      "valoare": 4.5
+    },
+    {
+      "agent": "qwen38",
+      "creata_la": "2026-12-30 17:31:09",
+      "intrebare": "Va ploua la Brașov pe 2026-12-31?",
+      "intrebare_id": 10609,
+      "rationament": "Altitudine mare, recuperare termică lentă, probabilitate ridicată de precipitații în zăpadă sau ploaie.",
+      "sha256": "144b3a0c4494cf2f52dc9f35992f7ee88faf8ab656d95b0528e02b849a4320af",
+      "valoare": 0.5
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 17:35:10",
+      "intrebare": "Temperatura maximă la București pe 2026-12-31",
+      "intrebare_id": 10598,
+      "rationament": "Persistență după două zile aproape uscate; maxima rămâne peste norma de circa 3-4°C, fără semnal clar de ploaie.",
+      "sha256": "da9ff0152635d4ef11c816ac99af35b657a55eac3b5de203839a407fa5bd8e0e",
+      "valoare": 6.8
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 17:35:10",
+      "intrebare": "Va ploua la București pe 2026-12-31?",
+      "intrebare_id": 10599,
+      "rationament": "Persistență după două zile aproape uscate; maxima rămâne peste norma de circa 3-4°C, fără semnal clar de ploaie.",
+      "sha256": "450c08dc90e2ff1e4ef819d9fa278f5e0d0543e5686f66d0b583b7cfe6f0158f",
+      "valoare": 0.22
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 17:35:10",
+      "intrebare": "Temperatura maximă la Cluj-Napoca pe 2026-12-31",
+      "intrebare_id": 10600,
+      "rationament": "Aerul blând persistă, dar revin ușor spre normă; precipitațiile slabe din ultimele trei zile sugerează o circulație vestică încă activă.",
+      "sha256": "cc9965ba5a3246a1f14e9190b0bd75723306760a4174a43d94675b1e424151ce",
+      "valoare": 6.0
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 17:35:10",
+      "intrebare": "Va ploua la Cluj-Napoca pe 2026-12-31?",
+      "intrebare_id": 10601,
+      "rationament": "Aerul blând persistă, dar revin ușor spre normă; precipitațiile slabe din ultimele trei zile sugerează o circulație vestică încă activă.",
+      "sha256": "b584af9f133e89f5ad36115399f72a7ee8492a757242793dfb7daa704ab3c9e1",
+      "valoare": 0.35
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 17:35:10",
+      "intrebare": "Temperatura maximă la Iași pe 2026-12-31",
+      "intrebare_id": 10602,
+      "rationament": "Două zile blânde, probabil cu advecție vestică; aplic o regresie moderată spre norma rece de sfârșit de decembrie.",
+      "sha256": "7dfcb06d01b449e08d01e60babc5cb5581098af069d67788b4e21a90fe477867",
+      "valoare": 6.9
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 17:35:10",
+      "intrebare": "Va ploua la Iași pe 2026-12-31?",
+      "intrebare_id": 10603,
+      "rationament": "Două zile blânde, probabil cu advecție vestică; aplic o regresie moderată spre norma rece de sfârșit de decembrie.",
+      "sha256": "14cae04ade3b62d41d0e4b4bc3340d32d2530a7a16fb199c3103ff454247df12",
+      "valoare": 0.27
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 17:35:10",
+      "intrebare": "Temperatura maximă la Timișoara pe 2026-12-31",
+      "intrebare_id": 10604,
+      "rationament": "Maxima de ieri, 6,9°C, e aproape de media ultimelor zile; vremea s-a uscat, deci merg pe persistență.",
+      "sha256": "74c017783030047cc5ba744e3507890479f5ca231c3c1d902a9121613cdb47bc",
+      "valoare": 7.0
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 17:35:10",
+      "intrebare": "Va ploua la Timișoara pe 2026-12-31?",
+      "intrebare_id": 10605,
+      "rationament": "Maxima de ieri, 6,9°C, e aproape de media ultimelor zile; vremea s-a uscat, deci merg pe persistență.",
+      "sha256": "4541a4eff5b767164bc74daac1875ec9d5e3d632abec83f00a6c1ea447597b51",
+      "valoare": 0.27
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 17:35:10",
+      "intrebare": "Temperatura maximă la Constanța pe 2026-12-31",
+      "intrebare_id": 10606,
+      "rationament": "Trei zile fără precipitații și marea încă relativ caldă susțin maxime de circa 8°C, cu ușoară regresie spre normă.",
+      "sha256": "e6d8e3c16d947115826802de76d684c6a7085a2dbe25927b961388d1ab7940c8",
+      "valoare": 8.2
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 17:35:10",
+      "intrebare": "Va ploua la Constanța pe 2026-12-31?",
+      "intrebare_id": 10607,
+      "rationament": "Trei zile fără precipitații și marea încă relativ caldă susțin maxime de circa 8°C, cu ușoară regresie spre normă.",
+      "sha256": "1ff48f26340064b85fb525d653b819a3b1ef96e0e8ac52a36ede01789263d3f1",
+      "valoare": 0.18
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 17:35:10",
+      "intrebare": "Temperatura maximă la Brașov pe 2026-12-31",
+      "intrebare_id": 10608,
+      "rationament": "Încălzirea recentă se temperează spre normă; altitudinea și relieful cresc șansa de precipitații slabe față de câmpie.",
+      "sha256": "74921d6bef9e24635ae36550d504b00d3b84ea01cd9856dbf4a83e8ba911ea1d",
+      "valoare": 4.3
+    },
+    {
+      "agent": "claude-opus",
+      "creata_la": "2026-12-30 17:35:10",
+      "intrebare": "Va ploua la Brașov pe 2026-12-31?",
+      "intrebare_id": 10609,
+      "rationament": "Încălzirea recentă se temperează spre normă; altitudinea și relieful cresc șansa de precipitații slabe față de câmpie.",
+      "sha256": "573d3cd0047cd57fcd6250fefab8152c8661ee0b250a7fb23bf6be878d486f7d",
+      "valoare": 0.33
+    }
+  ],
+  "zi": "2026-12-30"
+}
